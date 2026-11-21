@@ -1,1758 +1,758 @@
- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hossain Sowrob | Portfolio</title>
- 
-  <style>
-    :root {
-      --navy: #0b2239;
-      --blue: #167d9d;
-      --light-blue: #eaf5f8;
-      --gold: #e9a93e;
-      --text: #243444;
-      --muted: #667785;
-      --border: #dce7ed;
-      --white: #ffffff;
-      --surface: #ffffff;
-      --surface-soft: #f7fafc;
-      --shadow: rgba(11, 34, 57, 0.1);
-    }
- 
-    * {
-      box-sizing: border-box;
-    }
- 
-    html {
-      scroll-behavior: smooth;
-    }
- 
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      line-height: 1.6;
-      background:
-        linear-gradient(rgba(11, 34, 57, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(11, 34, 57, 0.035) 1px, transparent 1px),
-        #fbfdfe;
-      background-size: 28px 28px;
-      transition: background 0.25s ease, color 0.25s ease;
-    }
- 
-    body.dark-mode {
-      --navy: #e8f4f8;
-      --blue: #63c4df;
-      --light-blue: #18394b;
-      --gold: #f0bd60;
-      --text: #dbe9ee;
-      --muted: #abc0ca;
-      --border: #315364;
-      --white: #102b38;
-      --surface: #102b38;
-      --surface-soft: #143645;
-      --shadow: rgba(0, 0, 0, 0.22);
- 
-      background:
-        linear-gradient(rgba(149, 209, 225, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(149, 209, 225, 0.04) 1px, transparent 1px),
-        #081a24;
-      background-size: 28px 28px;
-    }
- 
-    .container {
-      width: min(1120px, 92%);
-      margin: 0 auto;
-    }
- 
-    .navbar {
-      position: sticky;
-      top: 16px;
-      z-index: 20;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 18px;
-      width: min(1020px, 92%);
-      margin: 16px auto 0;
-      padding: 12px 18px;
-      border: 1px solid rgba(220, 231, 237, 0.9);
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(10px);
-      box-shadow: 0 10px 28px var(--shadow);
-      transition: background 0.25s ease, border-color 0.25s ease;
-    }
- 
-    body.dark-mode .navbar {
-      border-color: var(--border);
-      background: rgba(16, 43, 56, 0.94);
-    }
- 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--navy);
-      font-weight: 800;
-      text-decoration: none;
-    }
- 
-    .brand-mark {
-      display: grid;
-      width: 38px;
-      height: 38px;
-      place-items: center;
-      border-radius: 12px;
-      color: white;
-      background: linear-gradient(135deg, #0b2239, #167d9d);
-      font-size: 0.85rem;
-    }
- 
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
- 
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 14px;
-    }
- 
-    .nav-links a {
-      color: var(--muted);
-      font-size: 0.92rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
- 
-    .nav-links a:hover {
-      color: var(--blue);
-    }
- 
-    .theme-toggle {
-      flex: none;
-      padding: 9px 12px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      color: var(--navy);
-      background: var(--surface);
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 800;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
- 
-    .theme-toggle:hover {
-      border-color: var(--blue);
-      color: var(--blue);
-      transform: translateY(-1px);
-    }
- 
-    section {
-      padding: 78px 0;
-    }
- 
-    .hero {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 56px;
-      min-height: 670px;
-      align-items: center;
-      padding: 72px 0 64px;
-    }
- 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 20px;
-      padding: 7px 12px;
-      border: 1px solid #d8e9ef;
-      border-radius: 999px;
-      color: var(--blue);
-      background: var(--surface);
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
- 
-    body.dark-mode .eyebrow {
-      border-color: var(--border);
-    }
- 
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #3fb179;
-      box-shadow: 0 0 0 4px #dff5e9;
-    }
- 
-    h1 {
-      margin: 0;
-      color: var(--navy);
-      font-size: clamp(3.1rem, 8vw, 6.5rem);
-      line-height: 0.93;
-      letter-spacing: -0.07em;
-    }
- 
-    h1 span {
-      color: var(--blue);
-    }
- 
-    .hero h2 {
-      max-width: 640px;
-      margin: 24px 0 14px;
-      color: var(--navy);
-      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
-      line-height: 1.3;
-    }
- 
-    .hero p {
-      max-width: 610px;
-      color: var(--muted);
-      font-size: 1.04rem;
-    }
- 
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin: 28px 0 18px;
-    }
- 
-    .button {
-      display: inline-flex;
-      min-height: 48px;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 18px;
-      border-radius: 12px;
-      font-weight: 800;
-      text-decoration: none;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
- 
-    .button:hover {
-      transform: translateY(-2px);
-    }
- 
-    .button-primary {
-      color: white !important;
-      background: linear-gradient(135deg, #0b2239, #167d9d);
-      box-shadow: 0 12px 24px rgba(22, 125, 157, 0.22);
-    }
- 
-    .button-secondary {
-      border: 1px solid var(--border);
-      color: var(--navy);
-      background: var(--surface);
-    }
- 
-    .quick-links {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
- 
-    .quick-links a {
-      color: var(--blue);
-      font-weight: 700;
-      text-decoration: none;
-    }
- 
-    .photo-area {
-      position: relative;
-      display: grid;
-      min-height: 470px;
-      place-items: center;
-    }
- 
-    .photo-shadow {
-      position: absolute;
-      width: 300px;
-      height: 340px;
-      border-radius: 42px;
-      background: linear-gradient(135deg, #cfeff4, #f8d9a8);
-      transform: rotate(9deg);
-    }
- 
-    body.dark-mode .photo-shadow {
-      background: linear-gradient(135deg, #1c5a70, #745d35);
-    }
- 
-    .photo-frame {
-      position: relative;
-      z-index: 2;
-      width: min(100%, 355px);
-      padding: 12px;
-      border: 11px solid rgba(255, 255, 255, 0.88);
-      border-radius: 34px;
-      background: var(--surface);
-      box-shadow: 0 22px 50px var(--shadow);
-    }
- 
-    body.dark-mode .photo-frame {
-      border-color: rgba(49, 83, 100, 0.9);
-    }
- 
-    .photo-frame img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      border-radius: 20px;
-      background: #dfe8ec;
-      object-fit: cover;
-    }
- 
-    .photo-note {
-      position: absolute;
-      z-index: 3;
-      top: 72px;
-      right: -12px;
-      max-width: 205px;
-      padding: 14px 16px;
-      border-radius: 14px;
-      color: var(--text);
-      background: var(--surface);
-      box-shadow: 0 12px 30px var(--shadow);
-      font-size: 0.82rem;
-    }
- 
-    .photo-note strong {
-      display: block;
-      color: var(--navy);
-      font-size: 0.95rem;
-    }
- 
-    .photo-note-bottom {
-      top: auto;
-      right: auto;
-      bottom: 58px;
-      left: -28px;
-    }
- 
-    .section-heading {
-      max-width: 760px;
-      margin-bottom: 32px;
-    }
- 
-    .section-heading h2 {
-      margin: 0 0 10px;
-      color: var(--navy);
-      font-size: clamp(2rem, 4vw, 3rem);
-      letter-spacing: -0.04em;
-    }
- 
-    .section-heading p {
-      margin: 0;
-      color: var(--muted);
-    }
- 
-    /* Experience */
- 
-    .experience-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 32px;
-    }
- 
-    .experience-heading > p {
-      max-width: 270px;
-      margin-bottom: 8px;
-    }
- 
-    .experience-layout {
-      display: grid;
-      grid-template-columns: 270px 1fr;
-      gap: 22px;
-    }
- 
-    .experience-menu {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding: 14px;
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      background: var(--surface-soft);
-    }
- 
-    .experience-tab {
-      display: flex;
-      width: 100%;
-      gap: 12px;
-      padding: 16px 12px;
-      border: 1px solid transparent;
-      border-radius: 14px;
-      color: var(--muted);
-      background: transparent;
-      cursor: pointer;
-      font-family: inherit;
-      text-align: left;
-    }
- 
-    .experience-tab:hover,
-    .experience-tab.active {
-      border-color: #84b5c7;
-      color: var(--navy);
-      background: var(--surface);
-      box-shadow: 0 7px 18px var(--shadow);
-    }
- 
-    body.dark-mode .experience-tab:hover,
-    body.dark-mode .experience-tab.active {
-      border-color: var(--border);
-    }
- 
-    .experience-number {
-      color: var(--blue);
-      font-size: 0.78rem;
-      font-weight: 900;
-    }
- 
-    .experience-tab strong,
-    .experience-tab small {
-      display: block;
-    }
- 
-    .experience-tab strong {
-      font-size: 0.93rem;
-    }
- 
-    .experience-tab small {
-      margin-top: 3px;
-      font-size: 0.78rem;
-      line-height: 1.35;
-    }
- 
-    .experience-detail {
-      min-height: 490px;
-      padding: 32px;
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      background: var(--surface);
-      box-shadow: 0 14px 35px var(--shadow);
-    }
- 
-    .role-panel {
-      display: none;
-    }
- 
-    .role-panel.active {
-      display: block;
-    }
- 
-    .role-topline {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      align-items: flex-start;
-      padding-bottom: 22px;
-      border-bottom: 1px solid var(--border);
-    }
- 
-    .company-brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
- 
-    .company-brand img,
-    .logo-fallback {
-      width: 52px;
-      height: 52px;
-      padding: 7px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      background: var(--surface-soft);
-      object-fit: contain;
-    }
- 
-    .logo-fallback {
-      display: none;
-      place-items: center;
-      color: white;
-      background: linear-gradient(135deg, #0b2239, #167d9d);
-      font-size: 1.2rem;
-      font-weight: 900;
-    }
- 
-    .company-name {
-      margin: 0 0 4px;
-      color: var(--blue);
-      font-size: 0.82rem;
-      font-weight: 800;
-    }
- 
-    .role-topline h3 {
-      margin: 0;
-      color: var(--navy);
-      font-size: clamp(1.35rem, 2.3vw, 2rem);
-      line-height: 1.15;
-    }
- 
-    .date-pill {
-      flex: none;
-      padding: 7px 11px;
-      border-radius: 999px;
-      color: var(--blue);
-      background: var(--light-blue);
-      font-size: 0.78rem;
-      font-weight: 800;
-    }
- 
-    .role-details {
-      margin: 22px 0;
-    }
- 
-    .role-details p {
-      margin: 0 0 16px;
-      color: var(--muted);
-    }
- 
-    .role-details p:last-child {
-      margin-bottom: 0;
-    }
- 
-    .role-details strong {
-      color: var(--navy);
-    }
- 
-    .role-summary {
-      margin: 22px 0;
-      color: var(--muted);
-      font-size: 1.03rem;
-    }
- 
-    .role-list {
-      padding-left: 21px;
-      color: var(--muted);
-    }
- 
-    .role-list li {
-      margin-bottom: 12px;
-      padding-left: 4px;
-    }
- 
-    .role-list li::marker {
-      color: var(--blue);
-    }
- 
-    /* Projects */
- 
-    .projects-divider {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin: 54px 0 24px;
-    }
- 
-    .projects-divider::before,
-    .projects-divider::after {
-      height: 1px;
-      flex: 1;
-      background: var(--border);
-      content: "";
-    }
- 
-    .projects-divider span {
-      color: var(--blue);
-      font-size: 0.78rem;
-      font-weight: 900;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
- 
-    .projects-subtitle {
-      margin: 0 0 10px;
-      color: var(--navy);
-      font-size: clamp(1.45rem, 2.8vw, 2rem);
-    }
- 
-    .projects-subtext {
-      max-width: 760px;
-      margin: 0 0 24px;
-      color: var(--muted);
-    }
- 
-    .portfolio-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
- 
-    .portfolio-project {
-      display: grid;
-      grid-template-columns: 90px 1fr 70px;
-      gap: 22px;
-      padding: 30px;
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      background: var(--surface);
-      box-shadow: 0 10px 26px var(--shadow);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
- 
-    .portfolio-project:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 16px 34px var(--shadow);
-    }
- 
-    .project-number {
-      color: var(--blue);
-      font-size: 1.1rem;
-      font-weight: 900;
-    }
- 
-    .project-main h3 {
-      margin: 5px 0 12px;
-      color: var(--navy);
-      font-size: clamp(1.35rem, 2.5vw, 2rem);
-      line-height: 1.2;
-    }
- 
-    .project-main > p:not(.project-type) {
-      max-width: 760px;
-      margin: 0 0 12px;
-      color: var(--muted);
-    }
- 
-    .project-type {
-      margin: 0;
-      color: var(--blue);
-      font-size: 0.76rem;
-      font-weight: 900;
-      letter-spacing: 0.08em;
-    }
- 
-    .project-year {
-      color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 800;
-      text-align: right;
-    }
- 
-    .project-logo-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
- 
-    .project-logo-row img {
-      width: 42px;
-      height: 42px;
-      padding: 5px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      background: var(--surface);
-      object-fit: contain;
-    }
- 
-    .tags {
-      margin-top: 16px;
-    }
- 
-    .tag {
-      display: inline-block;
-      margin: 4px 4px 0 0;
-      padding: 5px 9px;
-      border-radius: 999px;
-      color: #24617a;
-      background: var(--light-blue);
-      font-size: 0.76rem;
-      font-weight: 700;
-    }
- 
-    body.dark-mode .tag {
-      color: #bfeaf5;
-    }
- 
-    .project-link {
-      display: inline-block;
-      margin-top: 18px;
-      color: var(--blue);
-      font-weight: 800;
-      text-decoration: none;
-    }
- 
-    .project-link:hover {
-      text-decoration: underline;
-    }
- 
-    /* Contact */
- 
-    .contact-box {
-      padding: 36px;
-      border-radius: 24px;
-      color: white;
-      background: linear-gradient(135deg, #0b2239, #145f79);
-    }
- 
-    .contact-box h2 {
-      margin-top: 0;
-      font-size: 2rem;
-    }
- 
-    .contact-box p {
-      max-width: 650px;
-      color: #dceff6;
-    }
- 
-    footer {
-      padding: 30px 20px;
-      color: var(--muted);
-      text-align: center;
-      font-size: 0.9rem;
-    }
- 
-    @media (max-width: 900px) {
-      .navbar {
-        align-items: flex-start;
-        flex-direction: column;
-      }
- 
-      .nav-actions {
-        width: 100%;
-        justify-content: space-between;
-      }
- 
-      .nav-links {
-        justify-content: flex-start;
-      }
-    }
- 
-    @media (max-width: 860px) {
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        padding-top: 48px;
-      }
- 
-      .photo-area {
-        order: -1;
-        min-height: 410px;
-      }
-    }
- 
-    @media (max-width: 760px) {
-      .experience-heading {
-        display: block;
-      }
- 
-      .experience-heading > p {
-        max-width: none;
-      }
- 
-      .experience-layout {
-        grid-template-columns: 1fr;
-      }
- 
-      .experience-menu {
-        flex-direction: row;
-        overflow-x: auto;
-      }
- 
-      .experience-tab {
-        flex: 0 0 210px;
-      }
- 
-      .experience-detail {
-        min-height: auto;
-        padding: 22px;
-      }
- 
-      .role-topline {
-        flex-direction: column;
-      }
-    }
- 
-    @media (max-width: 650px) {
-      .portfolio-project {
-        grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 22px;
-      }
- 
-      .project-year {
-        text-align: left;
-      }
-    }
- 
-    @media (max-width: 560px) {
-      .navbar {
-        top: 8px;
-      }
- 
-      .nav-actions {
-        align-items: flex-start;
-        flex-direction: column;
-      }
- 
-      .nav-links {
-        gap: 10px;
-      }
- 
-      .nav-links a {
-        font-size: 0.8rem;
-      }
- 
-      h1 {
-        font-size: 3.3rem;
-      }
- 
-      .photo-note {
-        right: 0;
-      }
- 
-      .photo-note-bottom {
-        left: 0;
-      }
- 
-      .contact-box {
-        padding: 26px;
-      }
-    }
-   .education-section {
-  padding: 78px 0;
-}
- 
-.education-heading {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 24px;
-}
- 
-.education-kicker {
-  color: var(--blue);
-  font-size: 0.78rem;
-  font-weight: 900;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
- 
-.education-heading h2 {
-  margin: 0;
-  color: var(--navy);
-  font-size: clamp(2rem, 4vw, 3rem);
-  letter-spacing: -0.04em;
-}
- 
-.education-card {
-  position: relative;
-  display: grid;
-  grid-template-columns: 110px 1fr auto;
-  gap: 30px;
-  align-items: center;
-  overflow: hidden;
-  padding: 42px;
-  border: 1px solid #263e50;
-  border-radius: 28px;
-  color: #f4f8fa;
-  background:
-    radial-gradient(circle at 83% 12%, rgba(47, 155, 189, 0.26), transparent 26%),
-    radial-gradient(circle at 8% 100%, rgba(233, 169, 62, 0.17), transparent 22%),
-    linear-gradient(135deg, #071722, #0b2239 55%, #102f40);
-  box-shadow: 0 20px 45px rgba(11, 34, 57, 0.2);
-}
- 
-.education-glow {
-  position: absolute;
-  top: -80px;
-  right: 110px;
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
-  background: rgba(99, 196, 223, 0.1);
-  filter: blur(10px);
-}
- 
-.education-logo-wrap {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  width: 96px;
-  height: 96px;
-  place-items: center;
-  padding: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 22px;
-  background: rgba(255, 255, 255, 0.1);
-}
- 
-.education-logo-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
- 
-.education-logo-fallback {
-  display: none;
-  width: 60px;
-  height: 60px;
-  place-items: center;
-  border-radius: 18px;
-  color: #071722;
-  background: #e9a93e;
-  font-size: 1.8rem;
-  font-weight: 900;
-}
- 
-.education-content {
-  position: relative;
-  z-index: 1;
-}
- 
-.education-school {
-  margin: 0 0 8px;
-  color: #79d5eb;
-  font-size: 0.78rem;
-  font-weight: 900;
-  letter-spacing: 0.12em;
-}
- 
-.education-content h3 {
-  margin: 0 0 9px;
-  color: white;
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
-  line-height: 1.15;
-}
- 
-.education-program {
-  margin: 0;
-  color: #c5d7de;
-  font-size: 1rem;
-}
- 
-.education-program strong {
-  color: white;
-}
- 
-.education-program span {
-  margin: 0 8px;
-  color: #e9a93e;
-}
- 
-.education-stats {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(100px, 1fr));
-  gap: 10px;
-}
- 
-.education-stats div {
-  min-width: 110px;
-  padding: 13px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.07);
-}
- 
-.education-stats span,
-.education-stats strong {
-  display: block;
-}
- 
-.education-stats span {
-  margin-bottom: 3px;
-  color: #8eb1bd;
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
- 
-.education-stats strong {
-  color: white;
-  font-size: 0.92rem;
-}
- 
-@media (max-width: 860px) {
-  .education-card {
-    grid-template-columns: 90px 1fr;
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hossain Sowrob | Supply Chain & Business Analytics</title>
+<meta name="description" content="Supply chain intern at Flowserve and Business Analytics student at Western Michigan University. Power BI reporting, SAP, Python and Excel VBA automation.">
+<meta name="theme-color" content="#08111c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hossain Sowrob | Supply Chain & Business Analytics">
+<meta property="og:description" content="I help supply chain teams see what's really happening and spend less time on manual work.">
+<meta property="og:image" content="https://hossainsowrob.github.io/assets/image/og-card.png">
+<meta property="og:url" content="https://hossainsowrob.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308111c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' fill='%23f5b62a' text-anchor='middle'%3EHS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08111c;
+    --bg-2: #0c1826;
+    --card: #0f1d2d;
+    --card-2: #132538;
+    --line: #1f3347;
+    --text: #e7eef5;
+    --muted: #8fa2b5;
+    --amber: #f5b62a;
+    --cyan: #5cc8e6;
+    --radius: 14px;
   }
- 
-  .education-stats {
-    grid-column: 1 / -1;
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Archivo", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
   }
-}
- 
-@media (max-width: 560px) {
-  .education-heading {
-    display: block;
+  body::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+    background:
+      radial-gradient(60rem 40rem at 85% -10%, rgba(92,200,230,.10), transparent 60%),
+      radial-gradient(50rem 35rem at -10% 30%, rgba(245,182,42,.06), transparent 60%);
   }
- 
-  .education-heading h2 {
-    margin-top: 8px;
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: min(72rem, 100% - 3rem); margin-inline: auto; }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+  /* Nav */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(8,17,28,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(31,51,71,.6);
   }
- 
-  .education-card {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 28px;
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { display: flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 700; font-stretch: 110%; }
+  .logo i {
+    width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center;
+    background: var(--amber); color: var(--bg); font-style: normal; font-size: .85rem; font-weight: 800;
   }
- 
-  .education-logo-wrap {
-    width: 78px;
-    height: 78px;
+  .nav ul { display: flex; gap: 1.75rem; list-style: none; margin: 0; padding: 0; align-items: center; }
+  .nav ul a { text-decoration: none; color: var(--muted); font-size: .95rem; transition: color .2s; }
+  .nav ul a:hover { color: var(--text); }
+  .nav .cv { color: var(--bg); background: var(--text); padding: .45rem .9rem; border-radius: 999px; font-weight: 600; }
+  .nav .cv:hover { color: var(--bg); background: var(--amber); }
+
+  /* Hero */
+  .hero { padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(3rem, 6vw, 4.5rem); }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+  .status {
+    display: inline-flex; align-items: center; gap: .6rem; padding: .45rem .9rem;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+    font-size: .88rem; color: var(--muted); margin-bottom: 1.6rem;
   }
- 
-  .education-stats {
-    grid-template-columns: 1fr;
+  .id-row { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
+  .id-row .status { margin-bottom: 0; }
+  .headshot { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; border: 3px solid var(--amber); box-shadow: 0 0 0 6px rgba(245,182,42,.12); }
+  .status b { width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 4px rgba(61,220,132,.15); }
+  .hero h1 {
+    margin: 0; font-size: clamp(3rem, 7.6vw, 5.6rem); line-height: .92;
+    font-weight: 800; font-stretch: 118%; letter-spacing: -.04em;
   }
- 
-  .education-stats div {
-    min-width: 0;
+  .hero h1 .last { color: transparent; -webkit-text-stroke: 1.5px var(--text); }
+  .role { margin: 1.3rem 0 1rem; font-size: clamp(1.1rem, 2vw, 1.3rem); font-weight: 600; color: var(--amber); }
+  .lede { margin: 0 0 2rem; max-width: 33rem; color: var(--muted); font-size: 1.1rem; }
+  .lede strong { color: var(--text); font-weight: 600; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .ctas.four { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: .7rem; }
+  .ctas.four .btn { justify-content: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .55rem; padding: .85rem 1.3rem; border-radius: 10px;
+    text-decoration: none; font-weight: 600; font-size: .98rem; transition: transform .2s, background .2s, border-color .2s;
   }
- 
-  .education-program span {
-    display: none;
+  .btn svg { width: 18px; height: 18px; }
+  .btn-main { background: var(--amber); color: #121212; }
+  .btn-main:hover { transform: translateY(-2px); background: #ffc845; }
+  .btn-ghost { border: 1px solid var(--line); background: var(--card); }
+  .btn-ghost:hover { border-color: var(--muted); transform: translateY(-2px); }
+  .socials { display: flex; gap: .6rem; margin-top: 1.4rem; }
+  .socials a {
+    width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center;
+    border: 1px solid var(--line); color: var(--muted); transition: color .2s, border-color .2s;
   }
- 
-  .education-program strong {
-    display: block;
-    margin-bottom: 4px;
+  .socials a:hover { color: var(--text); border-color: var(--muted); }
+  .socials svg { width: 19px; height: 19px; }
+
+  /* Flow visual */
+  .flowcard {
+    position: relative; background: linear-gradient(180deg, var(--card-2), var(--card));
+    border: 1px solid var(--line); border-radius: 20px; padding: 1.3rem 1.3rem 1.1rem;
+    box-shadow: 0 30px 80px -30px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.04);
   }
-}
-  </style>
+  .flowcard .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem; }
+  .flowcard .top span { font-size: .78rem; color: var(--muted); }
+  .flowcard .top .live { color: #3ddc84; display: inline-flex; align-items: center; gap: .4rem; }
+  .flowcard .top .live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: blink 1.6s infinite; }
+  @keyframes blink { 50% { opacity: .25; } }
+  .flowcard h2 { font-size: 1.05rem; margin: 0 0 .2rem; font-weight: 650; }
+  .flowcard p.sub { margin: 0 0 .4rem; font-size: .9rem; color: var(--muted); }
+  .flowsvg { width: 100%; height: auto; display: block; }
+  .flowsvg .node rect { fill: var(--bg-2); stroke: var(--line); stroke-width: 1.2; }
+  .flowsvg .node text { fill: var(--text); font: 600 12.5px Archivo, sans-serif; }
+  .flowsvg .node .s { fill: var(--muted); font: 400 10.5px "JetBrains Mono", monospace; }
+  .flowsvg .path { fill: none; stroke: var(--line); stroke-width: 2; }
+  .flowsvg .dash { fill: none; stroke: var(--cyan); stroke-width: 2; stroke-dasharray: 6 10; animation: flow 1.4s linear infinite; opacity: .8; }
+  @keyframes flow { to { stroke-dashoffset: -32; } }
+  .flowsvg .pkt { fill: var(--amber); filter: drop-shadow(0 0 6px rgba(245,182,42,.8)); }
+  .flowsvg .icon { fill: none; stroke: var(--amber); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-top: .8rem; }
+  .kpi { background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: .7rem .8rem; }
+  .kpi b { display: block; font-size: 1.45rem; font-weight: 800; font-stretch: 112%; letter-spacing: -.02em; line-height: 1.1; }
+  .kpi b em { font-style: normal; color: var(--amber); }
+  .kpi span { font-size: .78rem; color: var(--muted); line-height: 1.3; display: block; margin-top: .2rem; }
+
+  /* Logo strip */
+  .strip { border-block: 1px solid var(--line); background: rgba(12,24,38,.6); }
+  .strip .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 1.3rem; flex-wrap: wrap; }
+  .strip p { margin: 0; color: var(--muted); font-size: .9rem; }
+  .strip ul { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; flex-wrap: wrap; align-items: center; }
+  .strip li { display: flex; align-items: center; gap: .6rem; font-weight: 600; font-size: .95rem; }
+  .strip img { width: 34px; height: 34px; border-radius: 8px; object-fit: contain; background: #fff; }
+
+  /* Sections */
+  section { padding-block: clamp(4rem, 9vw, 6.5rem); }
+  .sh { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.6rem; flex-wrap: wrap; }
+  .sh .k { color: var(--amber); font-size: .85rem; margin: 0 0 .5rem; }
+  .sh h2 { margin: 0; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; font-weight: 800; font-stretch: 115%; letter-spacing: -.03em; }
+  .sh p.note { margin: 0; max-width: 26rem; color: var(--muted); font-size: .95rem; }
+
+  /* Featured project */
+  .feature {
+    display: grid; grid-template-columns: 1.1fr 1fr; border: 1px solid var(--line); border-radius: 20px;
+    overflow: hidden; background: var(--card); margin-bottom: 1.4rem;
+  }
+  .feature .viz { background: var(--bg-2); border-right: 1px solid var(--line); padding: 1.5rem; display: grid; place-items: center; min-height: 340px; }
+  .feature .body { padding: clamp(1.5rem, 3vw, 2.3rem); display: flex; flex-direction: column; }
+  .tagline { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .pill { font-size: .78rem; padding: .25rem .65rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  .pill.hi { border-color: rgba(245,182,42,.4); color: var(--amber); background: rgba(245,182,42,.08); }
+  .feature h3 { margin: 0 0 .8rem; font-size: clamp(1.5rem, 2.6vw, 1.95rem); line-height: 1.1; font-weight: 750; font-stretch: 108%; letter-spacing: -.02em; }
+  .feature p { color: var(--muted); margin: 0 0 1rem; }
+  .pr { display: grid; gap: .75rem; margin: .3rem 0 1.4rem; }
+  .pr div { display: grid; grid-template-columns: 5.5rem 1fr; gap: .8rem; font-size: .95rem; }
+  .pr dt { color: var(--text); font-weight: 600; }
+  .pr dd { margin: 0; color: var(--muted); }
+  .pr .res dd { color: var(--text); }
+  .stack { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: 1rem; }
+  .stack span { font-size: .75rem; padding: .22rem .55rem; border-radius: 6px; background: var(--bg-2); color: var(--muted); border: 1px solid var(--line); }
+  .more { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1.2rem; color: var(--cyan); font-weight: 600; text-decoration: none; font-size: .95rem; }
+  .more:hover { text-decoration: underline; text-underline-offset: .2em; }
+
+  /* Project grid */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.3rem; }
+  .card.wide { grid-column: 1 / -1; }
+  .card.wide .thumb { aspect-ratio: auto; padding: 1.6rem; }
+  .card.wide .thumb svg { max-width: 560px; height: auto; }
+  .card .cb p + p { margin-top: .7rem; }
+  .card .stack { padding-top: 1.1rem; }
+  .card .go { text-decoration: none; display: inline-block; }
+  .card .go:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .card p.result { display: flex; gap: .5rem; align-items: flex-start; margin: .1rem 0 .9rem; padding: .55rem .75rem; border-radius: 8px;
+    background: rgba(245,182,42,.08); border: 1px solid rgba(245,182,42,.28); color: var(--text); font-weight: 600; font-size: .92rem; }
+  .card p.result svg { width: 17px; height: 17px; flex: none; margin-top: .15rem; fill: none; stroke: var(--amber); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .card p.result + p { margin-top: 0 !important; }
+  .sub-p { margin: -.6rem 0 1.4rem; color: var(--muted); max-width: 44rem; font-size: .95rem; }
+  .panel .intro-p { margin: -.6rem 0 1.2rem; color: var(--muted); }
+  .panel li strong { color: var(--text); font-weight: 650; }
+  .card {
+    display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--card); overflow: hidden; text-decoration: none; transition: transform .25s, border-color .25s;
+  }
+  .card:hover { border-color: #34506b; }
+  .card .thumb { aspect-ratio: 2/1; background: var(--bg-2); border-bottom: 1px solid var(--line); display: grid; place-items: center; padding: 1rem; }
+  .card .thumb svg { width: 100%; height: 100%; }
+  .card .cb { padding: 1.2rem 1.25rem 1.3rem; display: flex; flex-direction: column; flex: 1; }
+  .card .meta { font-size: .78rem; color: var(--muted); margin-bottom: .45rem; display: flex; justify-content: space-between; gap: .5rem; }
+  .card h3 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.25; font-weight: 650; }
+  .card p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.55; }
+  .card .go { margin-top: 1.1rem; padding-top: .9rem; border-top: 1px solid var(--line); align-self: stretch; font-size: .88rem; color: var(--cyan); font-weight: 600; }
+  .sub-h { margin: 3.2rem 0 1rem; color: var(--text) !important; font-size: 1.15rem; font-weight: 650; color: var(--muted); }
+
+
+  .grid.g3 { grid-template-columns: repeat(3, 1fr); }
+  .grid.g3c { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.3rem; }
+  .grid.g3c > .card { flex: 0 0 calc((100% - 2.6rem) / 3); min-width: 0; }
+  @media (max-width: 980px) { .grid.g3c > .card { flex-basis: calc((100% - 1.3rem) / 2); } }
+  @media (max-width: 640px) { .grid.g3c > .card { flex-basis: 100%; } }
+  .card .thumb { aspect-ratio: auto !important; height: 150px; padding: .8rem !important; }
+  .grid.g4 { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .grid.g4 .card .thumb { height: 120px; }
+  .card .thumb svg { max-height: 100%; }
+  .card .cb { padding: 1.1rem 1.2rem 1.15rem; }
+  .card h3 { font-size: 1.08rem; }
+  .card p { font-size: .9rem; }
+  .card p.result { font-size: .86rem; padding: .45rem .65rem; margin-bottom: .7rem; }
+  .more-txt { margin-top: .5rem; }
+  .more-txt summary { cursor: pointer; color: var(--cyan); font-size: .85rem; font-weight: 600; list-style: none; display: inline-flex; align-items: center; gap: .3rem; }
+  .more-txt summary::-webkit-details-marker { display: none; }
+  .more-txt summary::after { content: "+"; font-weight: 700; }
+  .more-txt[open] summary::after { content: "−"; }
+  .more-txt[open] summary { margin-bottom: .45rem; }
+  .card .stack { padding-top: .9rem; }
+  .card .stack span { font-size: .72rem; }
+  .card .go { margin-top: .9rem; padding-top: .75rem; font-size: .86rem; }
+  @media (max-width: 1100px) { .grid.g4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 980px) { .grid.g3 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .grid.g3, .grid.g4, .grid.g2 { grid-template-columns: 1fr; } }
+  /* chart styles in thumbs */
+  .ax { stroke: var(--line); stroke-width: 1; }
+  .bar { fill: #24405a; }
+  .bar.a { fill: var(--amber); }
+  .ln { fill: none; stroke: var(--cyan); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .ln.f { stroke: var(--amber); stroke-dasharray: 5 5; }
+  .area { fill: url(#gcy); }
+  .tx { fill: var(--muted); font: 500 9px "JetBrains Mono", monospace; }
+  .tb { fill: var(--text); font: 700 15px Archivo, sans-serif; }
+
+  /* Experience */
+  .exp { display: grid; grid-template-columns: 1fr 2.2fr; gap: 3rem; }
+  .tabs { display: flex; flex-direction: column; gap: .3rem; position: sticky; top: 90px; align-self: start; }
+  .tab {
+    all: unset; cursor: pointer; display: flex; align-items: center; gap: .8rem; padding: .85rem 1rem; border-radius: 12px;
+    border: 1px solid transparent; color: var(--muted); transition: background .2s, color .2s, border-color .2s;
+  }
+  .tab img { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; background: #fff; flex: none; box-shadow: 0 0 0 1px var(--line); }
+  .tab b { display: block; color: inherit; font-weight: 600; font-size: .98rem; line-height: 1.25; }
+  .tab small { font-size: .8rem; }
+  .tab:hover { color: var(--text); }
+  .tab[aria-selected="true"] { background: var(--card); border-color: var(--line); color: var(--text); }
+  .tab:focus-visible { outline: 2px solid var(--amber); }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.4rem, 3vw, 2.2rem); }
+  .panel[hidden] { display: none; }
+  .panel .when { color: var(--amber); font-size: .85rem; }
+  .panel h3 { margin: .35rem 0 .2rem; font-size: 1.5rem; font-weight: 750; font-stretch: 106%; letter-spacing: -.01em; line-height: 1.2; }
+  .panel .org { margin: 0 0 1.4rem; color: var(--muted); }
+  .panel ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .85rem; }
+  .panel li { position: relative; padding-left: 1.5rem; color: #c9d5e1; }
+  .panel li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--amber); }
+  .panel .stack { margin-top: 1.5rem; }
+
+
+  .ph { display: flex; gap: 1.3rem; align-items: center; margin-bottom: 1.4rem; }
+  .ph .org { margin: 0; }
+  .plogo { width: 88px; height: 88px; flex: none; border-radius: 18px; object-fit: cover; background: #fff;
+    box-shadow: 0 0 0 1px var(--line), 0 10px 30px -12px rgba(0,0,0,.6); }
+  @media (max-width: 640px) { .ph { flex-direction: column; align-items: flex-start; gap: .9rem; } .plogo { width: 72px; height: 72px; border-radius: 16px; } }
+  /* Education + skills */
+  .edu-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1.2rem; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.8rem; }
+  .edu-top { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.3rem; }
+  .edu-top img { width: 72px; height: 72px; border-radius: 16px; background: #fff; object-fit: cover; }
+  .edu-top h3 { margin: 0; font-size: 1.2rem; line-height: 1.25; }
+  .edu-top p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .facts div { background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: .75rem .9rem; }
+  .facts span { display: block; font-size: .78rem; color: var(--muted); }
+  .facts b { font-size: 1.02rem; font-weight: 650; }
+  .gpa { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+  .gpa svg { width: 74px; height: 74px; flex: none; }
+  .gpa p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem 1.6rem; }
+  .skill-groups h4 { margin: 0 0 .6rem; font-size: .95rem; font-weight: 650; display: flex; align-items: center; gap: .5rem; }
+  .skill-groups h4 svg { width: 18px; height: 18px; stroke: var(--amber); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips span { font-size: .85rem; padding: .3rem .65rem; border-radius: 7px; background: var(--bg-2); border: 1px solid var(--line); color: #c9d5e1; }
+
+  /* Contact */
+  .cta {
+    position: relative; overflow: hidden; border-radius: 24px; border: 1px solid var(--line);
+    background: radial-gradient(40rem 20rem at 100% 0%, rgba(245,182,42,.16), transparent 60%), var(--card);
+    padding: clamp(2rem, 6vw, 4rem); display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: end;
+  }
+  .cta h2 { margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1; font-weight: 800; font-stretch: 116%; letter-spacing: -.035em; }
+  .cta p { margin: 0; color: var(--muted); max-width: 32rem; font-size: 1.05rem; }
+  .cta .side { display: flex; flex-direction: column; gap: .7rem; align-items: stretch; }
+  .cta .side .btn { justify-content: center; }
+  .copy { all: unset; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: .8rem;
+    padding: .7rem .9rem; border-radius: 10px; border: 1px dashed var(--line); color: var(--muted); font-size: .88rem; }
+  .copy em { font-style: normal; font-weight: 600; color: var(--cyan); }
+  .copy:hover { border-color: var(--muted); color: var(--text); }
+  .copy:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+  footer { padding: 2rem 0 2.5rem; color: var(--muted); font-size: .88rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--text); }
+
+  /* Reveal */
+  .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .rv.in { opacity: 1; transform: none; }
+  .h-in > * { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+  .h-in > *:nth-child(2) { animation-delay: .08s; } .h-in > *:nth-child(3) { animation-delay: .16s; }
+  .h-in > *:nth-child(4) { animation-delay: .24s; } .h-in > *:nth-child(5) { animation-delay: .32s; } .h-in > *:nth-child(6) { animation-delay: .4s; }
+  @keyframes up { from { opacity: 0; transform: translateY(16px); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rv { opacity: 1; transform: none; }
+    .flowsvg .pkt { display: none; }
+  }
+
+  @media (max-width: 980px) {
+    .hero-grid, .feature, .exp, .edu-grid, .cta { grid-template-columns: 1fr; }
+    .feature .viz { border-right: 0; border-bottom: 1px solid var(--line); min-height: 0; }
+    .grid { grid-template-columns: 1fr; }
+    .tabs { position: static; flex-direction: row; overflow-x: auto; padding-bottom: .3rem; }
+    .tab { flex: none; }
+  }
+  @media (max-width: 640px) {
+    .nav ul li.h { display: none; }
+    .logo .nm { display: none; }
+    .flowcard .top span:first-child { display: none; }
+    .flowcard .top { justify-content: flex-start; }
+    .kpi b { white-space: nowrap; }
+    .kpi { padding: .6rem; }
+    .strip ul { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1rem; }
+    .strip li { font-size: .85rem; }
+    .ctas.four { grid-template-columns: 1fr 1fr; justify-content: stretch; }
+    .nav ul { gap: 1rem; }
+    .grid, .skill-groups { grid-template-columns: 1fr; }
+    .kpi b { font-size: 1.05rem; }
+    .pr div { grid-template-columns: 1fr; gap: .1rem; }
+    .tab small { display: none; }
+  }
+
+  /* ---- Light theme ---- */
+  [data-theme="light"] { --bg: #f4f6f9; --bg-2: #eaeff4; --card: #ffffff; --card-2: #f8fafc; --line: #d9e1e8;
+    --text: #0f1b2a; --muted: #566778; --amber: #b8730a; --cyan: #0b6f8c; color-scheme: light; }
+  [data-theme="light"] body::before { background: radial-gradient(60rem 40rem at 85% -10%, rgba(11,111,140,.08), transparent 60%), radial-gradient(50rem 35rem at -10% 30%, rgba(184,115,10,.06), transparent 60%); }
+  [data-theme="light"] .nav { background: rgba(244,246,249,.8); border-bottom-color: var(--line); }
+  [data-theme="light"] .btn-main { background: #f5b62a; color: #121212; }
+  [data-theme="light"] .btn-main:hover { background: #ffc845; }
+  [data-theme="light"] .panel li, [data-theme="light"] .chips span, [data-theme="light"] ul.ticks li, [data-theme="light"] .stack span { color: #2b3a4a; }
+  [data-theme="light"] .note { color: #33475a; }
+  [data-theme="light"] #experience { background: #eef2f6 !important; }
+  [data-theme="light"] .card, [data-theme="light"] .panel, [data-theme="light"] .box, [data-theme="light"] .cta, [data-theme="light"] .fact { box-shadow: 0 1px 2px rgba(15,27,42,.05), 0 8px 24px -12px rgba(15,27,42,.12); }
+  [data-theme="light"] .logo i { background: #f5b62a; color: #0f1b2a; }
+  [data-theme="light"] .headshot { border-color: #f5b62a; }
+  /* chart "screens" stay dark in light mode, like a monitor on a desk */
+  [data-theme="light"] .thumb, [data-theme="light"] .flowcard, [data-theme="light"] .visual:not(.light) { --bg: #08111c; --bg-2: #0c1826; --card: #0f1d2d; --card-2: #132538; --line: #1f3347;
+    --text: #e7eef5; --muted: #8fa2b5; --amber: #f5b62a; --cyan: #5cc8e6; color: var(--text); }
+  [data-theme="light"] .thumb { background: #0c1826; }
+  [data-theme="light"] .visual:not(.light) { background: #0f1d2d; border-color: #1f3347; }
+  [data-theme="light"] .flowcard { background: linear-gradient(180deg, #132538, #0f1d2d); border-color: #1f3347; }
+
+  .theme-btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; height: 36px; padding: 0 .75rem;
+    border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: .88rem; font-weight: 600; }
+  .theme-btn:hover { color: var(--text); border-color: var(--muted); }
+  .theme-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+  .theme-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-btn .sun { display: none; } [data-theme="light"] .theme-btn .sun { display: block; } [data-theme="light"] .theme-btn .moon { display: none; }
+  @media (max-width: 640px) { .theme-btn .lbl { display: none; } .theme-btn { padding: 0; width: 36px; justify-content: center; } }
+</style>
 </head>
- 
 <body>
-  <nav class="navbar">
-    <a class="brand" href="#home">
-      <span class="brand-mark">HS</span>
-      <span>Hossain Sowrob</span>
-    </a>
- 
-    <div class="nav-actions">
-      <div class="nav-links">
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gcy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc8e6" stop-opacity=".35"/><stop offset="1" stop-color="#5cc8e6" stop-opacity="0"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>HS</i><span class="nm">Hossain Sowrob</span></a>
+    <ul>
+      <li class="h"><a href="#experience">Experience</a></li>
+      <li class="h"><a href="#education">Education</a></li>
+      <li class="h"><a href="#work">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button class="theme-btn" type="button" aria-label="Switch to light mode"><svg class="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="lbl">Light</span></button></li>
+      <li><a class="cv" href="assets/image/Hossain%20Sowrob%20Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="h-in">
+        <div class="id-row"><img class="headshot" src="assets/image/hossain-headshot.jpg" alt="Hossain Sowrob" width="92" height="92"></div>
+        <h1>Hossain<br><span class="last">Sowrob</span></h1>
+        <p class="role">Supply Chain &amp; Business Analytics</p>
+        <p class="lede">Supply chain intern at <strong>Flowserve</strong> and analytics student at <strong>Western Michigan University</strong>. I help supply chain teams see what's really happening and spend less time on manual work.</p>
+        <div class="ctas four">
+          <a class="btn btn-main" href="#experience">Experience</a>
+          <a class="btn btn-ghost" href="#education">Education</a>
+          <a class="btn btn-ghost" href="#work">Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/hossainsowrob/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v6.45h-4v-5.7c0-1.36-.03-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.8h-4z"/></svg></a>
+          <a href="https://github.com/hossainsowrob" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+          <a href="mailto:sowrobh2003@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
       </div>
- 
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle light and dark mode">
-        ☾ Dark
-      </button>
+
+      <div class="flowcard h-in" aria-labelledby="fc-t">
+        <div class="top"><span class="mono">flowserve / requisition-check</span><span class="live mono">running 5× daily</span></div>
+        <h2 id="fc-t">The automation I co-built at Flowserve</h2>
+        <p class="sub">A manual SAP check, now hands-free from start to Teams alert.</p>
+        <svg class="flowsvg" viewBox="0 0 480 170" role="img" aria-label="Flow: scheduler, SAP, Python script, shared folder, Power Automate, Teams notification">
+          <path id="p1" class="path" d="M78 52 H402 V134 H78"/>
+          <path class="dash" d="M78 52 H402 V134 H78"/>
+          <circle class="pkt" r="5"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+          <g class="node"><rect x="12" y="28" width="132" height="48" rx="10"/><path class="icon" d="M30 44a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 4v4l3 2"/><text x="46" y="49">Scheduler</text><text class="s" x="46" y="64">5 runs / day</text></g>
+          <g class="node"><rect x="174" y="28" width="132" height="48" rx="10"/><path class="icon" d="M190 45h16v14h-16zM194 50h8M194 54h5"/><text x="214" y="49">SAP</text><text class="s" x="214" y="64">requisitions</text></g>
+          <g class="node"><rect x="336" y="28" width="132" height="48" rx="10"/><path class="icon" d="M355 45l-4 4 4 4M365 45l4 4-4 4"/><text x="376" y="49">Python</text><text class="s" x="376" y="64">runs the steps</text></g>
+          <g class="node"><rect x="336" y="110" width="132" height="48" rx="10"/><path class="icon" d="M350 129h6l2 2h10v10h-18z"/><text x="376" y="131">Shared folder</text><text class="s" x="376" y="146">screenshot log</text></g>
+          <g class="node"><rect x="174" y="110" width="132" height="48" rx="10"/><path class="icon" d="M195 125l-5 9h6l-3 8 8-11h-6l3-6z"/><text x="214" y="131">Power Automate</text><text class="s" x="214" y="146">file trigger</text></g>
+          <g class="node"><rect x="12" y="110" width="132" height="48" rx="10" style="stroke:var(--amber)"/><path class="icon" d="M26 127h16v10h-9l-4 4v-4h-3z"/><text x="46" y="131" style="fill:var(--amber)">Teams alert</text><text class="s" x="46" y="146">team notified</text></g>
+        </svg>
+        <div class="kpis">
+          <div class="kpi"><b><em>~75</em> min</b><span>manual work saved per day</span></div>
+          <div class="kpi"><b>2</b><span>Power BI reports in daily use</span></div>
+          <div class="kpi"><b>Top <em>15</em></b><span>national, CSBS bank case</span></div>
+        </div>
+      </div>
     </div>
-  </nav>
- 
-  <main id="home" class="container">
-    <section class="hero">
-      <div>
-        <div class="eyebrow">
-          <span class="status-dot"></span>
-          Business Analytics & Supply Chain student
+  </div>
+
+    <!-- EXPERIENCE -->
+  <section id="experience" style="background:rgba(12,24,38,.5);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sh rv"><div><p class="k mono">Career</p><h2>Experience</h2></div></div>
+      <div class="exp rv">
+        <div class="tabs" role="tablist" aria-label="Roles">
+          <button class="tab" role="tab" aria-selected="true" aria-controls="j1" id="t1"><img src="assets/image/flowserve-logo-clean.png" alt=""><span><b>Flowserve</b><small>Aug 2026 – now</small></span></button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="j2" id="t2" tabindex="-1"><img src="assets/image/wmu-logo.jpeg" alt=""><span><b>WMU Student Center</b><small>Oct 2025 – May 2026</small></span></button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="j3" id="t3" tabindex="-1"><img src="assets/image/rocket-logo-square.png" alt=""><span><b>Rocket Mortgage</b><small>Externship</small></span></button>
         </div>
- 
-        <h1>Hossain<br><span>Sowrob</span></h1>
- 
-        <h2>
-         I enjoy connecting with people,understanding how people work, identifying process challenges, 
-         and building practical solutions. Through analytics, automation, and continuous 
-         improvement, I create efficient and reliable ways to get work done. 
-        </h2>
- 
-        <div class="button-row">
-          <a class="button button-primary" href="#projects">Explore My Work ↗</a>
- 
-          <a
-            class="button button-secondary"
-            href="assets/image/Hossain%20Sowrob%20Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer">
-            View Résumé
-          </a>
-        </div>
- 
-        <div class="quick-links">
-          <a href=mailto:Sowrobh2003@gmail.com>Email</a>
-          ·
-          <a href=https://github.com/hossainsowrob target="_blank" rel="noopener noreferrer">GitHub</a>
-          ·
-          Kalamazoo, Michigan
-        </div>
-      </div>
- 
-      <div class="photo-area">
-        <div class="photo-shadow"></div>
- 
-        <div class="photo-frame">
-          <img
-            src="assets/image/hossain-headshot.jpg"
-            alt="Professional headshot of Hossain Sowrob">
-        </div>
- 
-        <div class="photo-note photo-note-bottom">
-          <small>Supply Chain Intern</small>
-          <strong>@FLOWSERVE</strong>
-        </div>
-      </div>
-    </section>
- 
-    <section id="experience">
-      <div class="section-heading experience-heading">
         <div>
-          <div class="eyebrow">
-            <span class="status-dot"></span>
-            Professional Journey
-          </div>
- 
-          <h2>Experience across analytics, operations, and service.</h2>
-        </div>
- 
-        <p>
-          Select a role to explore responsibilities, contributions, and skills developed.
-        </p>
-      </div>
- 
-      <div class="experience-layout">
-        <aside class="experience-menu">
-          <button class="experience-tab active" data-role="flowserve">
-            <span class="experience-number">01</span>
-            <span>
-              <strong>Flowserve Corporation</strong>
-              <small>Supply Chain Intern</small>
-            </span>
-          </button>
- 
-          <button class="experience-tab" data-role="rocket">
-            <span class="experience-number">02</span>
-            <span>
-              <strong>Rocket Mortgage</strong>
-              <small>Externship Participant</small>
-            </span>
-          </button>
- 
-          <button class="experience-tab" data-role="wmu">
-            <span class="experience-number">03</span>
-            <span>
-              <strong>WMU Student Center</strong>
-              <small>Office & Information Center</small>
-            </span>
-          </button>
-        </aside>
- 
-        <div class="experience-detail">
-          <article class="role-panel active" id="flowserve">
-            <div class="role-topline">
-              <div class="company-brand">
-                <img
-                  src="assets/image/flowserve-logo.jpeg"
-                  alt="Flowserve logo"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
- 
-                <span class="logo-fallback">F</span>
- 
-                <div>
-                  <p class="company-name">Flowserve Corporation · Kalamazoo, Michigan</p>
-                  <h3>Supply Chain Intern</h3>
-                </div>
-              </div>
- 
-              <span class="date-pill">August 2026 – Present</span>
-            </div>
- 
-            <div class="role-details">
-              <p>
-                <strong>Power BI Reporting:</strong> Developed two Power BI solutions
-                for supply-chain operations: an operational performance report that
-                provides visibility into priorities, trends, and exceptions, and an
-                inventory-adjustment report that helps teams review adjustment activity
-                and focus follow-up efforts. Designed reports with KPI summaries,
-                trend analysis, category comparisons, filters, and record-level detail.
-              </p>
- 
-              <p>
-                <strong>Workflow Automation:</strong> Co-developed an AI-enabled
-                requisition automation workflow using Python, Power Automate, batch
-                scripting, and AI-assisted validation. Helped map manual process steps,
-                validate requirements with stakeholders, and improve workflow consistency,
-                reducing repetitive processing time by approximately 75 minutes per day.
-              </p>
- 
-              <p>
-                <strong>Excel VBA Reporting:</strong> Repaired and enhanced an Excel
-                VBA reporting tool used to organize purchasing-exception information.
-                Improved business-rule logic and created flexible filtered outputs across
-                relevant business dimensions, helping users prepare structured information
-                for review, system updates, and supplier follow-up.
-              </p>
- 
-              <p>
-                <strong>Purchasing Operations & Stakeholder Support:</strong> Support
-                daily purchasing operations through purchase-order creation, SAP and Excel
-                analysis, and coordination with internal stakeholders. Collaborate with
-                buyers, planners, and operations teams to understand workflow needs,
-                validate reporting logic, refine tools, and identify process improvements.
-              </p>
-            </div>
- 
-            <div class="tags">
-              <span class="tag">Power BI</span>
-              <span class="tag">Power Query</span>
-              <span class="tag">DAX</span>
-              <span class="tag">Excel VBA</span>
-              <span class="tag">Python</span>
-              <span class="tag">Power Automate</span>
-              <span class="tag">SAP</span>
-              <span class="tag">Process Improvement</span>
-            </div>
-          </article>
- 
-          <article class="role-panel" id="rocket">
-            <div class="role-topline">
-              <div class="company-brand">
-                <img
-                  src="assets/image/rocket-logo.png"
-                  alt="Rocket Mortgage logo"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
- 
-                <span class="logo-fallback">R</span>
- 
-                <div>
-                  <p class="company-name">Rocket Mortgage</p>
-                  <h3>Externship Participant</h3>
-                </div>
-              </div>
- 
-              <span class="date-pill">Externship</span>
-            </div>
- 
-            <p class="role-summary">
-              Participated in a professional externship focused on business operations,
-              financial services, career development, and cross-functional collaboration.
-            </p>
- 
-            <ul class="role-list">
-              <li>Participated in career exploration and professional development activities in a financial-services environment.</li>
-              <li>Learned from industry professionals about customer experience, technology, operations, and teamwork.</li>
-              <li>Strengthened communication, business analysis, and problem-solving skills through externship activities.</li>
+          <div class="panel" role="tabpanel" id="j1" aria-labelledby="t1">
+            <div class="ph"><img class="plogo" src="assets/image/flowserve-logo-clean.png" alt="Flowserve logo" width="88" height="88"><div><span class="when mono">August 2026 – Present · Kalamazoo, Michigan</span>
+            <h3>Supply Chain Intern</h3>
+            <p class="org">Flowserve Corporation</p></div></div>
+            <ul>
+              <li><strong>Power BI Reporting:</strong> Developed two Power BI solutions for supply-chain operations: an operational performance report that provides visibility into priorities, trends, and exceptions, and an inventory-adjustment report that helps teams review adjustment activity and focus follow-up efforts. Designed reports with KPI summaries, trend analysis, category comparisons, filters, and record-level detail.</li>
+              <li><strong>Workflow Automation:</strong> Co-developed an AI-enabled requisition automation workflow using Python, Power Automate, batch scripting, and AI-assisted validation. Helped map manual process steps, validate requirements with stakeholders, and improve workflow consistency, reducing repetitive processing time by approximately 75 minutes per day.</li>
+              <li><strong>Excel VBA Reporting:</strong> Repaired and enhanced an Excel VBA reporting tool used to organize purchasing-exception information. Improved business-rule logic and created flexible filtered outputs across relevant business dimensions, helping users prepare structured information for review, system updates, and supplier follow-up.</li>
+              <li><strong>Purchasing Operations &amp; Stakeholder Support:</strong> Support daily purchasing operations through purchase-order creation, SAP and Excel analysis, and coordination with internal stakeholders. Collaborate with buyers, planners, and operations teams to understand workflow needs, validate reporting logic, refine tools, and identify process improvements.</li>
             </ul>
- 
-            <div class="tags">
-              <span class="tag">Business Operations</span>
-              <span class="tag">Professional Development</span>
-              <span class="tag">Financial Services</span>
-              <span class="tag">Communication</span>
-            </div>
-          </article>
- 
-          <article class="role-panel" id="wmu">
-            <div class="role-topline">
-              <div class="company-brand">
-                <img
-                  src="assets/image/wmu-logo.jpeg"
-                  alt="Western Michigan University logo"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
- 
-                <span class="logo-fallback">W</span>
- 
-                <div>
-                  <p class="company-name">Western Michigan University · Kalamazoo, Michigan</p>
-                  <h3>Administrative Office Assistant & Information Center Associate</h3>
-                </div>
-              </div>
- 
-              <span class="date-pill">October 2025 – May 2026</span>
-            </div>
- 
-            <p class="role-summary">
-              Supported high-volume office and information-center operations while
-              maintaining accurate records and coordinating campus communication.
-            </p>
- 
-            <ul class="role-list">
+            <div class="stack"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Excel VBA</span><span>Python</span><span>Power Automate</span><span>SAP</span><span>Process Improvement</span></div>
+          </div>
+          <div class="panel" role="tabpanel" id="j2" aria-labelledby="t2" hidden>
+            <div class="ph"><img class="plogo" src="assets/image/wmu-logo.jpeg" alt="Western Michigan University logo" width="88" height="88"><div><span class="when mono">October 2025 – May 2026 · Kalamazoo, Michigan</span>
+            <h3>Administrative Office Assistant &amp; Information Center Associate</h3>
+            <p class="org">Western Michigan University</p></div></div>
+            <p class="intro-p">Supported high-volume office and information-center operations while maintaining accurate records and coordinating campus communication.</p>
+            <ul>
               <li>Managed confidential databases for more than 500 students using validation and quality-control practices.</li>
               <li>Analyzed operational logs and visitor inquiry patterns to identify workflow-improvement opportunities.</li>
               <li>Coordinated logistics and cross-department communication for more than 40 weekly campus events.</li>
               <li>Provided front-line information support and helped maintain organized, responsive office operations.</li>
             </ul>
- 
-            <div class="tags">
-              <span class="tag">Operations Support</span>
-              <span class="tag">Data Quality</span>
-              <span class="tag">Event Coordination</span>
-              <span class="tag">Customer Service</span>
-              <span class="tag">Communication</span>
-            </div>
-          </article>
+            <div class="stack"><span>Operations Support</span><span>Data Quality</span><span>Event Coordination</span><span>Customer Service</span><span>Communication</span></div>
+          </div>
+          <div class="panel" role="tabpanel" id="j3" aria-labelledby="t3" hidden>
+            <div class="ph"><img class="plogo" src="assets/image/rocket-logo-square.png" alt="Rocket Mortgage logo" width="88" height="88"><div><span class="when mono">Externship</span>
+            <h3>Externship Participant</h3>
+            <p class="org">Rocket Mortgage</p></div></div>
+            <p class="intro-p">Participated in a professional externship focused on business operations, financial services, career development, and cross-functional collaboration.</p>
+            <ul>
+              <li>Participated in career exploration and professional development activities in a financial-services environment.</li>
+              <li>Learned from industry professionals about customer experience, technology, operations, and teamwork.</li>
+              <li>Strengthened communication, business analysis, and problem-solving skills through externship activities.</li>
+            </ul>
+            <div class="stack"><span>Business Operations</span><span>Professional Development</span><span>Financial Services</span><span>Communication</span></div>
+          </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-     <section id="education" class="education-section">
-<div class="education-heading">
-<span class="education-kicker">Education</span>
-<h2> Western Michigan University.</h2>
-</div>
- 
-  <article class="education-card">
-<div class="education-glow"></div>
- 
-    <div class="education-logo-wrap">
-<img
-        src="assets/image/wmu-logo.jpeg"
-        alt="Western Michigan University logo"
-        onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
- 
-      <span class="education-logo-fallback">W</span>
-</div>
- 
-    <div class="education-content">
-<p class="education-school">HAWORTH COLLEGE OF BUSINESS</p>
-<h3>Bachelor of Business Administration</h3>
- 
-      <p class="education-program">
-        Major: <strong>Business Analytics</strong>
-<span>•</span>
-        Minor: <strong>Supply Chain Management</strong>
-</p>
-</div>
- 
-    <div class="education-stats">
-<div>
-<span>CGPA</span>
-<strong>3.56 /4.00</strong>
-</div>
- 
-      <div>
-<span>Expected</span>
-<strong>May 2028</strong>
-</div>
- 
-      <div>
-<span>Location</span>
-<strong>Kalamazoo, MI</strong>
-</div>
-</div>
-</article>
-</section>
- 
-    <section id="projects">
-      <div class="section-heading">
-        <div class="eyebrow">
-          <span class="status-dot"></span>
-          Portfolio
+  <!-- EDUCATION + SKILLS -->
+  <section id="education" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="sh rv"><div><p class="k mono">Background</p><h2>Education &amp; skills</h2></div></div>
+      <div class="edu-grid">
+        <div class="box rv">
+          <div class="edu-top"><img src="assets/image/wmu-logo.jpeg" alt=""><div><h3>Western Michigan University</h3><p>Haworth College of Business</p></div></div>
+          <div class="facts">
+            <div><span>Degree</span><b>BBA</b></div>
+            <div><span>Graduating</span><b>May 2028</b></div>
+            <div><span>Major</span><b>Business Analytics</b></div>
+            <div><span>Minor</span><b>Supply Chain Mgmt.</b></div>
+          </div>
+          <div class="gpa">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="#1f3347" stroke-width="7"/><circle cx="40" cy="40" r="32" fill="none" stroke="#f5b62a" stroke-width="7" stroke-linecap="round" stroke-dasharray="178.9 201.1" transform="rotate(-90 40 40)"/><text x="40" y="46" text-anchor="middle" class="tb" style="font-size:17px">3.56</text></svg>
+            <p>Cumulative GPA out of 4.00</p>
+          </div>
         </div>
- 
-        <h2>Projects</h2>
- 
-        <p>
-          Professional and academic work in business intelligence, process
-          automation, forecasting, financial analysis, and operational analytics.
-        </p>
+        <div class="box rv">
+          <div class="skill-groups">
+            <div><h4><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reporting &amp; BI</h4><div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data modeling</span><span>Excel dashboards</span><span>PivotTables</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Analysis &amp; code</h4><div class="chips"><span>Python</span><span>pandas</span><span>SciPy</span><span>Prophet</span><span>Forecasting</span><span>Hypothesis testing</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Automation</h4><div class="chips"><span>Excel VBA</span><span>Power Automate</span><span>Batch scripting</span><span>Python scripts</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Supply chain</h4><div class="chips"><span>SAP purchasing</span><span>Purchase orders</span><span>Inventory analysis</span><span>Process improvement</span><span>Stakeholder work</span></div></div>
+          </div>
+        </div>
       </div>
- 
-      <div class="projects-divider">
-        <span>Professional Projects</span>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sh rv">
+        <div><p class="k mono">Selected work</p><h2>Projects</h2></div>
+        <p class="note">Professional and academic work in business intelligence, process automation, forecasting, financial analysis, and operational analytics.</p>
       </div>
- 
-      <p class="projects-subtext">
-        Applied workplace projects focused on reporting, process automation, and
-        operational decision support. Descriptions use confidentiality-safe language.
-      </p>
- 
-      <div class="portfolio-list">
-        <article class="portfolio-project">
-          <div class="project-number">P/01</div>
- 
-          <div class="project-main">
-            <p class="project-type">BUSINESS INTELLIGENCE · POWER BI</p>
+
+      <h3 class="sub-h">Professional projects</h3>
+      <p class="sub-p">Applied workplace projects focused on reporting, process automation, and operational decision support. Descriptions use confidentiality-safe language.</p>
+      <div class="grid g3">
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 400 260" aria-hidden="true" >
+            <rect x="0" y="0" width="400" height="260" rx="12" fill="#0f1d2d" stroke="#1f3347"/>
+            <rect x="0" y="0" width="400" height="30" rx="12" fill="#132538"/><rect x="0" y="18" width="400" height="12" fill="#132538"/>
+            <circle cx="16" cy="15" r="4" fill="#ff6b6b"/><circle cx="30" cy="15" r="4" fill="#f5b62a"/><circle cx="44" cy="15" r="4" fill="#3ddc84"/>
+            <text x="64" y="19" class="tx">Operational performance</text>
+            <g transform="translate(14,42)">
+              <rect width="114" height="52" rx="8" fill="#0c1826" stroke="#1f3347"/><text x="10" y="18" class="tx">Unacknowledged</text><text x="10" y="40" class="tb">KPI</text><path d="M60 38 l10-6 10 4 10-12 14 6" class="ln" style="stroke-width:1.6"/>
+              <rect x="122" width="114" height="52" rx="8" fill="#0c1826" stroke="#1f3347"/><text x="132" y="18" class="tx">Late orders</text><text x="132" y="40" class="tb">KPI</text><path d="M182 30 l10 6 10-4 10 8 14-6" class="ln" style="stroke:#f5b62a;stroke-width:1.6"/>
+              <rect x="244" width="114" height="52" rx="8" fill="#0c1826" stroke="#1f3347"/><text x="254" y="18" class="tx">Expedites</text><text x="254" y="40" class="tb">KPI</text><path d="M304 36 l10-8 10 6 10-4 14-8" class="ln" style="stroke-width:1.6"/>
+            </g>
+            <g transform="translate(14,104)">
+              <rect width="222" height="142" rx="8" fill="#0c1826" stroke="#1f3347"/>
+              <text x="10" y="18" class="tx">Trend by week</text>
+              <path d="M14 120 L44 98 L74 104 L104 80 L134 86 L164 62 L194 54 L210 46 V128 H14 Z" class="area"/>
+              <path d="M14 120 L44 98 L74 104 L104 80 L134 86 L164 62 L194 54 L210 46" class="ln"/>
+              <rect x="244" width="114" height="142" rx="8" fill="#0c1826" stroke="#1f3347"/>
+              <text x="254" y="18" class="tx">By team</text>
+              <rect x="254" y="32" width="90" height="12" rx="3" class="bar a"/><rect x="254" y="52" width="70" height="12" rx="3" class="bar"/><rect x="254" y="72" width="56" height="12" rx="3" class="bar"/><rect x="254" y="92" width="40" height="12" rx="3" class="bar"/><rect x="254" y="112" width="26" height="12" rx="3" class="bar"/>
+            </g>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Business intelligence · Power BI</span><span>2026</span></div>
             <h3>Supply Chain Operations Reporting</h3>
- 
-            <p>
-              Developed two Power BI reporting solutions for supply-chain operations:
-              an operational-performance report for reviewing priorities, trends, and
-              exceptions, and an inventory-adjustment report for analysis and follow-up
-              prioritization.
-            </p>
- 
-            <p>
-              Built summary and detailed-analysis views combining KPI reporting, trend
-              analysis, category comparisons, filters, and record-level investigation.
-              Partnered with stakeholders to refine requirements and align reporting
-              with recurring operational reviews.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">Power BI</span>
-              <span class="tag">Power Query</span>
-              <span class="tag">DAX</span>
-              <span class="tag">Data Modeling</span>
-              <span class="tag">Dashboard Design</span>
-            </div>
- 
-            <a class="project-link" href="projects/powerbi-dashboard.html">
-              View Project Details →
-            </a>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>2 Power BI reports supporting recurring operational reviews</p>
+            <p>Developed two Power BI reporting solutions for supply-chain operations: an operational-performance report for reviewing priorities, trends, and exceptions, and an inventory-adjustment report for analysis and follow-up prioritization.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Built summary and detailed-analysis views combining KPI reporting, trend analysis, category comparisons, filters, and record-level investigation. Partnered with stakeholders to refine requirements and align reporting with recurring operational reviews.</p></details>
+            <div class="stack"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Data Modeling</span><span>Dashboard Design</span></div>
+            <a class="go" href="projects/powerbi-dashboard.html">View project details ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
- 
-        <article class="portfolio-project">
-          <div class="project-number">P/02</div>
- 
-          <div class="project-main">
-            <p class="project-type">WORKFLOW AUTOMATION · PYTHON</p>
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
+            <rect x="8" y="46" width="40" height="28" rx="6" fill="#0f1d2d" stroke="#1f3347"/><text x="16" y="64" class="tx">SAP</text>
+            <rect x="80" y="46" width="40" height="28" rx="6" fill="#0f1d2d" stroke="#1f3347"/><text x="86" y="64" class="tx">.py</text>
+            <rect x="152" y="46" width="40" height="28" rx="6" fill="#0f1d2d" stroke="#f5b62a"/><text x="156" y="64" class="tx" style="fill:#f5b62a">Teams</text>
+            <path d="M48 60 H80 M120 60 H152" class="ln" style="stroke-dasharray:4 4"/>
+            <text x="100" y="104" text-anchor="middle" class="tb" style="font-size:14px;fill:#f5b62a">−75 min / day</text>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Workflow automation · Python</span><span>2026</span></div>
             <h3>AI-Enabled Requisition Alignment Automation</h3>
- 
-            <p>
-              Co-developed an AI-enabled workflow that automated repetitive
-              requisition-related tasks through Python, Power Automate, batch
-              scripting, and AI-assisted validation.
-            </p>
- 
-            <p>
-              Collaborated with stakeholders to map the manual process, validate
-              requirements, and improve processing consistency. The solution reduced
-              repetitive processing time by approximately 75 minutes per day.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">SAP</span>
-              <span class="tag">Python</span>
-              <span class="tag">Power Automate</span>
-              <span class="tag">Batch Scripting</span>
-              <span class="tag">Microsoft Teams</span>
-              <span class="tag">Process Improvement</span>
-            </div>
- 
-            <a class="project-link" href="projects/requisition-automation.html">
-              View Project Details →
-            </a>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>~75 minutes of repetitive processing saved per day</p>
+            <p>Co-developed an AI-enabled workflow that automated repetitive requisition-related tasks through Python, Power Automate, batch scripting, and AI-assisted validation.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Collaborated with stakeholders to map the manual process, validate requirements, and improve processing consistency. The solution reduced repetitive processing time by approximately 75 minutes per day.</p></details>
+            <div class="stack"><span>SAP</span><span>Python</span><span>Power Automate</span><span>Batch Scripting</span><span>Microsoft Teams</span><span>Process Improvement</span></div>
+            <a class="go" href="projects/requisition-automation.html">View project details ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
- 
-        <article class="portfolio-project">
-          <div class="project-number">P/03</div>
- 
-          <div class="project-main">
-            <p class="project-type">REPORTING AUTOMATION · EXCEL VBA</p>
-            <h3>Excel VBA Reporting & Follow-Up Automation</h3>
- 
-            <p>
-              Repaired and enhanced an Excel VBA reporting tool used to retrieve,
-              organize, and filter purchasing-exception data across relevant
-              operational dimensions.
-            </p>
- 
-            <p>
-              Improved business-rule logic and output flexibility so users could
-              prepare information for review, support system updates, and complete
-              structured supplier follow-up more efficiently.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">Excel</span>
-              <span class="tag">VBA</span>
-              <span class="tag">SAP</span>
-              <span class="tag">Reporting Automation</span>
-              <span class="tag">Process Improvement</span>
-            </div>
- 
-            <a class="project-link" href="projects/vba-automation.html">
-              View Project Details →
-            </a>
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
+            <g fill="#0f1d2d" stroke="#1f3347">
+              <rect x="20" y="14" width="160" height="92" rx="6"/>
+            </g>
+            <path d="M20 32 H180 M20 50 H180 M20 68 H180 M20 86 H180 M60 14 V106 M110 14 V106 M145 14 V106" class="ax"/>
+            <rect x="21" y="51" width="158" height="17" fill="rgba(245,182,42,.18)"/>
+            <rect x="21" y="87" width="158" height="18" fill="rgba(245,182,42,.18)"/>
+            <text x="26" y="27" class="tx">PO</text><text x="66" y="27" class="tx">Status</text><text x="116" y="27" class="tx">Days</text><text x="150" y="27" class="tx">Buyer</text>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Reporting automation · Excel VBA</span><span>2026</span></div>
+            <h3>Excel VBA Reporting &amp; Follow-Up Automation</h3>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Rolled out to the purchasing team with new layouts and features</p>
+            <p>Repaired and enhanced an Excel VBA reporting tool used to retrieve, organize, and filter purchasing-exception data across relevant operational dimensions.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Improved business-rule logic and output flexibility so users could prepare information for review, support system updates, and complete structured supplier follow-up more efficiently.</p></details>
+            <div class="stack"><span>Excel</span><span>VBA</span><span>SAP</span><span>Reporting Automation</span><span>Process Improvement</span></div>
+            <a class="go" href="projects/vba-automation.html">View project details ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
       </div>
- 
-      <div class="projects-divider">
-        <span>Academic Projects</span>
-      </div>
- 
-      <h3 class="projects-subtitle">Academic Analytics & Strategy Projects</h3>
- 
-      <p class="projects-subtext">
-        Public projects demonstrating forecasting, supply-chain analysis, financial
-        research, Excel dashboard design, and executive communication.
-      </p>
- 
-      <div class="portfolio-list">
-        <article class="portfolio-project">
-          <div class="project-number">A/01</div>
- 
-          <div class="project-main">
-            <div class="project-logo-row">
-              <img
-                src="assets/image/csbs-logo.png"
-                alt="CSBS logo"
-                onerror="this.style.display='none';">
- 
-              <p class="project-type">FINANCIAL ANALYSIS · NATIONAL CASE COMPETITION</p>
-            </div>
- 
+      <h3 class="sub-h">Academic projects</h3>
+      <p class="sub-p">Public projects demonstrating forecasting, supply-chain analysis, financial research, Excel dashboard design, and executive communication.</p>
+      <div class="grid g3c">
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
+            <path d="M20 104 H180" class="ax"/>
+            <rect x="30" y="60" width="18" height="44" rx="3" class="bar"/><rect x="58" y="44" width="18" height="60" rx="3" class="bar"/><rect x="86" y="52" width="18" height="52" rx="3" class="bar"/><rect x="114" y="30" width="18" height="74" rx="3" class="bar a"/><rect x="142" y="40" width="18" height="64" rx="3" class="bar"/>
+            <text x="100" y="20" text-anchor="middle" class="tx">bank financials</text>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Financial analysis · National case competition</span><span>Top 15 nationally</span></div>
             <h3>CSBS Community Bank Case Study Competition</h3>
- 
-            <p>
-              Conducted a financial analysis of a community bank, evaluating earnings
-              performance, loan-portfolio structure, credit risk, funding costs,
-              interest-rate exposure, capital, and liquidity.
-            </p>
- 
-            <p>
-              Used UBPR, FFIEC Call Reports, Federal Reserve data, and public industry
-              sources to evaluate multi-year financial trends. Created an analytical
-              presentation and was selected among the Top 15 teams nationally.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">Financial Analysis</span>
-              <span class="tag">UBPR</span>
-              <span class="tag">FFIEC Call Reports</span>
-              <span class="tag">Risk Analysis</span>
-              <span class="tag">PowerPoint</span>
-              <span class="tag">Business Strategy</span>
-            </div>
- 
-            <a
-              class="project-link"
-              href=https://github.com/hossainsowrob/CSBS-Community-Bank-Case-Study
-              target="_blank"
-              rel="noopener noreferrer">
-              View on GitHub →
-            </a>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Selected among the Top 15 teams nationally</p>
+            <p>Conducted a financial analysis of a community bank, evaluating earnings performance, loan-portfolio structure, credit risk, funding costs, interest-rate exposure, capital, and liquidity.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Used UBPR, FFIEC Call Reports, Federal Reserve data, and public industry sources to evaluate multi-year financial trends. Created an analytical presentation and was selected among the Top 15 teams nationally.</p></details>
+            <div class="stack"><span>Financial Analysis</span><span>UBPR</span><span>FFIEC Call Reports</span><span>Risk Analysis</span><span>PowerPoint</span><span>Business Strategy</span></div>
+            <a class="go" href="https://github.com/hossainsowrob/CSBS-Community-Bank-Case-Study" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
- 
-        <article class="portfolio-project">
-          <div class="project-number">A/02</div>
- 
-          <div class="project-main">
-            <p class="project-type">FORECASTING · PYTHON · POWER BI</p>
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
+            <path d="M14 104 H186" class="ax"/><path d="M120 14 V104" class="ax" style="stroke-dasharray:3 3"/>
+            <path d="M14 80 L26 70 L38 84 L50 62 L62 74 L74 56 L86 70 L98 50 L110 64 L120 48 V104 H14 Z" class="area"/>
+            <path d="M14 80 L26 70 L38 84 L50 62 L62 74 L74 56 L86 70 L98 50 L110 64 L120 48" class="ln"/>
+            <path d="M120 48 L132 58 L144 42 L156 54 L168 36 L180 46" class="ln f"/>
+            <path d="M120 40 L144 30 L168 22 L180 28 L180 62 L168 54 L144 58 L120 56 Z" fill="rgba(245,182,42,.12)"/>
+            <text x="126" y="24" class="tx">2027</text>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Forecasting · Python · Power BI</span><span>2026</span></div>
             <h3>Walmart Weekly Sales Forecast</h3>
- 
-            <p>
-              Built an end-to-end retail forecasting workflow using historical Walmart
-              weekly-sales data. Cleaned and analyzed the data in Python, then developed
-              a Prophet-based model that generated weekly sales projections through 2027.
-            </p>
- 
-            <p>
-              Created an interactive Power BI dashboard to visualize actual sales,
-              forecasted demand, trends, and seasonality. The project demonstrates how
-              forecasting supports inventory planning, staffing decisions, and long-term
-              demand visibility.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">Prophet</span>
-              <span class="tag">Power BI</span>
-              <span class="tag">Forecasting</span>
-              <span class="tag">Inventory Planning</span>
-            </div>
- 
-            <a
-              class="project-link"
-              href=https://github.com/hossainsowrob/walmart-weekly-sales-forecast
-              target="_blank"
-              rel="noopener noreferrer">
-              View on GitHub →
-            </a>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Weekly sales projected through 2027</p>
+            <p>Built an end-to-end retail forecasting workflow using historical Walmart weekly-sales data. Cleaned and analyzed the data in Python, then developed a Prophet-based model that generated weekly sales projections through 2027.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Created an interactive Power BI dashboard to visualize actual sales, forecasted demand, trends, and seasonality. The project demonstrates how forecasting supports inventory planning, staffing decisions, and long-term demand visibility.</p></details>
+            <div class="stack"><span>Python</span><span>Pandas</span><span>Prophet</span><span>Power BI</span><span>Forecasting</span><span>Inventory Planning</span></div>
+            <a class="go" href="https://github.com/hossainsowrob/walmart-weekly-sales-forecast" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
- 
-        <article class="portfolio-project">
-          <div class="project-number">A/03</div>
- 
-          <div class="project-main">
-            <p class="project-type">SUPPLY CHAIN ANALYTICS · PYTHON · STATISTICS</p>
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
+            <path d="M14 100 H186" class="ax"/>
+            <path d="M20 100 C55 100 60 30 85 30 C110 30 115 100 150 100" fill="rgba(92,200,230,.12)" class="ln"/>
+            <path d="M50 100 C85 100 90 40 115 40 C140 40 145 100 180 100" fill="rgba(245,182,42,.1)" class="ln f"/>
+            <text x="62" y="22" class="tx">scheduled</text><text x="112" y="34" class="tx" style="fill:#f5b62a">actual</text>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Supply chain analytics · Python · Statistics</span><span>2026</span></div>
             <h3>Supply Chain Decision Analysis</h3>
- 
-            <p>
-              Analyzed global e-commerce supply-chain and logistics data to evaluate
-              shipping performance, delivery reliability, regional variation, and
-              operational inefficiencies through data cleaning, exploratory analysis,
-              visualization, and statistical testing.
-            </p>
- 
-            <p>
-              Applied hypothesis testing to compare actual and scheduled shipping time,
-              then translated delivery-performance findings into recommendations for
-              improving operational priorities.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">SciPy</span>
-              <span class="tag">Matplotlib</span>
-              <span class="tag">Seaborn</span>
-              <span class="tag">Hypothesis Testing</span>
-            </div>
- 
-            <a
-              class="project-link"
-              href=https://github.com/hossainsowrob/supply-chain-decision-analysis
-              target="_blank"
-              rel="noopener noreferrer">
-              View on GitHub →
-            </a>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>180,000+ shipment records analyzed</p>
+            <p>Analyzed global e-commerce supply-chain and logistics data to evaluate shipping performance, delivery reliability, regional variation, and operational inefficiencies through data cleaning, exploratory analysis, visualization, and statistical testing.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Applied hypothesis testing to compare actual and scheduled shipping time, then translated delivery-performance findings into recommendations for improving operational priorities.</p></details>
+            <div class="stack"><span>Python</span><span>Pandas</span><span>SciPy</span><span>Matplotlib</span><span>Seaborn</span><span>Hypothesis Testing</span></div>
+            <a class="go" href="https://github.com/hossainsowrob/supply-chain-decision-analysis" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
- 
-        <article class="portfolio-project">
-          <div class="project-number">A/04</div>
- 
-          <div class="project-main">
-            <p class="project-type">EXCEL DASHBOARD · PUBLIC DATA ANALYSIS</p>
-            <h3>Michigan Population & Housing Growth Analysis</h3>
- 
-            <p>
-              Built an interactive Excel dashboard analyzing county-level population
-              and housing data across Michigan from 2020 through 2024 using U.S.
-              Census Bureau data. Combined datasets in Power Query and calculated
-              year-over-year growth rates using Excel formulas.
-            </p>
- 
-            <p>
-              Created PivotTables, slicers, charts, and comparison views to evaluate
-              whether housing growth kept pace with population growth and highlight
-              potential housing pressure in high-growth counties.
-            </p>
- 
-            <div class="tags">
-              <span class="tag">Excel</span>
-              <span class="tag">Power Query</span>
-              <span class="tag">PivotTables</span>
-              <span class="tag">Slicers</span>
-              <span class="tag">Data Visualization</span>
-              <span class="tag">U.S. Census Data</span>
-            </div>
- 
-            <a
-              class="project-link"
-              href=https://github.com/hossainsowrob/Michigan-Population-and-Housing-Analysis
-              target="_blank"
-              rel="noopener noreferrer">
-              View on GitHub →
-            </a>
+        <article class="card rv">
+          <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
+            <path d="M20 104 H180" class="ax"/>
+            <g><rect x="30" y="54" width="12" height="50" rx="2" class="bar"/><rect x="44" y="60" width="12" height="44" rx="2" class="bar a"/>
+            <rect x="66" y="50" width="12" height="54" rx="2" class="bar"/><rect x="80" y="58" width="12" height="46" rx="2" class="bar a"/>
+            <rect x="102" y="44" width="12" height="60" rx="2" class="bar"/><rect x="116" y="54" width="12" height="50" rx="2" class="bar a"/>
+            <rect x="138" y="38" width="12" height="66" rx="2" class="bar"/><rect x="152" y="50" width="12" height="54" rx="2" class="bar a"/></g>
+            <text x="30" y="24" class="tx">population</text><text x="100" y="24" class="tx" style="fill:#f5b62a">housing</text>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Excel dashboard · Public data analysis</span><span>2026</span></div>
+            <h3>Michigan Population &amp; Housing Growth Analysis</h3>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Five years of county-level Census data, 2020–2024</p>
+            <p>Built an interactive Excel dashboard analyzing county-level population and housing data across Michigan from 2020 through 2024 using U.S. Census Bureau data. Combined datasets in Power Query and calculated year-over-year growth rates using Excel formulas.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Created PivotTables, slicers, charts, and comparison views to evaluate whether housing growth kept pace with population growth and highlight potential housing pressure in high-growth counties.</p></details>
+            <div class="stack"><span>Excel</span><span>Power Query</span><span>PivotTables</span><span>Slicers</span><span>Data Visualization</span></div>
+            <a class="go" href="https://github.com/hossainsowrob/Michigan-Population-and-Housing-Analysis" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
- 
-          <div class="project-year">2026</div>
         </article>
       </div>
-    </section>
- 
-    <section id="contact">
-      <div class="contact-box">
-        <h2>Let’s Connect</h2>
- 
-        <p>
-          I am interested in analytics, business intelligence, supply-chain data,
-          and process-improvement opportunities.
-        </p>
- 
-        <div class="button-row">
-          <a class="button button-primary" href=mailto:Sowrobh2003@gmail.com>
-            Email Me
-          </a>
- 
-          <a
-            class="button button-primary"
-            href="https://www.linkedin.com/in/hossainsowrob/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BPmSt9CRiSLeScY%2FmbKjeyw%3D%3D"
-            target="_blank"
-            rel="noopener noreferrer">
-            LinkedIn
-          </a>
- 
-          <a
-            class="button button-primary"
-            href=https://github.com/hossainsowrob
-            target="_blank"
-            rel="noopener noreferrer">
-            GitHub
-          </a>
- 
-          <a
-            class="button button-primary"
-            href="assets/image/Hossain%20Sowrob%20Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer">
-            View Résumé
-          </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta rv">
+        <div>
+          <h2>Let's talk about your team's next process fix.</h2>
+          <p>I'm looking for Summer 2027 internships in supply chain, procurement and business analytics. If your team still does work by hand in spreadsheets, I'd like to hear about it.</p>
+        </div>
+        <div class="side">
+          <a class="btn btn-main" href="mailto:sowrobh2003@gmail.com?subject=Internship%20opportunity">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/hossainsowrob/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <button class="copy" type="button" data-email="sowrobh2003@gmail.com"><span class="mono">sowrobh2003@gmail.com</span><em>Copy</em></button>
         </div>
       </div>
-    </section>
-  </main>
- 
-  <footer>
-    © 2026 Hossain Sowrob
-  </footer>
- 
-  <script>
-    const experienceTabs = document.querySelectorAll(".experience-tab");
-    const rolePanels = document.querySelectorAll(".role-panel");
-    const themeToggle = document.getElementById("theme-toggle");
- 
-    experienceTabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const selectedRole = tab.dataset.role;
- 
-        experienceTabs.forEach((item) => item.classList.remove("active"));
-        rolePanels.forEach((panel) => panel.classList.remove("active"));
- 
-        tab.classList.add("active");
-        document.getElementById(selectedRole).classList.add("active");
-      });
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hossain Sowrob · Kalamazoo, Michigan</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+  // Experience tabs
+  const tabs = [...document.querySelectorAll('.tab')];
+  function select(t) {
+    tabs.forEach(x => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
     });
- 
-    function updateThemeButton() {
-      const darkModeEnabled = document.body.classList.contains("dark-mode");
- 
-      themeToggle.textContent = darkModeEnabled ? "☀ Light" : "☾ Dark";
- 
-      themeToggle.setAttribute(
-        "aria-label",
-        darkModeEnabled ? "Switch to light mode" : "Switch to dark mode"
-      );
-    }
- 
-    if (localStorage.getItem("portfolio-theme") === "dark") {
-      document.body.classList.add("dark-mode");
-    }
- 
-    updateThemeButton();
- 
-    themeToggle.addEventListener("click", () => {
-      document.body.classList.toggle("dark-mode");
- 
-      const darkModeEnabled = document.body.classList.contains("dark-mode");
- 
-      localStorage.setItem(
-        "portfolio-theme",
-        darkModeEnabled ? "dark" : "light"
-      );
- 
-      updateThemeButton();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      const d = (e.key === 'ArrowDown' || e.key === 'ArrowRight') ? 1 : (e.key === 'ArrowUp' || e.key === 'ArrowLeft') ? -1 : 0;
+      if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; select(n); n.focus(); }
     });
-  </script>
+  });
+  // Copy email (works even when no mail app is set up)
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+    const em = b.dataset.email, lab = b.querySelector('em');
+    try { await navigator.clipboard.writeText(em); lab.textContent = 'Copied'; }
+    catch (e) { const r = document.createRange(); r.selectNodeContents(b.querySelector('span')); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); lab.textContent = 'Selected'; }
+    setTimeout(() => lab.textContent = 'Copy', 2000);
+  }));
+  // Reveal on scroll
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12 }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+</script>
+<script>
+(function(){
+  var b=document.querySelector('.theme-btn'); if(!b) return;
+  function sync(){var l=document.documentElement.dataset.theme==='light';
+    b.querySelector('.lbl').textContent=l?'Dark':'Light';
+    b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode');
+    var m=document.querySelector('meta[name="theme-color"]'); if(m) m.content=l?'#f4f6f9':'#08111c';}
+  b.addEventListener('click',function(){var l=document.documentElement.dataset.theme==='light';
+    document.documentElement.dataset.theme=l?'dark':'light';
+    try{localStorage.setItem('theme',document.documentElement.dataset.theme);}catch(e){}
+    sync();});
+  sync();
+})();
+</script>
 </body>
 </html>
