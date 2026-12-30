@@ -5,10 +5,11 @@
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Project44 Shipment Tracking Automation | Hossain Sowrob</title>
-<meta name="description" content="Shipment tracking automation at Flowserve: Python and Playwright refresh Project44 tracking every 30 minutes and feed it into Excel VBA buyer reports.">
+<link rel="canonical" href="https://hossainsowrob.github.io/projects/shipment-tracking.html">
+<meta name="description" content="Shipment tracking automation at Flowserve: Python and Playwright collect Project44 tracking and feed it into Excel VBA buyer reports.">
 <meta name="theme-color" content="#16263a">
 <meta property="og:title" content="Project44 Shipment Tracking Automation | Hossain Sowrob">
-<meta property="og:description" content="Shipment tracking automation at Flowserve: Python and Playwright refresh Project44 tracking every 30 minutes and feed it into Excel VBA buyer reports.">
+<meta property="og:description" content="Shipment tracking automation at Flowserve: Python and Playwright collect Project44 tracking and feed it into Excel VBA buyer reports.">
 <meta property="og:image" content="https://hossainsowrob.github.io/assets/image/og-card.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,20 +29,20 @@
   <h1>Project44 Shipment Tracking Automation</h1>
   <p class="lede">An automation that pulls the latest shipment tracking from Project44, matches it to purchase orders, and shows the status inside the Excel reports buyers already use.</p>
   <div class="facts">
-    <div class="fact hi"><span>Refreshes</span><b>Every 30 min</b></div>
-    <div class="fact"><span>Runs</span><b>6 AM–5 PM</b></div>
+    <div class="fact hi"><span>Designed to run</span><b>4 times a day</b></div>
+    <div class="fact"><span>Reports updated</span><b>Late and expedite</b></div>
     <div class="fact"><span>Built in</span><b>Python, Playwright, VBA</b></div>
-    <div class="fact"><span>Used by</span><b>Buyers, planners, receiving</b></div>
+    <div class="fact"><span>Built for</span><b>Buyers, planners, receiving</b></div>
   </div>
 </header>
 
 <figure class="visual">
-<svg viewBox="0 0 920 290" role="img" aria-label="Six-step flow: Task Scheduler starts the run, Playwright requests a Project44 export, the emailed CSV is saved, Python matches tracking to purchase orders, the shared log is updated, and VBA macros show tracking status in reports">
+<svg viewBox="0 0 920 290" role="img" aria-label="Six-step flow: Python opens Project44, Playwright requests a Project44 export, the emailed CSV is checked and saved, Python matches tracking to purchase orders, the shared log is updated, and VBA macros show tracking status in reports">
   <path id="rp" d="M115 68 H805 V218 H115" fill="none" stroke="#3b5875" stroke-width="2"/>
   <path d="M115 68 H805 V218 H115" fill="none" stroke="#5cc8e6" stroke-width="2" class="flow-dash"/>
-  <g><rect x="10" y="20" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="34" cy="46" r="13" fill="#29435f" stroke="#f5b62a"/><text x="34" y="51" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">1</text><text x="56" y="51" class="tl">Task Scheduler</text><text x="26" y="80" class="tx">Starts a run every 30</text><text x="26" y="96" class="tx">minutes, 6 AM–5 PM</text></g>
+  <g><rect x="10" y="20" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="34" cy="46" r="13" fill="#29435f" stroke="#f5b62a"/><text x="34" y="51" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">1</text><text x="56" y="51" class="tl">Open Project44</text><text x="26" y="80" class="tx">Python launches the</text><text x="26" y="96" class="tx">browser and checks login</text></g>
   <g><rect x="355" y="20" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="379" cy="46" r="13" fill="#29435f" stroke="#f5b62a"/><text x="379" y="51" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">2</text><text x="401" y="51" class="tl">Request export</text><text x="371" y="80" class="tx">Playwright asks Project44</text><text x="371" y="96" class="tx">for a filtered export</text></g>
-  <g><rect x="700" y="20" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="724" cy="46" r="13" fill="#29435f" stroke="#f5b62a"/><text x="724" y="51" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">3</text><text x="746" y="51" class="tl">Get the file</text><text x="716" y="80" class="tx">Opens the emailed link</text><text x="716" y="96" class="tx">and saves the CSV</text></g>
+  <g><rect x="700" y="20" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="724" cy="46" r="13" fill="#29435f" stroke="#f5b62a"/><text x="724" y="51" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">3</text><text x="746" y="51" class="tl">Get the file</text><text x="716" y="80" class="tx">Opens the emailed link</text><text x="716" y="96" class="tx">and checks the CSV</text></g>
   <g><rect x="700" y="170" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="724" cy="196" r="13" fill="#29435f" stroke="#f5b62a"/><text x="724" y="201" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">4</text><text x="746" y="201" class="tl">Match to POs</text><text x="716" y="230" class="tx">Python finds tracking</text><text x="716" y="246" class="tx">numbers by PO reference</text></g>
   <g><rect x="355" y="170" width="210" height="96" rx="12" fill="#1b2e45" stroke="#3b5875" stroke-width="1.4"/><circle cx="379" cy="196" r="13" fill="#29435f" stroke="#f5b62a"/><text x="379" y="201" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">5</text><text x="401" y="201" class="tl">Update shared log</text><text x="371" y="230" class="tx">Updates existing records</text><text x="371" y="246" class="tx">and adds new ones</text></g>
   <g><rect x="10" y="170" width="210" height="96" rx="12" fill="#1b2e45" stroke="#f5b62a" stroke-width="1.4"/><circle cx="34" cy="196" r="13" fill="#29435f" stroke="#f5b62a"/><text x="34" y="201" text-anchor="middle" class="tl" style="font-size:12px;fill:#f5b62a">6</text><text x="56" y="201" class="tl">Show in reports</text><text x="26" y="230" class="tx">VBA macros add a Tracking</text><text x="26" y="246" class="tx">Status column</text></g>
@@ -52,18 +53,18 @@
 <section>
   <h2>How it works</h2>
   <div class="three">
-    <div class="box"><span class="step mono">Playwright</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg></div><h3>Collect</h3><p>Requests a filtered Project44 export, retrieves the link that arrives by email, and saves the CSV file.</p></div>
-    <div class="box"><span class="step mono">Python</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 15l6-6M10 6l2-2a4 4 0 0 1 6 6l-2 2M14 18l-2 2a4 4 0 0 1-6-6l2-2"/></svg></div><h3>Match</h3><p>Matches tracking numbers using purchase-order references, then updates existing records or adds new ones in a shared tracking log.</p></div>
-    <div class="box"><span class="step mono">Excel VBA</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 10h18M15 5v14"/></svg></div><h3>Show</h3><p>Buyer report macros read the log and add a Tracking Status column to the expedite and late-order reports.</p></div>
+    <div class="box"><span class="step mono">Playwright</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg></div><h3>Collect</h3><p>Requests a filtered Project44 export, gets the download link from Outlook, and checks that the file has the required fields.</p></div>
+    <div class="box"><span class="step mono">Python</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 15l6-6M10 6l2-2a4 4 0 0 1 6 6l-2 2M14 18l-2 2a4 4 0 0 1-6-6l2-2"/></svg></div><h3>Match</h3><p>Matches tracking numbers using purchase-order references, then backs up the shared tracking log, updates existing records, and adds missing ones.</p></div>
+    <div class="box"><span class="step mono">Excel VBA</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 10h18M15 5v14"/></svg></div><h3>Show</h3><p>Buyer report macros match the log by PO, line item, and material, then add a Tracking Status column to the expedite and late-order reports.</p></div>
   </div>
 </section>
 <section>
   <h2>Design choices</h2>
-  <ul class="ticks"><li><strong>Fits the existing process.</strong> Tracking appears as one new column, and the rules behind the existing reports stay the same.</li><li><strong>Clear when data is missing.</strong> Orders without a matching log entry show “No tracking” instead of a blank cell.</li><li><strong>Updates instead of duplicating.</strong> Each run refreshes records already in the log and adds only the new ones.</li><li><strong>Runs on its own.</strong> Task Scheduler starts the Python script every 30 minutes during the workday.</li></ul>
+  <ul class="ticks"><li><strong>Fits the existing process.</strong> Tracking appears as one new column, and the rules behind the existing reports stay the same.</li><li><strong>Clear when data is missing.</strong> Orders without a matching log entry show “No tracking match” instead of a blank cell.</li><li><strong>Updates instead of duplicating.</strong> Each run refreshes records already in the log and adds only the new ones.</li><li><strong>Picks up where it stopped.</strong> Checkpoints let an interrupted run continue without downloading the same export again.</li><li><strong>Keeps internal details internal.</strong> Tracking status and order values are removed from the copy that goes into supplier emails.</li><li><strong>Built for a regular schedule.</strong> Designed to run four times a day through Windows Task Scheduler.</li></ul>
 </section>
 <section>
   <h2>Tools &amp; technologies</h2>
-  <div class="stack"><span>Python</span><span>Playwright</span><span>Project44</span><span>Excel VBA</span><span>SAP Purchase Orders</span><span>Task Scheduler</span><span>PyCharm</span><span>CSV Data Processing</span></div>
+  <div class="stack"><span>Python</span><span>Playwright</span><span>Project44</span><span>Excel VBA</span><span>SAP Purchase Orders</span><span>Outlook Automation</span><span>PyCharm</span><span>CSV Data Processing</span></div>
 </section>
 <section>
   <div class="note"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Confidentiality note.</b> This page describes the workflow in general terms. It does not include source code, screenshots, shipment records, supplier information, or purchase-order data.</div></div>

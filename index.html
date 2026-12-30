@@ -5,9 +5,11 @@
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hossain Sowrob | Supply Chain & Business Analytics</title>
+<title>Hossain Sowrob | Supply Chain & Business Analytics, Western Michigan University</title>
+<link rel="canonical" href="https://hossainsowrob.github.io/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://hossainsowrob.github.io/", "mainEntity": {"@type": "Person", "@id": "https://hossainsowrob.github.io/#person", "name": "Hossain Sowrob", "url": "https://hossainsowrob.github.io/", "image": "https://hossainsowrob.github.io/assets/image/hossain-headshot.jpg", "jobTitle": "Supply Chain Intern", "worksFor": {"@type": "Organization", "name": "Flowserve Corporation"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "Western Michigan University"}, "address": {"@type": "PostalAddress", "addressLocality": "Kalamazoo", "addressRegion": "MI", "addressCountry": "US"}, "knowsAbout": ["Supply Chain Management", "Business Analytics", "Procurement", "Power BI", "SAP", "Python", "Excel VBA"], "sameAs": ["https://www.linkedin.com/in/hossainsowrob/", "https://github.com/hossainsowrob"]}}</script>
 <meta name="google-site-verification" content="z0uBz9tzR987efae3itx1DnKnEWOWHT522hz7WQZ-yA" />
-<meta name="description" content="Supply chain intern at Flowserve and Business Analytics student at Western Michigan University. Power BI reporting, SAP, Python and Excel VBA automation.">
+<meta name="description" content="Hossain Sowrob is a supply chain intern at Flowserve and a Business Analytics student at Western Michigan University. Power BI reporting, SAP, Python and Excel VBA automation.">
 <meta name="theme-color" content="#16263a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hossain Sowrob | Supply Chain & Business Analytics">
@@ -356,6 +358,21 @@
   }
   @media (max-width: 980px) { .photo { max-width: 300px; padding: 10px 0 0 10px; } }
 
+  /* Phone menu */
+  .mb, .mmenu { display: none; }
+  .menu-btn { all: unset; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; color: var(--text); }
+  .menu-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  .menu-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .menu-btn .x, .menu-btn[aria-expanded="true"] .o { display: none; }
+  .menu-btn[aria-expanded="true"] .x { display: block; }
+  @media (max-width: 640px) {
+    .mb { display: block; }
+    .mmenu:not([hidden]) { display: block; position: absolute; top: 100%; left: 0; right: 0; background: var(--card); border-bottom: 1px solid var(--line); padding: .4rem 1.5rem .8rem; box-shadow: 0 20px 30px -20px rgba(0,0,0,.6); }
+    .mmenu a { display: block; padding: .85rem 0; text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--line); }
+    .mmenu a:last-child { border-bottom: 0; }
+    section[id] { scroll-margin-top: 40px; }
+  }
+
   /* ---- Light theme ---- */
   [data-theme="light"] { --bg: #f4f6f9; --bg-2: #eaeff4; --card: #ffffff; --card-2: #f8fafc; --line: #d9e1e8;
     --text: #0f1b2a; --muted: #566778; --amber: #b8730a; --cyan: #0b6f8c; color-scheme: light; }
@@ -400,11 +417,15 @@
       <li class="h"><a href="#experience">Experience</a></li>
       <li class="h"><a href="#education">Education</a></li>
       <li class="h"><a href="#work">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li class="h"><a href="#contact">Contact</a></li>
       <li><button class="theme-btn" type="button" aria-label="Switch to light mode"><svg class="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="lbl">Light</span></button></li>
       <li><a class="cv" href="assets/image/Hossain%20Sowrob%20Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      <li class="mb"><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button></li>
     </ul>
   </div>
+  <nav class="mmenu" id="mmenu" aria-label="Sections" hidden>
+    <a href="#experience">Experience</a><a href="#education">Education</a><a href="#work">Projects</a><a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main id="top">
@@ -415,11 +436,11 @@
       <div class="h-in">
         <h1>Hossain<br><span class="last">Sowrob</span></h1>
         <p class="role">Supply Chain &amp; Business Analytics</p>
-        <p class="lede">Supply chain intern at <strong>Flowserve</strong> and analytics student at <strong>Western Michigan University</strong>. I help supply chain teams see what's really happening and spend less time on manual work.</p>
+        <p class="lede">Supply chain intern at <strong>Flowserve</strong> and analytics student at <strong>Western Michigan University</strong>. I help supply chain teams see what's really happening and spend less time on manual work. <strong>Open to Summer 2027 internships.</strong></p>
         <div class="ctas four">
-          <a class="btn btn-main" href="#experience">Experience</a>
-          <a class="btn btn-ghost" href="#education">Education</a>
-          <a class="btn btn-ghost" href="#work">Projects</a>
+          <a class="btn btn-main" href="#work">Projects</a>
+          <a class="btn btn-ghost" href="assets/image/Hossain%20Sowrob%20Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+          <a class="btn btn-ghost" href="#experience">Experience</a>
           <a class="btn btn-ghost" href="#contact">Contact</a>
         </div>
         <div class="socials">
@@ -439,15 +460,15 @@
           <circle class="pkt" r="5"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
           <g class="node"><rect x="12" y="28" width="132" height="48" rx="10"/><path class="icon" d="M30 44a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 4v4l3 2"/><text x="46" y="49">Scheduler</text><text class="s" x="46" y="64">5 runs / day</text></g>
           <g class="node"><rect x="174" y="28" width="132" height="48" rx="10"/><path class="icon" d="M190 45h16v14h-16zM194 50h8M194 54h5"/><text x="214" y="49">SAP</text><text class="s" x="214" y="64">requisitions</text></g>
-          <g class="node"><rect x="336" y="28" width="132" height="48" rx="10"/><path class="icon" d="M355 45l-4 4 4 4M365 45l4 4-4 4"/><text x="376" y="49">Python</text><text class="s" x="376" y="64">runs the steps</text></g>
-          <g class="node"><rect x="336" y="110" width="132" height="48" rx="10"/><path class="icon" d="M350 129h6l2 2h10v10h-18z"/><text x="376" y="131">Shared folder</text><text class="s" x="376" y="146">screenshot log</text></g>
-          <g class="node"><rect x="174" y="110" width="132" height="48" rx="10"/><path class="icon" d="M195 125l-5 9h6l-3 8 8-11h-6l3-6z"/><text x="211" y="131" style="font-size:11.5px">Power Automate</text><text class="s" x="214" y="146">file trigger</text></g>
+          <g class="node"><rect x="336" y="28" width="132" height="48" rx="10"/><path class="icon" d="M355 45l-4 4 4 4M365 45l4 4-4 4"/><text x="376" y="49">Python</text><text class="s" x="376" y="64">runs steps</text></g>
+          <g class="node"><rect x="336" y="110" width="132" height="48" rx="10"/><path class="icon" d="M350 129h6l2 2h10v10h-18z"/><text x="376" y="131">Shared folder</text><text class="s" x="376" y="146">screenshots</text></g>
+          <g class="node"><rect x="174" y="110" width="132" height="48" rx="10"/><path class="icon" d="M195 125l-5 9h6l-3 8 8-11h-6l3-6z"/><text x="210" y="131" style="font-size:11px">Power Automate</text><text class="s" x="214" y="146">file trigger</text></g>
           <g class="node"><rect x="12" y="110" width="132" height="48" rx="10" style="stroke:var(--amber)"/><path class="icon" d="M26 127h16v10h-9l-4 4v-4h-3z"/><text x="46" y="131" style="fill:var(--amber)">Teams alert</text><text class="s" x="46" y="146">team notified</text></g>
         </svg>
         <div class="kpis">
           <div class="kpi"><b><em>~75</em> min</b><span>manual work saved per day</span></div>
-          <div class="kpi"><b>2</b><span>Power BI reports in daily use</span></div>
-          <div class="kpi"><b>Top <em>15</em></b><span>national, CSBS bank case</span></div>
+          <div class="kpi"><b>3</b><span>Power BI reports built</span></div>
+          <div class="kpi"><b>Top <em>15</em></b><span>of 35 teams, CSBS bank case</span></div>
         </div>
       </div>
     </div>
@@ -469,18 +490,18 @@
             <h3>Supply Chain Intern</h3>
             <p class="org">Flowserve Corporation</p></div></div>
             <ul>
-              <li><strong>Power BI Reporting:</strong> Developed two Power BI solutions for supply-chain operations: a daily metrics report that 19 people use every day to see priorities, trends, and exceptions, and a material substitution report that 9 people use every day to review inventory adjustments and focus follow-up efforts. Designed reports with KPI summaries, trend analysis, category comparisons, filters, and record-level detail.</li>
-              <li><strong>Workflow Automation:</strong> Co-developed an AI-enabled requisition automation workflow using Python, Power Automate, batch scripting, and AI-assisted validation. Helped map manual process steps, validate requirements with stakeholders, and improve workflow consistency, reducing repetitive processing time by approximately 75 minutes per day.</li>
-              <li><strong>Excel VBA Reporting:</strong> Rebuilt an Excel VBA tool that 27 people use to pull PO statuses from SAP and automatically email suppliers for updates. It saves each buyer 45+ minutes a day. Improved business-rule logic and created flexible filtered outputs across relevant business dimensions, helping users prepare structured information for review, system updates, and supplier follow-up.</li>
-              <li><strong>Shipment Tracking:</strong> Automated Project44 shipment tracking with Python and Playwright, refreshing every 30 minutes from 6 AM to 5 PM, and added tracking status to the VBA reports used by buyers, planners, and receiving teams.</li>
-              <li><strong>Purchasing Operations &amp; Stakeholder Support:</strong> Support daily purchasing operations through purchase-order creation, SAP and Excel analysis, and coordination with internal stakeholders. Collaborate with buyers, planners, and operations teams to understand workflow needs, validate reporting logic, refine tools, and identify process improvements.</li>
+              <li><strong>Power BI Reporting:</strong> Built three Power BI reports: a daily metrics report that 19 people use to prioritize late, unacknowledged, and expedited orders; a material substitution report that 9 people use to review inventory adjustments; and a stockout dashboard that shows the longest-running and repeat shortages.</li>
+              <li><strong>Workflow Automation:</strong> Co-developed a Python and Power Automate workflow that runs a repetitive SAP requisition check five times a day and alerts the team in Microsoft Teams, saving about 75 minutes of manual work daily.</li>
+              <li><strong>Excel VBA Reporting:</strong> Rebuilt a tool that 27 people use to pull PO statuses from SAP and email suppliers for updates, saving each buyer 45+ minutes a day.</li>
+              <li><strong>Shipment Tracking:</strong> Built a Python and Playwright automation that collects Project44 shipment data and shows tracking status inside buyers’ late and expedite reports. Designed to run four times a day.</li>
+              <li><strong>Purchasing:</strong> Create purchase orders in SAP, monitor open orders, and work with suppliers, buyers, and planners to resolve delays before they affect production.</li>
             </ul>
             <div class="stack"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Excel VBA</span><span>Python</span><span>Power Automate</span><span>SAP</span><span>Process Improvement</span></div>
           </div>
           <div class="panel" role="tabpanel" id="j2" aria-labelledby="t2" hidden>
             <div class="ph"><img class="plogo" src="assets/image/wmu-logo.jpeg" alt="Western Michigan University logo" width="88" height="88"><div><span class="when mono">October 2025 – May 2026 · Kalamazoo, Michigan</span>
             <h3>Administrative Office Assistant &amp; Information Center Associate</h3>
-            <p class="org">Western Michigan University</p></div></div>
+            <p class="org">WMU Student Center, Western Michigan University</p></div></div>
             <p class="intro-p">Supported high-volume office and information-center operations while maintaining accurate records and coordinating campus communication.</p>
             <ul>
               <li>Managed confidential databases for more than 500 students using validation and quality-control practices.</li>
@@ -518,7 +539,7 @@
             <div><span>Degree</span><b>BBA</b></div>
             <div><span>Graduating</span><b>May 2028</b></div>
             <div><span>Major</span><b>Business Analytics</b></div>
-            <div><span>Minor</span><b>Supply Chain Mgmt.</b></div>
+            <div><span>Minors</span><b>Supply Chain Mgmt. &amp; General Business</b></div>
           </div>
           <div class="gpa">
             <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="#3b5875" stroke-width="7"/><circle cx="40" cy="40" r="32" fill="none" stroke="#f5b62a" stroke-width="7" stroke-linecap="round" stroke-dasharray="178.9 201.1" transform="rotate(-90 40 40)"/><text x="40" y="46" text-anchor="middle" class="tb" style="font-size:17px">3.57</text></svg>
@@ -546,8 +567,25 @@
       </div>
 
       <h3 class="sub-h">Professional projects</h3>
-      <p class="sub-p">Applied workplace projects focused on reporting, process automation, and operational decision support. Descriptions use confidentiality-safe language.</p>
+      <p class="sub-p">Workplace projects in reporting, automation, and purchasing. Company data and supplier details are left out.</p>
       <div class="grid">
+        <article class="card wide rv">
+          <div class="thumb"><svg viewBox="0 0 560 170" aria-hidden="true">
+            <g fill="#213751" stroke="#3b5875"><rect x="0" y="0" width="330" height="170" rx="8"/><rect x="342" y="0" width="218" height="170" rx="8"/></g>
+            <text x="14" y="22" class="tx">Stockout trend</text><path d="M14 150 H316" class="ax"/>
+            <g class="bar"><rect x="20" y="98" width="16" height="52"/><rect x="45" y="86" width="16" height="64"/><rect x="70" y="92" width="16" height="58"/><rect x="95" y="70" width="16" height="80"/><rect x="120" y="60" width="16" height="90"/><rect x="145" y="66" width="16" height="84"/><rect x="170" y="48" width="16" height="102"/><rect x="195" y="56" width="16" height="94"/><rect x="220" y="64" width="16" height="86"/><rect x="245" y="74" width="16" height="76"/><rect x="270" y="82" width="16" height="68"/></g><rect x="295" y="90" width="16" height="60" class="bar a"/>
+            <text x="356" y="22" class="tx">By plant</text>
+            <text x="356" y="50" class="tx">A</text><rect x="374" y="40" width="168" height="13" rx="3" class="bar a"/><text x="356" y="76" class="tx">B</text><rect x="374" y="66" width="118" height="13" rx="3" class="bar"/><text x="356" y="102" class="tx">C</text><rect x="374" y="92" width="84" height="13" rx="3" class="bar"/><text x="356" y="128" class="tx">D</text><rect x="374" y="118" width="52" height="13" rx="3" class="bar"/><text x="356" y="154" class="tx">E</text><rect x="374" y="144" width="30" height="13" rx="3" class="bar"/>
+          </svg></div>
+          <div class="cb">
+            <div class="meta"><span>Inventory analytics · Power BI</span><span>2026</span></div>
+            <h3>Inventory Stockout Dashboard</h3>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Interactive demo you can click through, using made-up data</p>
+            <p>Built a three-page Power BI report that shows what is out of stock now, what has been out the longest, and what keeps running out, by buyer and plant.</p>
+            <div class="stack"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data Modeling</span><span>Inventory Analysis</span></div>
+            <a class="go" href="projects/stockout-dashboard.html">Try the interactive demo ›</a>
+          </div>
+        </article>
         <article class="card rv">
           <div class="thumb"><svg viewBox="0 0 400 260" aria-hidden="true" >
             <rect x="0" y="0" width="400" height="260" rx="12" fill="#213751" stroke="#3b5875"/>
@@ -605,7 +643,7 @@
             <path d="M20 32 H180 M20 50 H180 M20 68 H180 M20 86 H180 M60 14 V106 M110 14 V106 M145 14 V106" class="ax"/>
             <rect x="21" y="51" width="158" height="17" fill="rgba(245,182,42,.18)"/>
             <rect x="21" y="87" width="158" height="18" fill="rgba(245,182,42,.18)"/>
-            <text x="26" y="27" class="tx">PO</text><text x="66" y="27" class="tx">Status</text><text x="116" y="27" class="tx">Days</text><text x="150" y="27" class="tx">Buyer</text>
+            <text x="26" y="27" class="tx">PO</text><text x="66" y="27" class="tx">Status</text><text x="116" y="27" class="tx">Days</text><text x="147" y="27" class="tx">Buyer</text>
           </svg></div>
           <div class="cb">
             <div class="meta"><span>Reporting automation · Excel VBA</span><span>2026</span></div>
@@ -623,22 +661,22 @@
             <circle cx="34" cy="48" r="7" fill="#213751" stroke="#5cc8e6" stroke-width="2"/><circle cx="166" cy="48" r="7" fill="#213751" stroke="#f5b62a" stroke-width="2"/>
             <g transform="translate(82,33)"><rect width="24" height="18" rx="2" fill="#f5b62a"/><path d="M24 6h8l5 6v6H24z" fill="#f5b62a"/><circle cx="8" cy="20" r="4" fill="#1b2e45" stroke="#f3f7fb" stroke-width="1.6"/><circle cx="29" cy="20" r="4" fill="#1b2e45" stroke="#f3f7fb" stroke-width="1.6"/></g>
             <text x="34" y="72" text-anchor="middle" class="tx">Supplier</text><text x="166" y="72" text-anchor="middle" class="tx">Receiving</text>
-            <text x="100" y="104" text-anchor="middle" class="tb" style="font-size:14px;fill:#f5b62a">every 30 min</text>
+            <text x="100" y="104" text-anchor="middle" class="tb" style="font-size:14px;fill:#f5b62a">4 times a day</text>
           </svg></div>
           <div class="cb">
             <div class="meta"><span>Shipment visibility · Python + VBA</span><span>2026</span></div>
             <h3>Project44 Shipment Tracking Automation</h3>
-            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Tracking refreshes every 30 minutes, 6 AM–5 PM</p>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Designed to refresh tracking 4 times a day</p>
             <p>Automated Project44 shipment tracking with Python and Playwright, matched it to SAP purchase orders, and added a tracking status column to the Excel reports buyers already use.</p>
-            <details class="more-txt"><summary>Read more</summary><p>Each run downloads the latest tracking file, updates a shared log, and feeds it to the expedite and late-order reports. Orders without a match show “No tracking,” so buyers know which ones to check.</p></details>
-            <div class="stack"><span>Python</span><span>Playwright</span><span>Project44</span><span>Excel VBA</span><span>SAP</span><span>Task Scheduler</span></div>
+            <details class="more-txt"><summary>Read more</summary><p>Each run downloads and checks the tracking file, backs up and updates a shared log, and feeds the expedite and late-order reports. Orders without a match show “No tracking match,” so buyers know which ones to check.</p></details>
+            <div class="stack"><span>Python</span><span>Playwright</span><span>Project44</span><span>Excel VBA</span><span>SAP</span><span>Outlook</span></div>
             <a class="go" href="projects/shipment-tracking.html">View project details ›</a>
           </div>
         </article>
       </div>
       <h3 class="sub-h">Academic projects</h3>
       <p class="sub-p">Public projects demonstrating forecasting, supply-chain analysis, financial research, Excel dashboard design, and executive communication.</p>
-      <div class="grid g3c">
+      <div class="grid">
         <article class="card rv">
           <div class="thumb"><svg viewBox="0 0 200 120" aria-hidden="true">
             <path d="M20 104 H180" class="ax"/>
@@ -646,11 +684,11 @@
             <text x="100" y="20" text-anchor="middle" class="tx">bank financials</text>
           </svg></div>
           <div class="cb">
-            <div class="meta"><span>Financial analysis · National case competition</span><span>Top 15 nationally</span></div>
+            <div class="meta"><span>Financial analysis · National case competition</span></div>
             <h3>CSBS Community Bank Case Study Competition</h3>
-            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Selected among the Top 15 teams nationally</p>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Top 15 of 35 teams from 28 universities</p>
             <p>Conducted a financial analysis of a community bank, evaluating earnings performance, loan-portfolio structure, credit risk, funding costs, interest-rate exposure, capital, and liquidity.</p>
-            <details class="more-txt"><summary>Read more</summary><p>Used UBPR, FFIEC Call Reports, Federal Reserve data, and public industry sources to evaluate multi-year financial trends. Created an analytical presentation and was selected among the Top 15 teams nationally.</p></details>
+            <details class="more-txt"><summary>Read more</summary><p>Used UBPR, FFIEC Call Reports, Federal Reserve data, and public industry sources to evaluate multi-year financial trends. Presented the findings to a CEO and CFO panel.</p></details>
             <div class="stack"><span>Financial Analysis</span><span>UBPR</span><span>FFIEC Call Reports</span><span>Risk Analysis</span><span>PowerPoint</span><span>Business Strategy</span></div>
             <a class="go" href="https://github.com/hossainsowrob/CSBS-Community-Bank-Case-Study" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
@@ -781,6 +819,16 @@
     try{localStorage.setItem('theme',document.documentElement.dataset.theme);}catch(e){}
     sync();});
   sync();
+})();
+</script>
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),m=document.getElementById('mmenu'); if(!b||!m) return;
+  function set(open){m.hidden=!open;b.setAttribute('aria-expanded',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+  b.addEventListener('click',function(){set(m.hidden);});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus();}});
+  document.addEventListener('click',function(e){if(!m.hidden&&!e.target.closest('.nav'))set(false);});
 })();
 </script>
 </body>
