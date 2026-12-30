@@ -59,6 +59,13 @@
   </div>
 </section>
 <section>
+  <h2>Example with made-up data</h2>
+  <p class="sub">Three invented rows that show how a shipment record becomes a status a buyer can use.</p>
+  <div class="ex"><h3>1. Project44 export</h3><div class="tw" tabindex="0" role="region" aria-label="Example Project44 export"><table><thead><tr><th>Tracking no.</th><th>PO reference</th><th>Status</th></tr></thead><tbody><tr><td>TRK-001</td><td>PO-1001 / 10</td><td>In transit</td></tr><tr><td>TRK-002</td><td>PO-1002 / 20</td><td>Delivered</td></tr></tbody></table></div></div>
+  <div class="ex"><h3>2. Shared tracking log</h3><div class="tw" tabindex="0" role="region" aria-label="Example tracking log"><table><thead><tr><th>Tracking no.</th><th>Already in log?</th><th>What the script does</th></tr></thead><tbody><tr><td>TRK-001</td><td>Yes</td><td>Updates the existing row, so there is no duplicate</td></tr><tr><td>TRK-002</td><td>No</td><td>Adds a new row</td></tr></tbody></table></div></div>
+  <div class="ex"><h3>3. Buyer’s late-order report</h3><div class="tw" tabindex="0" role="region" aria-label="Example buyer report"><table><thead><tr><th>PO</th><th>Line</th><th>Material</th><th>Tracking Status</th></tr></thead><tbody><tr><td>PO-1001</td><td>10</td><td>MAT-A</td><td><b>In transit</b></td></tr><tr><td>PO-1002</td><td>20</td><td>MAT-B</td><td><b>Delivered</b></td></tr><tr><td>PO-1003</td><td>10</td><td>MAT-C</td><td><b>No tracking match</b></td></tr></tbody></table></div></div>
+</section>
+<section>
   <h2>Design choices</h2>
   <ul class="ticks"><li><strong>Fits the existing process.</strong> Tracking appears as one new column, and the rules behind the existing reports stay the same.</li><li><strong>Clear when data is missing.</strong> Orders without a matching log entry show “No tracking match” instead of a blank cell.</li><li><strong>Updates instead of duplicating.</strong> Each run refreshes records already in the log and adds only the new ones.</li><li><strong>Picks up where it stopped.</strong> Checkpoints let an interrupted run continue without downloading the same export again.</li><li><strong>Keeps internal details internal.</strong> Tracking status and order values are removed from the copy that goes into supplier emails.</li><li><strong>Built for a regular schedule.</strong> Designed to run four times a day through Windows Task Scheduler.</li></ul>
 </section>

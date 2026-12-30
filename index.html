@@ -543,7 +543,7 @@
           </div>
           <div class="gpa">
             <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="#3b5875" stroke-width="7"/><circle cx="40" cy="40" r="32" fill="none" stroke="#f5b62a" stroke-width="7" stroke-linecap="round" stroke-dasharray="178.9 201.1" transform="rotate(-90 40 40)"/><text x="40" y="46" text-anchor="middle" class="tb" style="font-size:17px">3.57</text></svg>
-            <p>Cumulative GPA *3.57* out of 4.00</p>
+            <p>Cumulative GPA: <strong>3.57</strong> / 4.00</p>
           </div>
         </div>
         <div class="box rv">
@@ -627,9 +627,9 @@
           </svg></div>
           <div class="cb">
             <div class="meta"><span>Workflow automation · Python</span><span>2026</span></div>
-            <h3>AI-Enabled Requisition Alignment Automation</h3>
+            <h3>Requisition Alignment Automation</h3>
             <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>~75 minutes of repetitive processing saved per day</p>
-            <p>Co-developed an AI-enabled workflow that automated repetitive requisition-related tasks through Python, Power Automate, batch scripting, and AI-assisted validation.</p>
+            <p>Co-developed a workflow that automated repetitive requisition-related tasks through Python, Power Automate, and batch scripting.</p>
             <details class="more-txt"><summary>Read more</summary><p>Collaborated with stakeholders to map the manual process, validate requirements, and improve processing consistency. The solution reduced repetitive processing time by approximately 75 minutes per day.</p></details>
             <div class="stack"><span>SAP</span><span>Python</span><span>Power Automate</span><span>Batch Scripting</span><span>Microsoft Teams</span><span>Process Improvement</span></div>
             <a class="go" href="projects/requisition-automation.html">View project details ›</a>
@@ -705,9 +705,9 @@
           <div class="cb">
             <div class="meta"><span>Forecasting · Python · Power BI</span><span>2026</span></div>
             <h3>Walmart Weekly Sales Forecast</h3>
-            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Weekly sales projected through 2027</p>
-            <p>Built an end-to-end retail forecasting workflow using historical Walmart weekly-sales data. Cleaned and analyzed the data in Python, then developed a Prophet-based model that generated weekly sales projections through 2027.</p>
-            <details class="more-txt"><summary>Read more</summary><p>Created an interactive Power BI dashboard to visualize actual sales, forecasted demand, trends, and seasonality. The project demonstrates how forecasting supports inventory planning, staffing decisions, and long-term demand visibility.</p></details>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Tested on 26 hidden weeks: average miss of 8.5%</p>
+            <p>Built an end-to-end retail forecasting workflow using historical Walmart weekly-sales data. Cleaned and analyzed the data in Python, then built a Prophet model for one store and department (Store 1, Department 1) with weekly projections through 2027.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Created an interactive Power BI dashboard to visualize actual sales, forecasted demand, trends, and seasonality. I also compared the model with simply reusing last year’s sales, which did slightly better (7.7%). The long-range projection is an illustration, not a planning number.</p></details>
             <div class="stack"><span>Python</span><span>Pandas</span><span>Prophet</span><span>Power BI</span><span>Forecasting</span><span>Inventory Planning</span></div>
             <a class="go" href="https://github.com/hossainsowrob/walmart-weekly-sales-forecast" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
@@ -722,9 +722,9 @@
           <div class="cb">
             <div class="meta"><span>Supply chain analytics · Python · Statistics</span><span>2026</span></div>
             <h3>Supply Chain Decision Analysis</h3>
-            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>180,000+ shipment records analyzed</p>
-            <p>Analyzed global e-commerce supply-chain and logistics data to evaluate shipping performance, delivery reliability, regional variation, and operational inefficiencies through data cleaning, exploratory analysis, visualization, and statistical testing.</p>
-            <details class="more-txt"><summary>Read more</summary><p>Applied hypothesis testing to compare actual and scheduled shipping time, then translated delivery-performance findings into recommendations for improving operational priorities.</p></details>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>65,752 orders analyzed: 95% of First Class orders were late</p>
+            <p>Analyzed a public dataset of 180,000+ order items to find where shipping runs late. Overall, 54.8% of orders were late. The gap came from shipping mode, not region.</p>
+            <details class="more-txt"><summary>Read more</summary><p>Used t, binomial, and chi-square tests on one row per order. First Class is scheduled for 1 day but averages 2, so I recommended fixing the promised times or the cause of those misses first. The GitHub page lists the method and limitations.</p></details>
             <div class="stack"><span>Python</span><span>Pandas</span><span>SciPy</span><span>Matplotlib</span><span>Seaborn</span><span>Hypothesis Testing</span></div>
             <a class="go" href="https://github.com/hossainsowrob/supply-chain-decision-analysis" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
@@ -741,9 +741,9 @@
           <div class="cb">
             <div class="meta"><span>Excel dashboard · Public data analysis</span><span>2026</span></div>
             <h3>Michigan Population &amp; Housing Growth Analysis</h3>
-            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Five years of county-level Census data, 2020–2024</p>
+            <p class="result"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Statewide housing grew 2.1% while population grew 0.7%</p>
             <p>Built an interactive Excel dashboard analyzing county-level population and housing data across Michigan from 2020 through 2024 using U.S. Census Bureau data. Combined datasets in Power Query and calculated year-over-year growth rates using Excel formulas.</p>
-            <details class="more-txt"><summary>Read more</summary><p>Created PivotTables, slicers, charts, and comparison views to evaluate whether housing growth kept pace with population growth and highlight potential housing pressure in high-growth counties.</p></details>
+            <details class="more-txt"><summary>Read more</summary><p>Created PivotTables, slicers, charts, and comparison views to see whether housing kept pace with population. Statewide it did, but in the 10 fastest-growing counties population grew 4.5% and housing only 1.6%.</p></details>
             <div class="stack"><span>Excel</span><span>Power Query</span><span>PivotTables</span><span>Slicers</span><span>Data Visualization</span></div>
             <a class="go" href="https://github.com/hossainsowrob/Michigan-Population-and-Housing-Analysis" target="_blank" rel="noopener">View on GitHub ›</a>
           </div>
