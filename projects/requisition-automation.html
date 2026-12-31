@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="project.css">
+<style>@media(max-width:640px){.tw table{font-size:.82rem}.tw th,.tw td{padding:.6rem .55rem}}</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -52,6 +53,20 @@
     <img src="../assets/image/requisition-alignment-workflow.webp" alt="SAP requisition alignment automation workflow infographic: seven steps from requisition review to Teams notification, with impact of about 75 minutes saved per day" loading="lazy">
     <figcaption>Workflow overview. Internal system details, business rules, records, and proprietary data are not displayed.</figcaption>
   </figure>
+</section>
+<section>
+  <h2>Before and after</h2>
+  <div class="tw" tabindex="0" role="region" aria-label="Before and after the automation"><table><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody>
+    <tr><td><b>Who does it</b></td><td>5 team members, one check each per day</td><td>A scheduled script</td></tr>
+    <tr><td><b>Checks per day</b></td><td>5 by hand</td><td>5 automatic runs</td></tr>
+    <tr><td><b>Hands-on time</b></td><td>About 15 minutes per check</td><td>None for a normal run</td></tr>
+    <tr><td><b>How the team knows</b></td><td>The person doing the check</td><td>Teams alert with a saved screenshot</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>How I calculated the 75 minutes</h2>
+  <p class="sub">5 checks a day × about 15 minutes each = about 75 minutes a day, across the team.</p>
+  <ul class="ticks"><li><strong>Where the number comes from:</strong> I watched team members do the check by hand. Each one took about 15 minutes, plus time for SAP to load and update.</li><li><strong>What it leaves out:</strong> the extra loading time is not counted, so the estimate is on the low side.</li><li><strong>Limitation:</strong> this is an estimate from observation, not a formal time study. It does not include time spent maintaining the script.</li></ul>
 </section>
 <section>
   <h2>My contribution</h2>

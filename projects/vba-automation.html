@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="project.css">
+<style>@media(max-width:640px){.tw table{font-size:.82rem}.tw th,.tw td{padding:.6rem .55rem}}</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -82,6 +83,23 @@
   </div>
 </section>
 <section>
+  <h2>Before and after</h2>
+  <div class="tw" tabindex="0" role="region" aria-label="Before and after the tool"><table><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody>
+    <tr><td><b>Finding problem orders</b></td><td>Look up open POs in SAP one by one</td><td>One run lists late, unacknowledged, expedite, and cancel orders</td></tr>
+    <tr><td><b>Deciding what comes first</b></td><td>Buyer works it out order by order</td><td>Colors show the most urgent and highest-value orders</td></tr>
+    <tr><td><b>Contacting suppliers</b></td><td>Write a separate email and add the POs for each supplier</td><td>One button prepares an email for each supplier with its own orders</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Where the 45 minutes comes from</h2>
+  <p class="sub">Each buyer works with at least 12 to 15 suppliers. Saving about 3 to 4 minutes per supplier adds up to roughly 45 minutes a day.</p>
+  <ul class="ticks"><li><strong>What is saved:</strong> checking each open order in SAP, copying the details, and writing a separate email to each supplier.</li><li><strong>Limitation:</strong> this is an estimate, not a timed study. The real number changes with the buyer, the number of suppliers, and how many orders need follow-up that day.</li></ul>
+</section>
+<section>
+  <h2>Rules built into the tool</h2>
+  <ul class="ticks"><li><strong>Priority colors:</strong> red for the most urgent orders, dark green for higher-value orders, and light green for lower-value ones.</li><li><strong>Business days:</strong> dates skip weekends and holidays.</li><li><strong>No double follow-up:</strong> an order already on the expedite list can be left off the late list.</li><li><strong>Audit summary:</strong> when an order is left out or changed, the tool records which one and why, so buyers can check the result.</li></ul>
+</section>
+<section>
   <h2>My contribution</h2>
   <ul class="ticks"><li>Replaced manual SAP lookups and one-by-one supplier emails with a single automated run.</li><li>Resolved and enhanced existing VBA logic used for purchasing and operational reporting.</li><li>Built configurable reports for purchase-order review, cancellation analysis, status monitoring, and vendor communication.</li><li>Added filtering flexibility across relevant dimensions, helping users focus analysis on the right records.</li><li>Automated PO/item matching, business-day calculations, requirement-code filtering, and audit tracking.</li><li>Reduced manual reporting effort while improving visibility, consistency, and purchasing decision-making.</li></ul>
 </section>
@@ -90,7 +108,7 @@
   <div class="stack"><span>Excel</span><span>VBA</span><span>SAP</span><span>Reporting Automation</span><span>Business Rules</span><span>Data Validation</span><span>Process Improvement</span></div>
 </section>
 <section>
-  <div class="note"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Confidentiality note.</b> Due to confidentiality, this project description does not include macro code, internal files, supplier information, purchasing records, business rules, or proprietary reporting outputs.</div></div>
+  <div class="note"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Confidentiality note.</b> Due to confidentiality, this project description does not include macro code, internal files, supplier information, purchasing records, detailed business rules, or proprietary reporting outputs.</div></div>
 </section>
   <nav class="next" aria-label="More projects">
     <a href="requisition-automation.html"><span>Previous project</span><b>Requisition Alignment Automation</b></a>
