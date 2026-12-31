@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<script>try{var t=localStorage.getItem("site-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Inventory Stockout Dashboard | Hossain Sowrob</title>
 <link rel="canonical" href="https://hossainsowrob.github.io/projects/stockout-dashboard.html">
 <meta name="description" content="A three-page Power BI report for finding the longest-running and repeat stockouts, with an interactive demo on made-up data.">
-<meta name="theme-color" content="#16263a">
+<meta name="theme-color" content="#0f1f3a">
 <meta property="og:title" content="Inventory Stockout Dashboard | Hossain Sowrob">
 <meta property="og:description" content="A three-page Power BI report for finding the longest-running and repeat stockouts, with an interactive demo on made-up data.">
 <meta property="og:image" content="https://hossainsowrob.github.io/assets/image/og-card.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="project.css">
 <style>
-.dash{--n:#23425c;--b:#3a7099;--ink:#1f2d3d;--mu:#55677a;--ln:#dce3ea;background:#f4f6f9;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:1rem;font-size:.86rem;line-height:1.4;color-scheme:light}
+.dash{--n:#23425c;--b:#3a7099;--ink:#1f2d3d;--mu:#55677a;--ln:#dce3ea;background:#ffffff;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:1rem;font-size:.86rem;line-height:1.4;color-scheme:light}
 .dash h2,.dash h3{color:var(--ink);letter-spacing:0;font-stretch:100%}
 .dash .dt{text-align:center;font-size:1.35rem;font-weight:750;margin:0 0 .15rem}
 .dash .ds{text-align:center;color:var(--mu);margin:0 0 .8rem}
@@ -40,21 +40,23 @@
 .dash th{position:sticky;top:0;background:#eef2f6;text-align:left;padding:.4rem .5rem;white-space:nowrap}.dash td{padding:.36rem .5rem;border-bottom:1px solid #e8edf2;white-space:nowrap}
 .dash .num{text-align:right;font-variant-numeric:tabular-nums}.dash tr.pick{cursor:pointer}.dash tr.pick:hover td{background:#eef3f7}.dash tr.on td{background:#dbe8f1}
 .dash td button{border:0;background:none;color:#245a80;text-decoration:underline;text-underline-offset:2px;padding:0}
-.dash svg{display:block;width:100%;height:auto}.dash svg text{font:11px Archivo,sans-serif;fill:#55677a}
+.dash svg{display:block;width:100%;height:auto}.dash svg text{font:11px Inter,sans-serif;fill:#55677a}
 .dash .bar1{fill:var(--b)}.dash .bar1:hover{fill:var(--n)}
 .dash .tip{min-height:1.4em;color:var(--ink);font-size:.8rem;margin-top:.3rem}
 .dash .fake{display:inline-block;margin-top:.8rem;color:var(--mu);font-size:.8rem}
 .dash [hidden]{display:none!important}
 @media(max-width:760px){.dash svg text{font-size:20px}.dash{padding:.7rem}.dash .flt{grid-template-columns:1fr 1fr}.dash .flt .se{grid-column:1/-1}.dash .rs{grid-column:1/-1}.dash .kp{grid-template-columns:1fr 1fr}.dash .g,.dash .g.r{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>.skip{position:absolute;left:1rem;top:-5rem;z-index:100;background:#fff;color:#0f2a42;padding:.8rem 1.2rem;border-radius:0 0 10px 10px;font-weight:700}.skip:focus{top:0}</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header class="nav"><div class="wrap">
   <a class="back" href="../index.html#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to portfolio</a>
-<div style="display:flex;gap:.7rem;align-items:center"><button class="theme-btn" type="button" aria-label="Switch to light mode"><svg class="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="lbl">Light</span></button>
-  <a class="logo" href="../index.html" aria-label="Home">HS</a></div>
+<div style="display:flex;gap:.7rem;align-items:center"><button class="theme-btn" type="button" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="lbl">Dark</span></button>
+  <a class="logo" href="../index.html" aria-label="HS Home">HS</a></div>
 </div></header>
-<main class="wrap">
+<main class="wrap" id="main" tabindex="-1">
 
 <header class="top">
   <p class="kicker mono">Supply chain · Business intelligence · 2026</p>
@@ -139,10 +141,10 @@
   function sync(){var l=document.documentElement.dataset.theme==='light';
     b.querySelector('.lbl').textContent=l?'Dark':'Light';
     b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode');
-    var m=document.querySelector('meta[name="theme-color"]'); if(m) m.content=l?'#f4f6f9':'#16263a';}
+    var m=document.querySelector('meta[name="theme-color"]'); if(m) m.content='#0f1f3a';}
   b.addEventListener('click',function(){var l=document.documentElement.dataset.theme==='light';
     document.documentElement.dataset.theme=l?'dark':'light';
-    try{localStorage.setItem('theme',document.documentElement.dataset.theme);}catch(e){}
+    try{localStorage.setItem('site-theme',document.documentElement.dataset.theme);}catch(e){}
     sync();});
   sync();
 })();
