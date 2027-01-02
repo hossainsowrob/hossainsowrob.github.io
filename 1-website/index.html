@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem("site-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hossain Sowrob | Supply Chain & Business Analytics, Western Michigan University</title>
+<link rel="canonical" href="https://hossainsowrob.github.io/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://hossainsowrob.github.io/", "mainEntity": {"@type": "Person", "@id": "https://hossainsowrob.github.io/#person", "name": "Hossain Sowrob", "url": "https://hossainsowrob.github.io/", "image": "https://hossainsowrob.github.io/assets/image/hossain-headshot.jpg", "jobTitle": "Supply Chain Intern", "worksFor": {"@type": "Organization", "name": "Flowserve Corporation"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "Western Michigan University"}, "address": {"@type": "PostalAddress", "addressLocality": "Kalamazoo", "addressRegion": "MI", "addressCountry": "US"}, "knowsAbout": ["Supply Chain Management", "Business Analytics", "Procurement", "Power BI", "SAP", "Python", "Excel VBA"], "sameAs": ["https://www.linkedin.com/in/hossainsowrob/", "https://github.com/hossainsowrob"]}}</script>
+<meta name="google-site-verification" content="z0uBz9tzR987efae3itx1DnKnEWOWHT522hz7WQZ-yA" />
+<meta name="description" content="Hossain Sowrob is a supply chain intern at Flowserve and a Business Analytics student at Western Michigan University. Power BI reporting, SAP, Python and Excel VBA automation.">
+<meta name="theme-color" content="#0f1f3a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hossain Sowrob | Supply Chain & Business Analytics">
+<meta property="og:image" content="https://hossainsowrob.github.io/assets/image/og-card.png">
+<meta property="og:url" content="https://hossainsowrob.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308111c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' fill='%23f5b62a' text-anchor='middle'%3EHS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f1f3a;
+    --bg-2: #13274a;
+    --card: #182f57;
+    --card-2: #1f3966;
+    --line: #456794;
+    --text: #ffffff;
+    --muted: #c3d0e3;
+    --amber: #ffc94d;
+    --cyan: #8fcbff;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Inter", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  body::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+    background:
+      radial-gradient(60rem 40rem at 85% -10%, rgba(143,203,255,.10), transparent 60%),
+      radial-gradient(50rem 35rem at -10% 30%, rgba(255,201,77,.06), transparent 60%);
+  }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: min(72rem, 100% - 3rem); margin-inline: auto; }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+  /* Nav */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(15,31,58,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(69,103,148,.6);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { display: flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 700; font-stretch: 110%; }
+  .logo i {
+    width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center;
+    background: var(--amber); color: #0f2a42; font-style: normal; font-size: .85rem; font-weight: 800;
+  }
+  .nav ul { display: flex; gap: 1.75rem; list-style: none; margin: 0; padding: 0; align-items: center; }
+  .nav ul a { text-decoration: none; color: var(--muted); font-size: .95rem; transition: color .2s; }
+  .nav ul a:hover { color: var(--text); }
+  .nav .cv { color: var(--bg); background: var(--text); padding: .45rem .9rem; border-radius: 999px; font-weight: 600; }
+  .nav .cv:hover { color: var(--bg); background: var(--amber); }
+
+  /* Hero */
+  .hero { padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(3rem, 6vw, 4.5rem); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+  .hero-grid .flowcard { grid-column: 1 / -1; }
+  .status {
+    display: inline-flex; align-items: center; gap: .6rem; padding: .45rem .9rem;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+    font-size: .88rem; color: var(--muted); margin-bottom: 1.6rem;
+  }
+  .id-row { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
+  .id-row .status { margin-bottom: 0; }
+  .headshot { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 28px; object-fit: cover; object-position: 50% 50%; border: 2px solid var(--amber); box-shadow: 0 0 0 10px rgba(255,201,77,.1), 0 30px 60px -30px rgba(0,0,0,.6); }
+  .status b { width: 8px; height: 8px; border-radius: 50%; background: #86f2b4; box-shadow: 0 0 0 4px rgba(61,220,132,.15); }
+  .hero h1 {
+    margin: 0; font-size: clamp(3rem, 7.6vw, 5.6rem); line-height: .92;
+    font-weight: 800; font-stretch: 118%; letter-spacing: -.04em;
+  }
+  .hero h1 .last { color: transparent; -webkit-text-stroke: 1.5px var(--text); }
+  .role { margin: 1.3rem 0 1rem; font-size: clamp(1.1rem, 2vw, 1.3rem); font-weight: 600; color: var(--amber); }
+  .lede { margin: 0 0 2rem; max-width: 33rem; color: var(--muted); font-size: 1.1rem; }
+  .lede strong { color: var(--text); font-weight: 600; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .ctas.four { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: .7rem; }
+  .ctas.four .btn { justify-content: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .55rem; padding: .85rem 1.3rem; border-radius: 10px;
+    text-decoration: none; font-weight: 600; font-size: .98rem; transition: transform .2s, background .2s, border-color .2s;
+  }
+  .btn svg { width: 18px; height: 18px; }
+  .btn-main { background: var(--amber); color: #121212; }
+  .btn-main:hover { transform: translateY(-2px); background: #ffd774; }
+  .btn-ghost { border: 1px solid var(--line); background: var(--card); }
+  .btn-ghost:hover { border-color: var(--muted); transform: translateY(-2px); }
+  .socials { display: flex; gap: .6rem; margin-top: 1.4rem; }
+  .socials a {
+    width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center;
+    border: 1px solid var(--line); color: var(--muted); transition: color .2s, border-color .2s;
+  }
+  .socials a:hover { color: var(--text); border-color: var(--muted); }
+  .socials svg { width: 19px; height: 19px; }
+
+  /* Flow visual */
+  .flowcard {
+    position: relative; background: linear-gradient(180deg, var(--card-2), var(--card));
+    border: 1px solid var(--line); border-radius: 20px; padding: 1.3rem 1.3rem 1.1rem;
+    box-shadow: 0 30px 80px -30px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.04);
+  }
+  .flowcard .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem; }
+  .flowcard .top span { font-size: .78rem; color: var(--muted); }
+  .flowcard .top .live { color: #86f2b4; display: inline-flex; align-items: center; gap: .4rem; }
+  .flowcard .top .live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: blink 1.6s infinite; }
+  @keyframes blink { 50% { opacity: .25; } }
+  .flowcard h2 { font-size: 1.05rem; margin: 0 0 .2rem; font-weight: 650; }
+  .flowcard p.sub { margin: 0 0 .4rem; font-size: .9rem; color: var(--muted); }
+  .flowsvg { width: 100%; height: auto; display: block; }
+  .flowsvg .node rect { fill: var(--bg-2); stroke: var(--line); stroke-width: 1.2; }
+  .flowsvg .node text { fill: var(--text); font: 600 12.5px Inter, sans-serif; }
+  .flowsvg .node .s { fill: var(--muted); font: 400 10.5px "JetBrains Mono", monospace; }
+  .flowsvg .path { fill: none; stroke: var(--line); stroke-width: 2; }
+  .flowsvg .dash { fill: none; stroke: var(--cyan); stroke-width: 2; stroke-dasharray: 6 10; animation: flow 1.4s linear infinite; opacity: .8; }
+  @keyframes flow { to { stroke-dashoffset: -32; } }
+  .flowsvg .pkt { fill: var(--amber); filter: drop-shadow(0 0 6px rgba(255,201,77,.8)); }
+  .flowsvg .icon { fill: none; stroke: var(--amber); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-top: .8rem; }
+  .kpi { background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: .7rem .8rem; }
+  .kpi b { display: block; font-size: 1.45rem; font-weight: 800; font-stretch: 112%; letter-spacing: -.02em; line-height: 1.1; }
+  .kpi b em { font-style: normal; color: var(--amber); }
+  .kpi span { font-size: .78rem; color: var(--muted); line-height: 1.3; display: block; margin-top: .2rem; }
+
+  /* Logo strip */
+  .strip { border-block: 1px solid var(--line); background: rgba(19,39,74,.6); }
+  .strip .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 1.3rem; flex-wrap: wrap; }
+  .strip p { margin: 0; color: var(--muted); font-size: .9rem; }
+  .strip ul { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; flex-wrap: wrap; align-items: center; }
+  .strip li { display: flex; align-items: center; gap: .6rem; font-weight: 600; font-size: .95rem; }
+  .strip img { width: 34px; height: 34px; border-radius: 8px; object-fit: contain; background: #fff; }
+
+  /* Sections */
+  section { padding-block: clamp(4rem, 9vw, 6.5rem); }
+  .sh { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.6rem; flex-wrap: wrap; }
+  .sh .k { color: var(--amber); font-size: .85rem; margin: 0 0 .5rem; }
+  .sh h2 { margin: 0; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; font-weight: 800; font-stretch: 115%; letter-spacing: -.03em; }
+  .sh p.note { margin: 0; max-width: 26rem; color: var(--muted); font-size: .95rem; }
+
+  /* Featured project */
+  .feature {
+    display: grid; grid-template-columns: 1.1fr 1fr; border: 1px solid var(--line); border-radius: 20px;
+    overflow: hidden; background: var(--card); margin-bottom: 1.4rem;
+  }
+  .feature .viz { background: var(--bg-2); border-right: 1px solid var(--line); padding: 1.5rem; display: grid; place-items: center; min-height: 340px; }
+  .feature .body { padding: clamp(1.5rem, 3vw, 2.3rem); display: flex; flex-direction: column; }
+  .tagline { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .pill { font-size: .78rem; padding: .25rem .65rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  .pill.hi { border-color: rgba(255,201,77,.4); color: var(--amber); background: rgba(255,201,77,.08); }
+  .feature h3 { margin: 0 0 .8rem; font-size: clamp(1.5rem, 2.6vw, 1.95rem); line-height: 1.1; font-weight: 750; font-stretch: 108%; letter-spacing: -.02em; }
+  .feature p { color: var(--muted); margin: 0 0 1rem; }
+  .pr { display: grid; gap: .75rem; margin: .3rem 0 1.4rem; }
+  .pr div { display: grid; grid-template-columns: 5.5rem 1fr; gap: .8rem; font-size: .95rem; }
+  .pr dt { color: var(--text); font-weight: 600; }
+  .pr dd { margin: 0; color: var(--muted); }
+  .pr .res dd { color: var(--text); }
+  .stack { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: 1rem; }
+  .stack span { font-size: .75rem; padding: .22rem .55rem; border-radius: 6px; background: var(--bg-2); color: var(--muted); border: 1px solid var(--line); }
+  .more { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1.2rem; color: var(--cyan); font-weight: 600; text-decoration: none; font-size: .95rem; }
+  .more:hover { text-decoration: underline; text-underline-offset: .2em; }
+
+  /* Project grid */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.3rem; }
+  .card.wide { grid-column: 1 / -1; }
+  .card.wide .thumb { aspect-ratio: auto; padding: 1.6rem; }
+  .card.wide .thumb svg { max-width: 560px; height: auto; }
+  .card .cb p + p { margin-top: .7rem; }
+  .card .stack { padding-top: 1.1rem; }
+  .card .go { text-decoration: none; display: inline-block; }
+  .card .go:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .card p.result { display: flex; gap: .5rem; align-items: flex-start; margin: .1rem 0 .9rem; padding: .55rem .75rem; border-radius: 8px;
+    background: rgba(255,201,77,.08); border: 1px solid rgba(255,201,77,.28); color: var(--text); font-weight: 600; font-size: .92rem; }
+  .card p.result svg { width: 17px; height: 17px; flex: none; margin-top: .15rem; fill: none; stroke: var(--amber); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .card p.result + p { margin-top: 0 !important; }
+  .sub-p { margin: -.6rem 0 1.4rem; color: var(--muted); max-width: 44rem; font-size: .95rem; }
+  .panel .intro-p { margin: -.6rem 0 1.2rem; color: var(--muted); }
+  .panel li strong { color: var(--text); font-weight: 650; }
+  .card {
+    display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--card); overflow: hidden; text-decoration: none; transition: transform .25s, border-color .25s;
+  }
+  .card:hover { border-color: #34506b; }
+  .card .thumb { aspect-ratio: 2/1; background: var(--bg-2); border-bottom: 1px solid var(--line); display: grid; place-items: center; padding: 1rem; }
+  .card .thumb svg { width: 100%; height: 100%; }
+  .card .cb { padding: 1.2rem 1.25rem 1.3rem; display: flex; flex-direction: column; flex: 1; }
+  .card .meta { font-size: .78rem; color: var(--muted); margin-bottom: .45rem; display: flex; justify-content: space-between; gap: .5rem; }
+  .card h3 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.25; font-weight: 650; }
+  .card p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.55; }
+  .card .go { margin-top: 1.1rem; padding-top: .9rem; border-top: 1px solid var(--line); align-self: stretch; font-size: .88rem; color: var(--cyan); font-weight: 600; }
+  .sub-h { margin: 3.2rem 0 1rem; color: var(--text) !important; font-size: 1.15rem; font-weight: 650; color: var(--muted); }
+
+
+  .grid.g3 { grid-template-columns: repeat(3, 1fr); }
+  .grid.g3c { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.3rem; }
+  .grid.g3c > .card { flex: 0 0 calc((100% - 2.6rem) / 3); min-width: 0; }
+  @media (max-width: 980px) { .grid.g3c > .card { flex-basis: calc((100% - 1.3rem) / 2); } }
+  @media (max-width: 640px) { .grid.g3c > .card { flex-basis: 100%; } }
+  .card .thumb { aspect-ratio: auto !important; height: 150px; padding: .8rem !important; }
+  .grid.g4 { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .grid.g4 .card .thumb { height: 120px; }
+  .card .thumb svg { max-height: 100%; }
+  .card .cb { padding: 1.1rem 1.2rem 1.15rem; }
+  .card h3 { font-size: 1.08rem; }
+  .card p { font-size: .9rem; }
+  .card p.result { font-size: .86rem; padding: .45rem .65rem; margin-bottom: .7rem; }
+  .more-txt { margin-top: .5rem; }
+  .more-txt summary { cursor: pointer; color: var(--cyan); font-size: .85rem; font-weight: 600; list-style: none; display: inline-flex; align-items: center; gap: .3rem; }
+  .more-txt summary::-webkit-details-marker { display: none; }
+  .more-txt summary::after { content: "+"; font-weight: 700; }
+  .more-txt[open] summary::after { content: "−"; }
+  .more-txt[open] summary { margin-bottom: .45rem; }
+  .card .stack { padding-top: .9rem; }
+  .card .stack span { font-size: .72rem; }
+  .card .go { margin-top: .9rem; padding-top: .75rem; font-size: .86rem; }
+  @media (max-width: 1100px) { .grid.g4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 980px) { .grid.g3 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .grid.g3, .grid.g4, .grid.g2 { grid-template-columns: 1fr; } }
+  /* chart styles in thumbs */
+  .ax { stroke: var(--line); stroke-width: 1; }
+  .bar { fill: #5f95d8; }
+  .bar.a { fill: var(--amber); }
+  .ln { fill: none; stroke: var(--cyan); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .ln.f { stroke: var(--amber); stroke-dasharray: 5 5; }
+  .area { fill: url(#gcy); }
+  .tx { fill: var(--muted); font: 500 9px "JetBrains Mono", monospace; }
+  .tb { fill: var(--text); font: 700 15px Inter, sans-serif; }
+
+  /* Experience */
+  .exp { display: grid; grid-template-columns: 1fr 2.2fr; gap: 3rem; }
+  .tabs { display: flex; flex-direction: column; gap: .3rem; position: sticky; top: 90px; align-self: start; }
+  .tab {
+    all: unset; cursor: pointer; display: flex; align-items: center; gap: .8rem; padding: .85rem 1rem; border-radius: 12px;
+    border: 1px solid transparent; color: var(--muted); transition: background .2s, color .2s, border-color .2s;
+  }
+  .tab img { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; background: #fff; flex: none; box-shadow: 0 0 0 1px var(--line); }
+  .tab b { display: block; color: inherit; font-weight: 600; font-size: .98rem; line-height: 1.25; }
+  .tab small { font-size: .8rem; }
+  .tab:hover { color: var(--text); }
+  .tab[aria-selected="true"] { background: var(--card); border-color: var(--line); color: var(--text); }
+  .tab:focus-visible { outline: 2px solid var(--amber); }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.4rem, 3vw, 2.2rem); }
+  .panel[hidden] { display: none; }
+  .panel .when { color: var(--amber); font-size: .85rem; }
+  .panel h3 { margin: .35rem 0 .2rem; font-size: 1.5rem; font-weight: 750; font-stretch: 106%; letter-spacing: -.01em; line-height: 1.2; }
+  .panel .org { margin: 0 0 1.4rem; color: var(--muted); }
+  .panel ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .85rem; }
+  .panel li { position: relative; padding-left: 1.5rem; color: #eef6fc; }
+  .panel li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--amber); }
+  .panel .stack { margin-top: 1.5rem; }
+
+
+  .ph { display: flex; gap: 1.3rem; align-items: center; margin-bottom: 1.4rem; }
+  .ph .org { margin: 0; }
+  .plogo { width: 88px; height: 88px; flex: none; border-radius: 18px; object-fit: cover; background: #fff;
+    box-shadow: 0 0 0 1px var(--line), 0 10px 30px -12px rgba(0,0,0,.6); }
+  @media (max-width: 640px) { .ph { flex-direction: column; align-items: flex-start; gap: .9rem; } .plogo { width: 72px; height: 72px; border-radius: 16px; } }
+  /* Education + skills */
+  .edu-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1.2rem; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.8rem; }
+  .edu-top { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.3rem; }
+  .edu-top img { width: 72px; height: 72px; border-radius: 16px; background: #fff; object-fit: cover; }
+  .edu-top h3 { margin: 0; font-size: 1.2rem; line-height: 1.25; }
+  .edu-top p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .facts div { background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: .75rem .9rem; }
+  .facts span { display: block; font-size: .78rem; color: var(--muted); }
+  .facts b { font-size: 1.02rem; font-weight: 650; }
+  .gpa { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+  .gpa svg { width: 74px; height: 74px; flex: none; }
+  .gpa p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem 1.6rem; }
+  .skill-groups h4 { margin: 0 0 .6rem; font-size: .95rem; font-weight: 650; display: flex; align-items: center; gap: .5rem; }
+  .skill-groups h4 svg { width: 18px; height: 18px; stroke: var(--amber); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips span { font-size: .85rem; padding: .3rem .65rem; border-radius: 7px; background: var(--bg-2); border: 1px solid var(--line); color: #eef6fc; }
+
+  /* Contact */
+  .cta {
+    position: relative; overflow: hidden; border-radius: 24px; border: 1px solid var(--line);
+    background: radial-gradient(40rem 20rem at 100% 0%, rgba(255,201,77,.16), transparent 60%), var(--card);
+    padding: clamp(2rem, 6vw, 4rem); display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: end;
+  }
+  .cta h2 { margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1; font-weight: 800; font-stretch: 116%; letter-spacing: -.035em; }
+  .cta p { margin: 0; color: var(--muted); max-width: 32rem; font-size: 1.05rem; }
+  .cta .side { display: flex; flex-direction: column; gap: .7rem; align-items: stretch; }
+  .cta .side .btn { justify-content: center; }
+  .copy { all: unset; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: .8rem;
+    padding: .7rem .9rem; border-radius: 10px; border: 1px dashed var(--line); color: var(--muted); font-size: .88rem; }
+  .copy em { font-style: normal; font-weight: 600; color: var(--cyan); }
+  .copy:hover { border-color: var(--muted); color: var(--text); }
+  .copy:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+  footer { padding: 2rem 0 2.5rem; color: var(--muted); font-size: .88rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--text); }
+
+  /* Reveal */
+  .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .rv.in { opacity: 1; transform: none; }
+  .h-in > * { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+  .h-in > *:nth-child(2) { animation-delay: .08s; } .h-in > *:nth-child(3) { animation-delay: .16s; }
+  .h-in > *:nth-child(4) { animation-delay: .24s; } .h-in > *:nth-child(5) { animation-delay: .32s; } .h-in > *:nth-child(6) { animation-delay: .4s; }
+  @keyframes up { from { opacity: 0; transform: translateY(16px); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rv { opacity: 1; transform: none; }
+    .flowsvg .pkt { display: none; }
+  }
+
+  @media (max-width: 980px) {
+    .hero-grid, .feature, .exp, .edu-grid, .cta { grid-template-columns: 1fr; }
+    .feature .viz { border-right: 0; border-bottom: 1px solid var(--line); min-height: 0; }
+    .grid { grid-template-columns: 1fr; }
+    .tabs { position: static; flex-direction: row; overflow-x: auto; padding-bottom: .3rem; }
+    .tab { flex: none; }
+  }
+  @media (max-width: 640px) {
+    .nav ul li.h { display: none; }
+    .logo .nm { display: none; }
+    .flowcard .top span:first-child { display: none; }
+    .flowcard .top { justify-content: flex-start; }
+    .kpi b { white-space: nowrap; }
+    .kpi { padding: .6rem; }
+    .strip ul { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1rem; }
+    .strip li { font-size: .85rem; }
+    .ctas.four { grid-template-columns: 1fr 1fr; justify-content: stretch; }
+    .nav ul { gap: 1rem; }
+    .grid, .skill-groups { grid-template-columns: 1fr; }
+    .kpi b { font-size: 1.05rem; }
+    .pr div { grid-template-columns: 1fr; gap: .1rem; }
+    .tab small { display: none; }
+  }
+
+  /* Wide automation card under the intro: diagram left, results right */
+  @media (min-width: 981px) {
+    .flowcard { display: grid; grid-template-columns: 1.7fr 1fr; column-gap: 2rem; align-items: center; }
+    .flowcard .top, .flowcard h2, .flowcard p.sub { grid-column: 1 / -1; }
+    .flowcard .kpis { grid-template-columns: 1fr; margin-top: 0; }
+  }
+  @media (max-width: 980px) { .photo { max-width: 300px; padding: 10px 0 0 10px; } }
+
+  /* Phone menu */
+  .mb, .mmenu { display: none; }
+  .menu-btn { all: unset; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; color: var(--text); }
+  .menu-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  .menu-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .menu-btn .x, .menu-btn[aria-expanded="true"] .o { display: none; }
+  .menu-btn[aria-expanded="true"] .x { display: block; }
+  @media (max-width: 640px) {
+    .mb { display: block; }
+    .mmenu:not([hidden]) { display: block; position: absolute; top: 100%; left: 0; right: 0; background: var(--card); border-bottom: 1px solid var(--line); padding: .4rem 1.5rem .8rem; box-shadow: 0 20px 30px -20px rgba(0,0,0,.6); }
+    .mmenu a { display: block; padding: .85rem 0; text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--line); }
+    .mmenu a:last-child { border-bottom: 0; }
+    section[id] { scroll-margin-top: 40px; }
+  }
+
+  /* ---- Light theme ---- */
+  [data-theme="light"] { --bg: #ffffff; --bg-2: #f3f6fa; --card: #ffffff; --card-2: #f8fafc; --line: #d9e1e8;
+    --text: #0f1b2a; --muted: #4a5b70; --amber: #1d4ed8; --cyan: #1d4ed8; color-scheme: light; }
+  [data-theme="light"] body::before { background: radial-gradient(60rem 40rem at 85% -10%, transparent, transparent 60%), radial-gradient(50rem 35rem at -10% 30%, transparent, transparent 60%); }
+  [data-theme="light"] .nav { background: rgba(255,255,255,.88); border-bottom-color: var(--line); }
+  [data-theme="light"] .btn-main { background: #ffc94d; color: #121212; }
+  [data-theme="light"] .btn-main:hover { background: #ffd774; }
+  [data-theme="light"] .panel li, [data-theme="light"] .chips span, [data-theme="light"] ul.ticks li, [data-theme="light"] .stack span { color: #2b3a4a; }
+  [data-theme="light"] .note { color: #33475a; }
+  [data-theme="light"] #experience { background: #eef2f6 !important; }
+  [data-theme="light"] .card, [data-theme="light"] .panel, [data-theme="light"] .box, [data-theme="light"] .cta, [data-theme="light"] .fact { box-shadow: 0 1px 2px rgba(15,27,42,.05), 0 8px 24px -12px rgba(15,27,42,.12); }
+  [data-theme="light"] .logo i { background: #ffc94d; color: #0f1b2a; }
+  [data-theme="light"] .headshot { border-color: #ffc94d; }
+  /* chart "screens" stay dark in light mode, like a monitor on a desk */
+  [data-theme="light"] .thumb, [data-theme="light"] .flowcard, [data-theme="light"] .visual:not(.light) { --bg: #0f1f3a; --bg-2: #13274a; --card: #182f57; --card-2: #1f3966; --line: #456794;
+    --text: #ffffff; --muted: #c3d0e3; --amber: #ffc94d; --cyan: #8fcbff; color: var(--text); }
+  [data-theme="light"] .thumb { background: #13274a; }
+  [data-theme="light"] .visual:not(.light) { background: #182f57; border-color: #456794; }
+  [data-theme="light"] .flowcard { background: linear-gradient(180deg, #1f3966, #182f57); border-color: #456794; }
+
+  .theme-btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; height: 36px; padding: 0 .75rem;
+    border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: .88rem; font-weight: 600; }
+  .theme-btn:hover { color: var(--text); border-color: var(--muted); }
+  .theme-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+  .theme-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-btn .moon { display: none; } [data-theme="light"] .theme-btn .moon { display: block; } [data-theme="light"] .theme-btn .sun { display: none; }
+  @media (max-width: 640px) { .theme-btn .lbl { display: none; } .theme-btn { padding: 0; width: 36px; justify-content: center; } }
+</style>
+<style>.skip{position:absolute;left:1rem;top:-5rem;z-index:100;background:#fff;color:#0f2a42;padding:.8rem 1.2rem;border-radius:0 0 10px 10px;font-weight:700}.skip:focus{top:0}</style>
+<style>
+/* organizations + timeline */
+.orgs{border-bottom:1px solid var(--line);background:var(--bg-2)}
+.orgs .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem 2.5rem;flex-wrap:wrap;padding-block:1.5rem}
+.orgs p{margin:0;color:var(--muted);font-size:.95rem}.orgs ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}.orgs li{font-weight:700;font-size:1.1rem}
+.xtabs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-bottom:1rem}
+.xtab{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--muted);transition:background .2s,border-color .2s}
+.xtab img{width:56px;height:56px;border-radius:12px;object-fit:cover;background:#fff;flex:none;box-shadow:0 0 0 1px var(--line)}
+.campus{margin-top:1.2rem}.campus h3{margin:0 0 1rem;font-size:1.2rem}.campus ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 1.6rem}.campus b{display:block;font-weight:650}.campus span{display:block;margin-top:.25rem;color:var(--muted);font-size:.95rem;line-height:1.5}@media(max-width:760px){.campus ul{grid-template-columns:1fr}}
+.xtab b{display:block;font-size:1.05rem;line-height:1.25;color:var(--text)}.xtab small{display:block;margin-top:.2rem;font-size:.92rem}
+.xtab:hover{border-color:var(--cyan)}.xtab:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.xtab[aria-selected="true"]{background:var(--card);border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan)}
+.xpan{display:grid;grid-template-columns:21rem 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}.xpan[hidden]{display:none}
+.xside{--bg:#0f1f3a;--bg-2:#13274a;--card:#182f57;--card-2:#1f3966;--line:#456794;--text:#fff;--muted:#c3d0e3;--amber:#ffc94d;--cyan:#8fcbff;color:#fff;background:radial-gradient(24rem 18rem at 100% 0,#24488a,transparent 75%),#0f1f3a;padding:1.8rem}
+.xside h3{margin:0;font-size:1.45rem;line-height:1.25;font-weight:750}.xwhen{margin:0 0 .5rem;color:#ffc94d;font-weight:650}.xorg{margin:.5rem 0 0;color:#c3d0e3;line-height:1.5}
+.xst{list-style:none;margin:1.4rem 0 0;padding:0}.xst li{display:grid;grid-template-columns:5.2rem 1fr;gap:.8rem;align-items:center;padding:.75rem 0;border-top:1px solid rgba(255,255,255,.18)}.xst li:last-child{padding-bottom:0}
+.xst b{font-size:1.55rem;font-weight:800;line-height:1.1;white-space:nowrap}.xst span{color:#c3d0e3;font-size:.95rem;line-height:1.35}
+.xli{list-style:none;margin:0;padding:1.8rem 2rem;display:grid;gap:.85rem;align-content:center;color:var(--muted)}.xli strong{color:var(--text)}
+.xli li{position:relative;padding-left:1.3rem;line-height:1.55}.xli li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--cyan)}
+@media(max-width:980px){.xpan{grid-template-columns:1fr}}
+@media(max-width:760px){.xtabs{gap:.5rem}.xtab{flex-direction:column;justify-content:flex-start;text-align:center;gap:.5rem;padding:.8rem .35rem}.xtab b{font-size:.92rem}.xtab small{display:none}.xside{padding:1.4rem}.xli{padding:1.4rem}}
+@media(max-width:1100px){.nav ul li.h{display:none}.mb{display:block}.mmenu:not([hidden]){display:block;position:absolute;top:100%;left:0;right:0;background:var(--card);color:#fff;border-bottom:1px solid var(--line);padding:.4rem 1.5rem .8rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.6)}.mmenu a{display:block;padding:.85rem 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}.mmenu a:last-child{border-bottom:0}}
+.nav ul a{white-space:nowrap}
+/* Final design: navy top, clean sections below */
+body::before{display:none}
+h1,.sh h2,.cta h2{font-stretch:104%!important}
+.nav,[data-theme="light"] .nav{--bg:#0f1f3a;--bg-2:#13274a;--card:#182f57;--card-2:#1f3966;--line:#456794;--text:#fff;--muted:#c3d0e3;--amber:#ffc94d;--cyan:#8fcbff;background:rgba(15,31,58,.96);border-bottom:1px solid rgba(255,255,255,.12);color:#fff}
+.nav .cv{background:#ffc94d;color:#0f1f3a}.nav .cv:hover{background:#fff;color:#0f1f3a}
+[data-theme="light"] .logo i{background:#ffc94d;color:#0f1f3a}
+.hero{--bg:#0f1f3a;--bg-2:#13274a;--card:#182f57;--card-2:#1f3966;--line:#456794;--text:#fff;--muted:#c3d0e3;--amber:#ffc94d;--cyan:#8fcbff;color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0 0;background:radial-gradient(45rem 32rem at 88% 20%,#24488a 0,transparent 70%),#0f1f3a}
+.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,390px);gap:clamp(2rem,6vw,5rem)}
+.eyebrow{margin:0 0 1rem;color:#ffc94d;font-weight:650;font-size:1rem}
+.hero h1{font-size:clamp(2.7rem,6.4vw,4.9rem);line-height:1;letter-spacing:-.035em}
+.role{color:#fff;font-weight:500;font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.35;margin:1.4rem 0 1.1rem;max-width:32rem}
+.lede{max-width:36rem;margin-bottom:1.8rem}
+.ctas{align-items:center}.socials{margin:0 0 0 .3rem}
+.btn-main,[data-theme="light"] .btn-main{background:#ffc94d;color:#0f1f3a}
+.headshot,[data-theme="light"] .headshot{border:0;border-radius:18px;border-bottom:5px solid #ffc94d;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.nums{list-style:none;margin:clamp(2.5rem,5vw,4rem) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18)}
+.nums li{padding:1.6rem 1.4rem 2rem;border-left:1px solid rgba(255,255,255,.18)}.nums li:first-child{border-left:0;padding-left:0}
+.nums b{display:block;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.nums span{display:block;margin-top:.45rem;color:#c3d0e3;font-size:.95rem;line-height:1.4}
+section{padding-block:clamp(3.5rem,7vw,5.5rem)}
+section[id]{scroll-margin-top:50px}
+.dev{margin-top:1.2rem;padding:1.3rem 1.8rem}.dev h3{margin:0 0 .2rem;font-size:1.05rem}.dev p{margin:0;color:var(--muted)}
+#experience,#academic,[data-theme="light"] #experience{background:var(--bg-2)!important}
+.sh .k{font-size:1rem;font-weight:650}
+.grid{gap:1.5rem}
+.card .thumb,.feat .thumb{--bg:#0f1f3a;--bg-2:#13274a;--card:#182f57;--card-2:#1f3966;--line:#456794;--text:#fff;--muted:#c3d0e3;--amber:#ffc94d;--cyan:#8fcbff;background:#13274a}
+.card .thumb{height:170px;padding:1rem!important;border:0}
+.card .cb{padding:1.5rem 1.6rem}
+.where{color:var(--muted)!important;font-size:.92rem!important;margin:0 0 .7rem!important}
+.num{color:var(--text)!important;font-size:2.3rem!important;font-weight:800;line-height:1.05!important;letter-spacing:-.025em;margin:0!important}
+.cap{margin:.35rem 0 1.1rem!important;font-size:.97rem!important;color:var(--muted)}
+.card h3,.feat h3{font-size:1.2rem;font-weight:700;line-height:1.3;margin:0 0 .45rem}
+.card .cb p,.feat p{font-size:1rem;color:var(--muted)}
+.tools{margin:.9rem 0 1.1rem!important;font-size:.9rem!important;font-weight:600}
+.card .go,.feat .go{margin-top:auto;padding:0;border:0;color:var(--cyan);font-weight:650;font-size:1rem;text-decoration:none}
+.go:hover{text-decoration:underline!important;text-underline-offset:.2em}
+.card:hover{border-color:var(--cyan)}
+.feat{display:grid;grid-template-columns:1fr 1.35fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);margin-bottom:1.5rem}
+.fb{padding:clamp(1.5rem,3vw,2.3rem);display:flex;flex-direction:column}.fb p{margin:0}.feat .num{font-size:3.2rem!important}
+.fv{display:grid;place-items:center;padding:1.5rem}
+[data-theme="light"] .feat{box-shadow:0 1px 2px rgba(15,27,42,.05),0 8px 24px -12px rgba(15,27,42,.12)}
+[data-theme="light"] .panel li::before{background:#1d4ed8}
+.cta,[data-theme="light"] .cta{--bg:#0f1f3a;--bg-2:#13274a;--card:#182f57;--card-2:#1f3966;--line:#456794;--text:#fff;--muted:#c3d0e3;--amber:#ffc94d;--cyan:#8fcbff;color:#fff;background:radial-gradient(40rem 20rem at 100% 0%,#24488a,transparent 70%),#0f1f3a;box-shadow:none}
+@media(max-width:980px){.feat{grid-template-columns:1fr}.fv{order:-1}.hero-grid{grid-template-columns:1fr}.photo{order:-1;max-width:none;padding:0}.headshot{width:min(100%,340px)}.nums{grid-template-columns:1fr 1fr}.nums li:nth-child(odd){border-left:0;padding-left:0}.nums li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.18)}}
+@media(max-width:640px){.hero{padding-top:1.8rem}.headshot{aspect-ratio:1/1;width:min(100%,260px)}.nums li{padding:1.1rem .9rem 1.3rem}.nums b{white-space:nowrap;font-size:1.6rem}.socials{margin:0;width:100%}.fv{padding:.9rem}.mmenu{color:#fff}}
+/* intro text without tagline */
+.lede{margin-top:1.5rem;font-size:1.2rem;line-height:1.6;color:#dbe5f2}
+/* project cards */
+.pg{grid-template-columns:repeat(3,1fr)}.pg .big{grid-column:span 2}
+.card .thumb{height:190px;padding:1.1rem!important;background:linear-gradient(rgba(143,203,255,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(143,203,255,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(135deg,#0f1f3a,#1f3f77)}
+.card .thumb svg{height:100%;width:100%}
+.card{transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 18px 36px -20px rgba(15,31,58,.45)}
+.card .cb{padding:1.5rem}
+.where{color:var(--cyan)!important;font-weight:650;margin:0 0 .4rem!important}
+.card h3{font-size:1.35rem;font-weight:750;line-height:1.25;letter-spacing:-.015em;margin:0 0 .6rem}
+.card .desc{margin:0 0 1.2rem}
+.card .res{display:flex;align-items:baseline;flex-wrap:wrap;gap:.1rem .7rem;margin:auto 0 0!important;padding:.75rem .95rem;border-radius:10px;background:var(--bg-2);line-height:1.4}
+.res b{font-size:1.3rem;font-weight:800;color:var(--text);white-space:nowrap}.res span{font-size:.95rem}
+#academic .res{background:var(--bg-2)}
+.cf{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--muted)}
+.card .cf .go{margin:0;white-space:nowrap;font-size:.98rem}
+@media(max-width:1100px){.pg{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.pg{grid-template-columns:1fr}.pg .big{grid-column:auto}.card .thumb{height:160px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to main content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gcy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fcbff" stop-opacity=".35"/><stop offset="1" stop-color="#8fcbff" stop-opacity="0"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>HS</i><span class="nm">Hossain Sowrob</span></a>
+    <ul>
+      <li class="h"><a href="#experience">Experience</a></li>
+      <li class="h"><a href="#work">Professional projects</a></li>
+      <li class="h"><a href="#academic">Academic projects</a></li>
+      <li class="h"><a href="#education">Education</a></li>
+      <li class="h"><a href="#contact">Contact</a></li>
+      <li><button class="theme-btn" type="button" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="lbl">Dark</span></button></li>
+      <li><a class="cv" href="assets/image/Hossain%20Sowrob%20Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+      <li class="mb"><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button></li>
+    </ul>
+  </div>
+  <nav class="mmenu" id="mmenu" aria-label="Sections" hidden>
+    <a href="#experience">Experience</a><a href="#work">Professional projects</a><a href="#academic">Academic projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top" tabindex="-1">
+  <div class="hero" id="intro">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="h-in">
+          <p class="eyebrow">Supply Chain Intern · Flowserve</p>
+          <h1>Hossain Sowrob</h1>
+          <p class="lede">Business Analytics & Supply Chain Mgmt. student at <strong>Western Michigan University</strong>. I identify business challenges, uncover inefficiencies, and turn insights into practical solutions that save time and improve efficiency. <strong>Open to Summer 2027 internships.</strong></p>
+          <div class="ctas">
+            <a class="btn btn-main" href="#work">See my work</a>
+            <a class="btn btn-ghost" href="assets/image/Hossain%20Sowrob%20Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+            <div class="socials">
+          <a href="https://www.linkedin.com/in/hossainsowrob/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v6.45h-4v-5.7c0-1.36-.03-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.8h-4z"/></svg></a>
+          <a href="https://github.com/hossainsowrob" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+          <a href="mailto:sowrobh2003@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+          </div>
+        </div>
+        <div class="photo h-in"><img class="headshot" src="assets/image/hossain-headshot.jpg" alt="Portrait of Hossain Sowrob" width="1271" height="1238"></div>
+      </div>
+      <ul class="nums">
+        <li><b>~75 min</b><span>of manual SAP checks saved a day, across the team</span></li>
+        <li><b>45+ min</b><span>estimated time saved per buyer, per day</span></li>
+        <li><b>27</b><span>people use the Excel tool I rebuilt</span></li>
+        <li><b>Top 15</b><span>of 35 teams in the CSBS bank case competition</span></li>
+      </ul>
+    </div>
+  </div>
+<section id="experience">
+    <div class="wrap">
+      <div class="sh rv"><div><p class="k">Career</p><h2>Experience</h2></div></div>
+      <div class="rv">
+        <div class="xtabs" role="tablist" aria-label="Roles">
+          <button class="xtab" role="tab" type="button" id="t1" aria-controls="j1" aria-selected="true"><img src="assets/image/flowserve-logo-clean.png" alt="" width="56" height="56"><span><b>Flowserve</b><small>Aug 2026 – Present</small></span></button>
+          <button class="xtab" role="tab" type="button" id="t2" aria-controls="j2" aria-selected="false" tabindex=-1><img src="assets/image/wmu-logo.jpeg" alt="" width="56" height="56"><span><b>WMU Student Center</b><small>Oct 2025 – May 2026</small></span></button>
+        </div>
+        <div class="xpan" role="tabpanel" id="j1" aria-labelledby="t1"><div class="xside"><p class="xwhen">Aug 2026 – Present</p><h3>Supply Chain Intern</h3><p class="xorg">Flowserve Corporation<br>Kalamazoo, Michigan</p><ul class="xst"><li><b>3</b><span>Power BI reports built</span></li><li><b>5×</b><span>a day, automated SAP check</span></li><li><b>19</b><span>people use the daily metrics report</span></li></ul></div><ul class="xli"><li><strong>Power BI:</strong> Built a daily metrics report for late, unacknowledged, and expedited orders, a material substitution report that 9 people use, and a stockout dashboard.</li><li><strong>Workflow automation:</strong> Co-developed a Python and Power Automate workflow that checks SAP requisitions and alerts the team in Microsoft Teams, saving about 75 minutes of manual work a day.</li><li><strong>Excel VBA:</strong> Rebuilt a tool that 27 people use to pull PO statuses from SAP and prepare supplier follow-up emails, saving each buyer an estimated 45+ minutes a day.</li><li><strong>Shipment tracking:</strong> Built a Python automation that shows Project44 tracking inside buyers’ late and expedite reports. It runs four times a day.</li><li><strong>Purchasing:</strong> Create purchase orders in SAP and work with suppliers, buyers, and planners to resolve delays before they affect production.</li></ul></div>
+        <div class="xpan" role="tabpanel" id="j2" aria-labelledby="t2" hidden><div class="xside"><p class="xwhen">Oct 2025 – May 2026</p><h3>Administrative Office Assistant &amp; Information Center Associate</h3><p class="xorg">WMU Student Center<br>Kalamazoo, Michigan</p><ul class="xst"><li><b>100s</b><span>of student clubs in the records I managed</span></li><li><b>40+</b><span>campus events supported each week</span></li></ul></div><ul class="xli"><li><strong>Records:</strong> Managed confidential databases for hundreds of student clubs, using validation and quality-control practices.</li><li><strong>Analysis:</strong> Reviewed operational logs and visitor questions to find ways to improve workflow.</li><li><strong>Coordination:</strong> Handled logistics and cross-department communication for weekly campus events.</li><li><strong>Service:</strong> Gave front-line information support and helped keep the office organized.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sh rv"><div><p class="k">Built at Flowserve</p><h2>Professional projects</h2></div>
+        <p class="note">Reports and automations from my internship. Company data and supplier details are left out.</p></div>
+      <div class="grid pg">
+        <article class="card big rv">
+          <div class="thumb"><svg class="flowsvg" viewBox="0 0 480 170" role="img" aria-label="Flow: scheduler, SAP, Python script, shared folder, Power Automate, Teams notification">
+          <path id="p1" class="path" d="M78 52 H402 V134 H78"/>
+          <path class="dash" d="M78 52 H402 V134 H78"/>
+          <circle class="pkt" r="5"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+          <g class="node"><rect x="12" y="28" width="132" height="48" rx="10"/><path class="icon" d="M30 44a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 4v4l3 2"/><text x="46" y="49">Scheduler</text><text class="s" x="46" y="64">5 runs / day</text></g>
+          <g class="node"><rect x="174" y="28" width="132" height="48" rx="10"/><path class="icon" d="M190 45h16v14h-16zM194 50h8M194 54h5"/><text x="214" y="49">SAP</text><text class="s" x="214" y="64">requisitions</text></g>
+          <g class="node"><rect x="336" y="28" width="132" height="48" rx="10"/><path class="icon" d="M355 45l-4 4 4 4M365 45l4 4-4 4"/><text x="376" y="49">Python</text><text class="s" x="376" y="64">runs steps</text></g>
+          <g class="node"><rect x="336" y="110" width="132" height="48" rx="10"/><path class="icon" d="M350 129h6l2 2h10v10h-18z"/><text x="376" y="131">Shared folder</text><text class="s" x="376" y="146">screenshots</text></g>
+          <g class="node"><rect x="174" y="110" width="132" height="48" rx="10"/><path class="icon" d="M195 125l-5 9h6l-3 8 8-11h-6l3-6z"/><text x="210" y="131" style="font-size:11px">Power Automate</text><text class="s" x="214" y="146">file trigger</text></g>
+          <g class="node"><rect x="12" y="110" width="132" height="48" rx="10" style="stroke:var(--amber)"/><path class="icon" d="M26 127h16v10h-9l-4 4v-4h-3z"/><text x="46" y="131" style="fill:var(--amber)">Teams alert</text><text class="s" x="46" y="146">team notified</text></g>
+        </svg></div>
+          <div class="cb">
+            <p class="where">Workflow automation</p>
+            <h3>Requisition Alignment Automation</h3>
+            <p class="desc">Co-developed a workflow that runs a repetitive SAP check five times a day and alerts the team in Microsoft Teams, with no manual steps in between.</p>
+            <p class="res"><b>~75 min</b><span>of manual work saved a day, across the team</span></p>
+            <div class="cf"><span>SAP · Python · Power Automate</span><a class="go" aria-label="View project: Requisition Alignment Automation" href="projects/requisition-automation.html">View project <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M50 58H350M50 126H350" fill="none" stroke="#456794" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(66,3)" fill="#1b355f" stroke="#8fcbff" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12 24 0 48 12 48 40 24 52 0 40Z"/><path d="M0 12 24 24 48 12M24 24V52" fill="none"/></g><g transform="translate(126,3)" fill="#1b355f" stroke="#8fcbff" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12 24 0 48 12 48 40 24 52 0 40Z"/><path d="M0 12 24 24 48 12M24 24V52" fill="none"/></g><g transform="translate(236,3)" fill="#1b355f" stroke="#8fcbff" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12 24 0 48 12 48 40 24 52 0 40Z"/><path d="M0 12 24 24 48 12M24 24V52" fill="none"/></g><g transform="translate(66,71)" fill="#1b355f" stroke="#8fcbff" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12 24 0 48 12 48 40 24 52 0 40Z"/><path d="M0 12 24 24 48 12M24 24V52" fill="none"/></g><g transform="translate(176,71)" fill="#1b355f" stroke="#8fcbff" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12 24 0 48 12 48 40 24 52 0 40Z"/><path d="M0 12 24 24 48 12M24 24V52" fill="none"/></g><g transform="translate(286,71)" fill="#1b355f" stroke="#8fcbff" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12 24 0 48 12 48 40 24 52 0 40Z"/><path d="M0 12 24 24 48 12M24 24V52" fill="none"/></g><g fill="none" stroke="#ffc94d" stroke-width="2.2" stroke-dasharray="5 5"><rect x="184" y="10" width="44" height="42" rx="5"/><rect x="294" y="10" width="44" height="42" rx="5"/><rect x="124" y="78" width="44" height="42" rx="5"/><rect x="234" y="78" width="44" height="42" rx="5"/></g></svg></div>
+          <div class="cb">
+            <p class="where">Inventory analytics</p>
+            <h3>Inventory Stockout Dashboard</h3>
+            <p class="desc">A Power BI report that shows what is out of stock now, what has been out the longest, and what keeps running out.</p>
+            <p class="res"><b>3 pages</b><span>to click through, with made-up data</span></p>
+            <div class="cf"><span>Power BI · DAX</span><a class="go" aria-label="Try the demo: Inventory Stockout Dashboard" href="projects/stockout-dashboard.html">Try the demo <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><rect x="60" y="8" width="280" height="134" rx="8" fill="#1b355f" stroke="#456794" stroke-width="1.6"/><rect x="74" y="20" width="76" height="30" rx="6" fill="#13274a" stroke="#456794" stroke-width="1.6"/><rect x="82" y="31" width="34" height="8" rx="4" fill="#8fcbff"/><rect x="162" y="20" width="76" height="30" rx="6" fill="#13274a" stroke="#456794" stroke-width="1.6"/><rect x="170" y="31" width="46" height="8" rx="4" fill="#ffc94d"/><rect x="250" y="20" width="76" height="30" rx="6" fill="#13274a" stroke="#456794" stroke-width="1.6"/><rect x="258" y="31" width="26" height="8" rx="4" fill="#8fcbff"/><path d="M76 126V112L106 96 136 102 166 82 196 86 222 66V126Z" fill="#8fcbff" opacity=".18"/><path d="M76 112L106 96 136 102 166 82 196 86 222 66" fill="none" stroke="#8fcbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="222" cy="66" r="5" fill="#13274a" stroke="#ffc94d" stroke-width="2.5"/><rect x="248" y="102" width="13" height="24" rx="3" fill="#5f95d8"/><rect x="268" y="86" width="13" height="40" rx="3" fill="#5f95d8"/><rect x="288" y="96" width="13" height="30" rx="3" fill="#5f95d8"/><rect x="308" y="74" width="13" height="52" rx="3" fill="#ffc94d"/></svg></div>
+          <div class="cb">
+            <p class="where">Business intelligence</p>
+            <h3>Supply Chain Metrics Reports</h3>
+            <p class="desc">Two Power BI reports for late, unacknowledged and expedited orders, and for how material substitutions affect inventory.</p>
+            <p class="res"><b>19 people</b><span>use the daily metrics report</span></p>
+            <div class="cf"><span>Power BI · DAX</span><a class="go" aria-label="View project: Supply Chain Metrics Reports" href="projects/powerbi-dashboard.html">View project <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><rect x="46" y="10" width="190" height="130" rx="8" fill="#1b355f" stroke="#456794" stroke-width="1.6"/><path d="M46 36H236M46 62H236M46 88H236M46 114H236M100 10V140M168 10V140" fill="none" stroke="#456794" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><rect x="54" y="18" width="34" height="9" rx="4" fill="#fff" opacity=".85"/><rect x="110" y="18" width="44" height="9" rx="4" fill="#fff" opacity=".85"/><rect x="178" y="18" width="40" height="9" rx="4" fill="#fff" opacity=".85"/><rect x="54" y="45" width="34" height="8" rx="4" fill="#5f95d8"/><rect x="110" y="45" width="44" height="8" rx="4" fill="#ffc94d"/><rect x="178" y="45" width="30" height="8" rx="4" fill="#5f95d8"/><rect x="54" y="71" width="34" height="8" rx="4" fill="#5f95d8"/><rect x="110" y="71" width="32" height="8" rx="4" fill="#5f95d8"/><rect x="178" y="71" width="42" height="8" rx="4" fill="#5f95d8"/><rect x="54" y="97" width="34" height="8" rx="4" fill="#5f95d8"/><rect x="110" y="97" width="46" height="8" rx="4" fill="#ffc94d"/><rect x="178" y="97" width="24" height="8" rx="4" fill="#5f95d8"/><rect x="54" y="123" width="34" height="8" rx="4" fill="#5f95d8"/><rect x="110" y="123" width="28" height="8" rx="4" fill="#5f95d8"/><rect x="178" y="123" width="36" height="8" rx="4" fill="#5f95d8"/><path d="M248 75H282" fill="none" stroke="#ffc94d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/><rect x="290" y="46" width="72" height="54" rx="8" fill="#1b355f" stroke="#ffc94d" stroke-width="1.6"/><path d="M292 50L326 78 360 50" fill="none" stroke="#ffc94d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="cb">
+            <p class="where">Reporting automation</p>
+            <h3>Excel VBA Reporting &amp; Follow&#8209;Up Automation</h3>
+            <p class="desc">Rebuilt an Excel tool that 27 people use to pull purchase order statuses from SAP and prepare supplier emails.</p>
+            <p class="res"><b>45+ min</b><span>estimated savings per buyer, per day</span></p>
+            <div class="cf"><span>Excel VBA · SAP</span><a class="go" aria-label="View project: Excel VBA Reporting &amp; Follow&#8209;Up Automation" href="projects/vba-automation.html">View project <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M44 112C110 112 104 46 176 46S250 104 356 40" fill="none" stroke="#8fcbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/><circle cx="44" cy="112" r="8" fill="#13274a" stroke="#8fcbff" stroke-width="2.5"/><circle cx="356" cy="40" r="8" fill="#13274a" stroke="#ffc94d" stroke-width="2.5"/><circle cx="262" cy="82" r="5" fill="#13274a" stroke="#8fcbff" stroke-width="2.5"/><circle cx="356" cy="40" r="17" fill="none" stroke="#ffc94d" opacity=".45" stroke-width="2"/><g transform="translate(146,26)"><rect width="38" height="27" rx="3" fill="#ffc94d"/><path d="M38 9h12l9 10v8H38z" fill="#ffc94d"/><circle cx="12" cy="29" r="6" fill="#13274a" stroke="#fff" stroke-width="2.4"/><circle cx="46" cy="29" r="6" fill="#13274a" stroke="#fff" stroke-width="2.4"/></g></svg></div>
+          <div class="cb">
+            <p class="where">Shipment visibility</p>
+            <h3>Project44 Shipment Tracking</h3>
+            <p class="desc">Matches Project44 tracking to SAP purchase orders and shows the status inside the reports buyers already use.</p>
+            <p class="res"><b>4 per day</b><span>automatic tracking updates</span></p>
+            <div class="cf"><span>Python · Excel VBA</span><a class="go" aria-label="View project: Project44 Shipment Tracking" href="projects/shipment-tracking.html">View project <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACADEMIC -->
+  <section id="academic">
+    <div class="wrap">
+      <div class="sh rv"><div><p class="k">Competition and public data</p><h2>Academic projects</h2></div>
+        <p class="note">Files and methods are on GitHub.</p></div>
+      <div class="grid">
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><g fill="#1b355f" stroke="#8fcbff" stroke-width="2.4" stroke-linejoin="round"><path d="M56 56 116 22 176 56Z"/><path d="M62 118H170V130H62Z"/><path d="M74 62V112M100 62V112M132 62V112M158 62V112" fill="none" stroke-width="7"/></g><path d="M212 130H352" fill="none" stroke="#456794" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="222" y="94" width="17" height="34" rx="3" fill="#5f95d8"/><rect x="248" y="76" width="17" height="52" rx="3" fill="#5f95d8"/><rect x="274" y="84" width="17" height="44" rx="3" fill="#5f95d8"/><rect x="300" y="54" width="17" height="74" rx="3" fill="#5f95d8"/><rect x="326" y="36" width="17" height="92" rx="3" fill="#ffc94d"/><path d="M230 82L256 66 282 72 308 42 334 24" fill="none" stroke="#ffc94d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="334" cy="24" r="5" fill="#13274a" stroke="#ffc94d" stroke-width="2.5"/></svg></div>
+          <div class="cb">
+            <p class="where">Financial analysis</p>
+            <h3>CSBS Community Bank Case Study</h3>
+            <p class="desc">On a four-person team, I covered loan strategy: portfolio mix, underwriting, and credit losses. We interviewed the bank’s CEO and Chief Risk Officer, then presented a report and video to the CSBS competition committee.</p>
+            <p class="res"><b>Top 15</b><span>of 35 teams from 28 universities</span></p>
+            <div class="cf"><span>UBPR · FFIEC Call Reports</span><a class="go" aria-label="View on GitHub: CSBS Community Bank Case Study" href="https://github.com/hossainsowrob/CSBS-Community-Bank-Case-Study" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M40 126H360" fill="none" stroke="#456794" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 126C112 126 120 24 158 24S204 126 256 126Z" fill="#8fcbff" opacity=".16"/><path d="M60 126C112 126 120 24 158 24S204 126 256 126" fill="none" stroke="#8fcbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M142 126C194 126 202 40 240 40S286 126 338 126Z" fill="#ffc94d" opacity=".14"/><path d="M142 126C194 126 202 40 240 40S286 126 338 126" fill="none" stroke="#ffc94d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/><path d="M158 12V126" fill="none" stroke="#8fcbff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/><path d="M240 28V126" fill="none" stroke="#ffc94d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/><path d="M166 14H230M223 8L231 14 223 20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="cb">
+            <p class="where">Supply chain analytics</p>
+            <h3>Supply Chain Decision Analysis</h3>
+            <p class="desc">Tested where late shipping comes from across 65,752 orders. The gap came from shipping mode, not region.</p>
+            <p class="res"><b>95%</b><span>of First Class orders were late</span></p>
+            <div class="cf"><span>Python · pandas · SciPy</span><a class="go" aria-label="View on GitHub: Supply Chain Decision Analysis" href="https://github.com/hossainsowrob/supply-chain-decision-analysis" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M40 128H360" fill="none" stroke="#456794" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M236 14V128" fill="none" stroke="#456794" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><path d="M40 128V92L68 78 96 98 124 62 152 82 180 54 208 72 236 46V128Z" fill="#8fcbff" opacity=".16"/><path d="M236 46L268 38 300 26 332 28 360 12V74L332 80 300 70 268 76Z" fill="#ffc94d" opacity=".16"/><path d="M40 92L68 78 96 98 124 62 152 82 180 54 208 72 236 46" fill="none" stroke="#8fcbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M236 46L268 58 300 40 332 54 360 34" fill="none" stroke="#ffc94d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/><circle cx="236" cy="46" r="5" fill="#13274a" stroke="#ffc94d" stroke-width="2.5"/></svg></div>
+          <div class="cb">
+            <p class="where">Forecasting</p>
+            <h3>Walmart Weekly Sales Forecast</h3>
+            <p class="desc">Built and tested a Prophet model for one store and department. Simply reusing last year’s sales did slightly better, at 7.7%.</p>
+            <p class="res"><b>8.5%</b><span>average forecast miss, tested on 26 weeks</span></p>
+            <div class="cf"><span>Python · Prophet · Power BI</span><a class="go" aria-label="View on GitHub: Walmart Weekly Sales Forecast" href="https://github.com/hossainsowrob/walmart-weekly-sales-forecast" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="card  rv">
+          <div class="thumb"><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M40 130H360" fill="none" stroke="#456794" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(62,76)"><path d="M0 54V22L24 2 48 22V54Z" fill="#1b355f" stroke="#ffc94d" stroke-width="2.3" stroke-linejoin="round"/><rect x="18" y="34" width="12" height="20" fill="none" stroke="#ffc94d" stroke-width="2"/></g><g transform="translate(138,72)"><path d="M0 58V22L24 2 48 22V58Z" fill="#1b355f" stroke="#ffc94d" stroke-width="2.3" stroke-linejoin="round"/><rect x="18" y="38" width="12" height="20" fill="none" stroke="#ffc94d" stroke-width="2"/></g><g transform="translate(214,68)"><path d="M0 62V22L24 2 48 22V62Z" fill="#1b355f" stroke="#ffc94d" stroke-width="2.3" stroke-linejoin="round"/><rect x="18" y="42" width="12" height="20" fill="none" stroke="#ffc94d" stroke-width="2"/></g><g transform="translate(290,64)"><path d="M0 66V22L24 2 48 22V66Z" fill="#1b355f" stroke="#ffc94d" stroke-width="2.3" stroke-linejoin="round"/><rect x="18" y="46" width="12" height="20" fill="none" stroke="#ffc94d" stroke-width="2"/></g><path d="M56 66L132 54 208 36 344 12" fill="none" stroke="#8fcbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="66" r="5" fill="#13274a" stroke="#8fcbff" stroke-width="2.5"/><circle cx="132" cy="54" r="5" fill="#13274a" stroke="#8fcbff" stroke-width="2.5"/><circle cx="208" cy="36" r="5" fill="#13274a" stroke="#8fcbff" stroke-width="2.5"/><circle cx="344" cy="12" r="5" fill="#13274a" stroke="#8fcbff" stroke-width="2.5"/></svg></div>
+          <div class="cb">
+            <p class="where">Public data analysis</p>
+            <h3>Michigan Population &amp; Housing Growth</h3>
+            <p class="desc">An Excel dashboard on 2020 to 2024 Census data. In the 10 fastest-growing counties, housing did not keep pace.</p>
+            <p class="res"><b>4.5% vs 1.6%</b><span>population vs. housing growth there</span></p>
+            <div class="cf"><span>Excel · Power Query</span><a class="go" aria-label="View on GitHub: Michigan Population &amp; Housing Growth" href="https://github.com/hossainsowrob/Michigan-Population-and-Housing-Analysis" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+<section id="education">
+    <div class="wrap">
+      <div class="sh rv"><div><p class="k">Background</p><h2>Education &amp; skills</h2></div></div>
+      <div class="edu-grid">
+        <div class="box rv">
+          <div class="edu-top"><img src="assets/image/wmu-logo.jpeg" alt=""><div><h3>Western Michigan University</h3><p>Haworth College of Business</p></div></div>
+          <div class="facts">
+            <div><span>Degree</span><b>BBA</b></div>
+            <div><span>Graduating</span><b>May 2028</b></div>
+            <div><span>Major</span><b>Business Analytics</b></div>
+            <div><span>Minors</span><b>Supply Chain Mgmt. &amp; General Business</b></div>
+          </div>
+          <div class="gpa">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="#456794" stroke-width="7"/><circle cx="40" cy="40" r="32" fill="none" stroke="#ffc94d" stroke-width="7" stroke-linecap="round" stroke-dasharray="178.9 201.1" transform="rotate(-90 40 40)"/><text x="40" y="46" text-anchor="middle" class="tb" style="font-size:17px">3.57</text></svg>
+            <p>Cumulative GPA: <strong>3.57</strong> / 4.00</p>
+          </div>
+        </div>
+        <div class="box rv">
+          <div class="skill-groups">
+            <div><h4><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reporting &amp; BI</h4><div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data modeling</span><span>Excel dashboards</span><span>PivotTables</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Analysis &amp; code</h4><div class="chips"><span>Python</span><span>pandas</span><span>SQL (learning)</span><span>SciPy</span><span>Prophet</span><span>Forecasting</span><span>Hypothesis testing</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Automation</h4><div class="chips"><span>Excel VBA</span><span>Power Automate</span><span>Batch scripting</span><span>Python scripts</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Supply chain</h4><div class="chips"><span>SAP purchasing</span><span>Purchase orders</span><span>Inventory analysis</span><span>Process improvement</span><span>Stakeholder work</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="box rv campus">
+        <h3>Campus &amp; events</h3>
+        <ul>
+          <li><b>WMU Business Technology Network (BTN)</b><span>Joined Excel and Power BI workshops and projects on data visualization, dashboards, and problem-solving.</span></li>
+          <li><b>Rocket Mortgage, one-day externship</b><span>Visited through a WMU program and learned from professionals about customer experience, technology, and operations.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section><section id="contact">
+    <div class="wrap">
+      <div class="cta rv">
+        <div>
+          <h2>Let's talk about your team's next process fix.</h2>
+          <p>I'm looking for Summer 2027 internships in supply chain, procurement and business analytics. If your team still does work by hand in spreadsheets, I'd like to hear about it.</p>
+        </div>
+        <div class="side">
+          <a class="btn btn-main" href="mailto:sowrobh2003@gmail.com?subject=Internship%20opportunity">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/hossainsowrob/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <button class="copy" type="button" data-email="sowrobh2003@gmail.com"><span class="mono">sowrobh2003@gmail.com</span><em>Copy</em></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hossain Sowrob. All rights reserved. · Kalamazoo, Michigan</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+  // Experience tabs
+  const tabs = [...document.querySelectorAll('.xtab')];
+  function select(t) {
+    tabs.forEach(x => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      const d = (e.key === 'ArrowDown' || e.key === 'ArrowRight') ? 1 : (e.key === 'ArrowUp' || e.key === 'ArrowLeft') ? -1 : 0;
+      if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; select(n); n.focus(); }
+    });
+  });
+  // Copy email (works even when no mail app is set up)
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+    const em = b.dataset.email, lab = b.querySelector('em');
+    try { await navigator.clipboard.writeText(em); lab.textContent = 'Copied'; }
+    catch (e) { const r = document.createRange(); r.selectNodeContents(b.querySelector('span')); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); lab.textContent = 'Selected'; }
+    setTimeout(() => lab.textContent = 'Copy', 2000);
+  }));
+  // Reveal on scroll
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12 }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+</script>
+<script>
+(function(){
+  var b=document.querySelector('.theme-btn'); if(!b) return;
+  function sync(){var l=document.documentElement.dataset.theme==='light';
+    b.querySelector('.lbl').textContent=l?'Dark':'Light';
+    b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode');
+    var m=document.querySelector('meta[name="theme-color"]'); if(m) m.content='#0f1f3a';}
+  b.addEventListener('click',function(){var l=document.documentElement.dataset.theme==='light';
+    document.documentElement.dataset.theme=l?'dark':'light';
+    try{localStorage.setItem('site-theme',document.documentElement.dataset.theme);}catch(e){}
+    sync();});
+  sync();
+})();
+</script>
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),m=document.getElementById('mmenu'); if(!b||!m) return;
+  function set(open){m.hidden=!open;b.setAttribute('aria-expanded',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+  b.addEventListener('click',function(){set(m.hidden);});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus();}});
+  document.addEventListener('click',function(e){if(!m.hidden&&!e.target.closest('.nav'))set(false);});
+})();
+</script>
+</body>
+</html>
