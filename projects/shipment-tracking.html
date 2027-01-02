@@ -31,7 +31,7 @@
   <h1>Project44 Shipment Tracking Automation</h1>
   <p class="lede">An automation that pulls the latest shipment tracking from Project44, matches it to purchase orders, and shows the status inside the Excel reports buyers already use.</p>
   <div class="facts">
-    <div class="fact hi"><span>Designed to run</span><b>4 times a day</b></div>
+    <div class="fact hi"><span>Runs</span><b>4 times a day</b></div>
     <div class="fact"><span>Reports updated</span><b>Late and expedite</b></div>
     <div class="fact"><span>Built in</span><b>Python, Playwright, VBA</b></div>
     <div class="fact"><span>Built for</span><b>Buyers, planners, receiving</b></div>
@@ -69,7 +69,7 @@
 </section>
 <section>
   <h2>Design choices</h2>
-  <ul class="ticks"><li><strong>Fits the existing process.</strong> Tracking appears as one new column, and the rules behind the existing reports stay the same.</li><li><strong>Clear when data is missing.</strong> Orders without a matching log entry show “No tracking match” instead of a blank cell.</li><li><strong>Updates instead of duplicating.</strong> Each run refreshes records already in the log and adds only the new ones.</li><li><strong>Picks up where it stopped.</strong> Checkpoints let an interrupted run continue without downloading the same export again.</li><li><strong>Keeps internal details internal.</strong> Tracking status and order values are removed from the copy that goes into supplier emails.</li><li><strong>Built for a regular schedule.</strong> Designed to run four times a day through Windows Task Scheduler.</li></ul>
+  <ul class="ticks"><li><strong>Fits the existing process.</strong> Tracking appears as one new column, and the rules behind the existing reports stay the same.</li><li><strong>Clear when data is missing.</strong> Orders without a matching log entry show “No tracking match” instead of a blank cell.</li><li><strong>Updates instead of duplicating.</strong> Each run refreshes records already in the log and adds only the new ones.</li><li><strong>Picks up where it stopped.</strong> Checkpoints let an interrupted run continue without downloading the same export again.</li><li><strong>Keeps internal details internal.</strong> Tracking status and order values are removed from the copy that goes into supplier emails.</li><li><strong>Runs on a regular schedule.</strong> It runs four times a day through Windows Task Scheduler.</li></ul>
 </section>
 <section>
   <h2>Tools &amp; technologies</h2>
