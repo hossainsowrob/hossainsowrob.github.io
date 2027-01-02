@@ -406,9 +406,10 @@
 .orgs{border-bottom:1px solid var(--line);background:var(--bg-2)}
 .orgs .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem 2.5rem;flex-wrap:wrap;padding-block:1.5rem}
 .orgs p{margin:0;color:var(--muted);font-size:.95rem}.orgs ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}.orgs li{font-weight:700;font-size:1.1rem}
-.xtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1rem}
+.xtabs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-bottom:1rem}
 .xtab{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--muted);transition:background .2s,border-color .2s}
 .xtab img{width:56px;height:56px;border-radius:12px;object-fit:cover;background:#fff;flex:none;box-shadow:0 0 0 1px var(--line)}
+.campus{margin-top:1.2rem}.campus h3{margin:0 0 1rem;font-size:1.2rem}.campus ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 1.6rem}.campus b{display:block;font-weight:650}.campus span{display:block;margin-top:.25rem;color:var(--muted);font-size:.95rem;line-height:1.5}@media(max-width:760px){.campus ul{grid-template-columns:1fr}}
 .xtab b{display:block;font-size:1.05rem;line-height:1.25;color:var(--text)}.xtab small{display:block;margin-top:.2rem;font-size:.92rem}
 .xtab:hover{border-color:var(--cyan)}.xtab:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 .xtab[aria-selected="true"]{background:var(--card);border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan)}
@@ -551,13 +552,9 @@ section[id]{scroll-margin-top:50px}
         <div class="xtabs" role="tablist" aria-label="Roles">
           <button class="xtab" role="tab" type="button" id="t1" aria-controls="j1" aria-selected="true"><img src="assets/image/flowserve-logo-clean.png" alt="" width="56" height="56"><span><b>Flowserve</b><small>Aug 2026 – Present</small></span></button>
           <button class="xtab" role="tab" type="button" id="t2" aria-controls="j2" aria-selected="false" tabindex=-1><img src="assets/image/wmu-logo.jpeg" alt="" width="56" height="56"><span><b>WMU Student Center</b><small>Oct 2025 – May 2026</small></span></button>
-          <button class="xtab" role="tab" type="button" id="t3" aria-controls="j3" aria-selected="false" tabindex=-1><img src="assets/image/rocket-logo-square.png" alt="" width="56" height="56"><span><b>Rocket Mortgage</b><small>One-day externship</small></span></button>
-          
         </div>
-        <div class="xpan" role="tabpanel" id="j1" aria-labelledby="t1"><div class="xside"><p class="xwhen">Aug 2026 – Present</p><h3>Supply Chain Intern</h3><p class="xorg">Flowserve Corporation<br>Kalamazoo, Michigan</p><ul class="xst"><li><b>3</b><span>Power BI reports built</span></li><li><b>5×</b><span>a day, automated SAP check</span></li><li><b>19</b><span>people use the daily metrics report</span></li></ul></div><ul class="xli"><li><strong>Power BI:</strong> Built a daily metrics report for late, unacknowledged, and expedited orders, a material substitution report that 9 people use, and a stockout dashboard.</li><li><strong>Workflow automation:</strong> Co-developed a Python and Power Automate workflow that checks SAP requisitions and alerts the team in Microsoft Teams, saving about 75 minutes of manual work a day.</li><li><strong>Excel VBA:</strong> Rebuilt a tool that 27 people use to pull PO statuses from SAP and prepare supplier follow-up emails, saving each buyer an estimated 45+ minutes a day.</li><li><strong>Shipment tracking:</strong> Built a Python automation that shows Project44 tracking inside buyers’ late and expedite reports. Designed to run four times a day.</li><li><strong>Purchasing:</strong> Create purchase orders in SAP and work with suppliers, buyers, and planners to resolve delays before they affect production.</li></ul></div>
-        <div class="xpan" role="tabpanel" id="j2" aria-labelledby="t2" hidden><div class="xside"><p class="xwhen">Oct 2025 – May 2026</p><h3>Administrative Office Assistant &amp; Information Center Associate</h3><p class="xorg">WMU Student Center<br>Kalamazoo, Michigan</p><ul class="xst"><li><b>500+</b><span>students in the records I managed</span></li><li><b>40+</b><span>campus events supported each week</span></li></ul></div><ul class="xli"><li><strong>Records:</strong> Managed confidential databases using validation and quality-control practices.</li><li><strong>Analysis:</strong> Reviewed operational logs and visitor questions to find ways to improve workflow.</li><li><strong>Coordination:</strong> Handled logistics and cross-department communication for weekly campus events.</li><li><strong>Service:</strong> Gave front-line information support and helped keep the office organized.</li></ul></div>
-        <div class="xpan" role="tabpanel" id="j3" aria-labelledby="t3" hidden><div class="xside"><p class="xwhen">One-day externship</p><h3>Externship Participant</h3><p class="xorg">Rocket Mortgage<br>Through a Western Michigan University program</p><ul class="xst"><li><b>1 day</b><span>with industry professionals</span></li></ul></div><ul class="xli"><li><strong>Industry insight:</strong> Learned from professionals about customer experience, technology, operations, and teamwork.</li><li><strong>Career development:</strong> Took part in career exploration activities in a financial-services environment.</li></ul></div>
-        
+        <div class="xpan" role="tabpanel" id="j1" aria-labelledby="t1"><div class="xside"><p class="xwhen">Aug 2026 – Present</p><h3>Supply Chain Intern</h3><p class="xorg">Flowserve Corporation<br>Kalamazoo, Michigan</p><ul class="xst"><li><b>3</b><span>Power BI reports built</span></li><li><b>5×</b><span>a day, automated SAP check</span></li><li><b>19</b><span>people use the daily metrics report</span></li></ul></div><ul class="xli"><li><strong>Power BI:</strong> Built a daily metrics report for late, unacknowledged, and expedited orders, a material substitution report that 9 people use, and a stockout dashboard.</li><li><strong>Workflow automation:</strong> Co-developed a Python and Power Automate workflow that checks SAP requisitions and alerts the team in Microsoft Teams, saving about 75 minutes of manual work a day.</li><li><strong>Excel VBA:</strong> Rebuilt a tool that 27 people use to pull PO statuses from SAP and prepare supplier follow-up emails, saving each buyer an estimated 45+ minutes a day.</li><li><strong>Shipment tracking:</strong> Built a Python automation that shows Project44 tracking inside buyers’ late and expedite reports. It runs four times a day.</li><li><strong>Purchasing:</strong> Create purchase orders in SAP and work with suppliers, buyers, and planners to resolve delays before they affect production.</li></ul></div>
+        <div class="xpan" role="tabpanel" id="j2" aria-labelledby="t2" hidden><div class="xside"><p class="xwhen">Oct 2025 – May 2026</p><h3>Administrative Office Assistant &amp; Information Center Associate</h3><p class="xorg">WMU Student Center<br>Kalamazoo, Michigan</p><ul class="xst"><li><b>100s</b><span>of student clubs in the records I managed</span></li><li><b>40+</b><span>campus events supported each week</span></li></ul></div><ul class="xli"><li><strong>Records:</strong> Managed confidential databases for hundreds of student clubs, using validation and quality-control practices.</li><li><strong>Analysis:</strong> Reviewed operational logs and visitor questions to find ways to improve workflow.</li><li><strong>Coordination:</strong> Handled logistics and cross-department communication for weekly campus events.</li><li><strong>Service:</strong> Gave front-line information support and helped keep the office organized.</li></ul></div>
       </div>
     </div>
   </section>
@@ -624,7 +621,7 @@ section[id]{scroll-margin-top:50px}
             <p class="where">Shipment visibility</p>
             <h3>Project44 Shipment Tracking</h3>
             <p class="desc">Matches Project44 tracking to SAP purchase orders and shows the status inside the reports buyers already use.</p>
-            <p class="res"><b>4 per day</b><span>planned tracking updates</span></p>
+            <p class="res"><b>4 per day</b><span>automatic tracking updates</span></p>
             <div class="cf"><span>Python · Excel VBA</span><a class="go" aria-label="View project: Project44 Shipment Tracking" href="projects/shipment-tracking.html">View project <span aria-hidden="true">→</span></a></div>
           </div>
         </article>
@@ -643,7 +640,7 @@ section[id]{scroll-margin-top:50px}
           <div class="cb">
             <p class="where">Financial analysis</p>
             <h3>CSBS Community Bank Case Study</h3>
-            <p class="desc">Analyzed a community bank’s earnings, credit risk, interest-rate exposure, capital and liquidity, then presented to a CEO and CFO panel.</p>
+            <p class="desc">On a four-person team, I covered loan strategy: portfolio mix, underwriting, and credit losses. We interviewed the bank’s CEO and Chief Risk Officer, then presented a report and video to the CSBS competition committee.</p>
             <p class="res"><b>Top 15</b><span>of 35 teams from 28 universities</span></p>
             <div class="cf"><span>UBPR · FFIEC Call Reports</span><a class="go" aria-label="View on GitHub: CSBS Community Bank Case Study" href="https://github.com/hossainsowrob/CSBS-Community-Bank-Case-Study" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></div>
           </div>
@@ -701,19 +698,26 @@ section[id]{scroll-margin-top:50px}
         <div class="box rv">
           <div class="skill-groups">
             <div><h4><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reporting &amp; BI</h4><div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data modeling</span><span>Excel dashboards</span><span>PivotTables</span></div></div>
-            <div><h4><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Analysis &amp; code</h4><div class="chips"><span>Python</span><span>pandas</span><span>SciPy</span><span>Prophet</span><span>Forecasting</span><span>Hypothesis testing</span></div></div>
+            <div><h4><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Analysis &amp; code</h4><div class="chips"><span>Python</span><span>pandas</span><span>SQL (learning)</span><span>SciPy</span><span>Prophet</span><span>Forecasting</span><span>Hypothesis testing</span></div></div>
             <div><h4><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Automation</h4><div class="chips"><span>Excel VBA</span><span>Power Automate</span><span>Batch scripting</span><span>Python scripts</span></div></div>
             <div><h4><svg viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Supply chain</h4><div class="chips"><span>SAP purchasing</span><span>Purchase orders</span><span>Inventory analysis</span><span>Process improvement</span><span>Stakeholder work</span></div></div>
           </div>
         </div>
+      </div>
+      <div class="box rv campus">
+        <h3>Campus &amp; events</h3>
+        <ul>
+          <li><b>WMU Business Technology Network (BTN)</b><span>Joined Excel and Power BI workshops and projects on data visualization, dashboards, and problem-solving.</span></li>
+          <li><b>Rocket Mortgage, one-day externship</b><span>Visited through a WMU program and learned from professionals about customer experience, technology, and operations.</span></li>
+        </ul>
       </div>
     </div>
   </section><section id="contact">
     <div class="wrap">
       <div class="cta rv">
         <div>
-          <h2>Let's talk about your team's next process fix.</h2>
-          <p>I'm looking for Summer 2027 internships in supply chain, procurement and business analytics. If your team still does work by hand in spreadsheets, I'd like to hear about it.</p>
+          <h2>Contact me</h2>
+          <p>I'm looking for a Summer 2027 internship in supply chain, procurement, or business analytics. Feel free to reach out by email or LinkedIn.</p>
         </div>
         <div class="side">
           <a class="btn btn-main" href="mailto:sowrobh2003@gmail.com?subject=Internship%20opportunity">Email me</a>
